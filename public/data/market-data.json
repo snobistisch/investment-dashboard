@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "fetchedAt": "2026-12-03T21:40:30.884Z",
+ "fetchedAt": "2026-12-04T11:09:29.368Z",
  "providers": {
   "equity": "Yahoo Finance (v7 quote + v8 chart)",
   "fx": "ECB reference rates + Yahoo for pairs ECB does not publish"
@@ -13,7 +13,7 @@
    "CNY": 6.658724,
    "JPY": 160.349127,
    "HKD": 7.832918,
-   "TWD": 32.91
+   "TWD": 33.027
   },
   "usdPerEur": 1.0827
  },
@@ -23,27 +23,27 @@
    "provider": "yahoo",
    "providerName": "LandMark Optoelectronics Corporation",
    "currency": "TWD",
-   "priceLocal": 1830,
-   "priceUsd": 55.6062,
+   "priceLocal": 1670,
+   "priceUsd": 50.5647,
    "returns": {
-    "d1": 9.91,
-    "w1": 19.48,
-    "m1": -16.67,
-    "m3": -43.5,
-    "m6": -25.29,
-    "y1": 254.48
+    "d1": -8.74,
+    "w1": 19.55,
+    "m1": -21.03,
+    "m3": -49.34,
+    "m6": -33.87,
+    "y1": 221.98
    },
-   "marketCapUsd": 5.6645,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 5.151,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 95.47,
+    "realisedVolPct": 95.98,
     "maxDrawdownPct": -61.33,
     "julyDrawdownPct": -33.54
    },
    "trend200": {
-    "ma200": 2141.5955,
-    "distancePct": -14.55,
+    "ma200": 2144.7864,
+    "distancePct": -22.14,
     "above": false,
     "observations": 486
    }
@@ -53,27 +53,27 @@
    "provider": "yahoo",
    "providerName": "LuxNet Corporation",
    "currency": "TWD",
-   "priceLocal": 334,
-   "priceUsd": 10.1489,
+   "priceLocal": 338.5,
+   "priceUsd": 10.2492,
    "returns": {
-    "d1": 9.87,
-    "w1": 20.76,
-    "m1": -13.74,
-    "m3": -43.75,
-    "m6": -45.8,
-    "y1": 33.38
+    "d1": 1.35,
+    "w1": 25.43,
+    "m1": -10.6,
+    "m3": -48.25,
+    "m6": -45.72,
+    "y1": 36.55
    },
-   "marketCapUsd": 1.4493,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 1.4636,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 91.86,
+    "realisedVolPct": 91.85,
     "maxDrawdownPct": -64.48,
     "julyDrawdownPct": -38.41
    },
    "trend200": {
-    "ma200": 485.1675,
-    "distancePct": -31.16,
+    "ma200": 485.22,
+    "distancePct": -30.24,
     "above": false,
     "observations": 486
    }
@@ -83,27 +83,27 @@
    "provider": "yahoo",
    "providerName": "Furukawa Electric Co., Ltd.",
    "currency": "JPY",
-   "priceLocal": 2273.5,
-   "priceUsd": 14.1784,
+   "priceLocal": 2107.5,
+   "priceUsd": 13.1432,
    "returns": {
-    "d1": 7.9,
-    "w1": 35.72,
-    "m1": -19.03,
-    "m3": -39.05,
-    "m6": -55.71,
-    "y1": 118.45
+    "d1": -7.3,
+    "w1": 14.74,
+    "m1": -19.53,
+    "m3": -46.85,
+    "m6": -57.19,
+    "y1": 107.45
    },
-   "marketCapUsd": 9.9772,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 9.2487,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 97.22,
+    "realisedVolPct": 97.5,
     "maxDrawdownPct": -74,
     "julyDrawdownPct": -52.2
    },
    "trend200": {
-    "ma200": 3636.6225,
-    "distancePct": -37.48,
+    "ma200": 3639.91,
+    "distancePct": -42.1,
     "above": false,
     "observations": 486
    }
@@ -113,27 +113,27 @@
    "provider": "yahoo",
    "providerName": "Sumitomo Electric Industries, Ltd.",
    "currency": "JPY",
-   "priceLocal": 1592.5,
-   "priceUsd": 9.9315,
+   "priceLocal": 1543.5,
+   "priceUsd": 9.6259,
    "returns": {
-    "d1": 6.2,
-    "w1": 22.92,
-    "m1": -6.05,
-    "m3": -26.65,
-    "m6": -52.9,
-    "y1": -9.7
+    "d1": -3.08,
+    "w1": 11.92,
+    "m1": -1.25,
+    "m3": -29.85,
+    "m6": -52.72,
+    "y1": -11.26
    },
-   "marketCapUsd": 30.9889,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 30.0354,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 71.48,
+    "realisedVolPct": 71.53,
     "maxDrawdownPct": -64.67,
     "julyDrawdownPct": -38.61
    },
    "trend200": {
-    "ma200": 2352.4838,
-    "distancePct": -32.31,
+    "ma200": 2350.7763,
+    "distancePct": -34.34,
     "above": false,
     "observations": 486
    }
@@ -143,27 +143,27 @@
    "provider": "yahoo",
    "providerName": "Fujikura Ltd.",
    "currency": "JPY",
-   "priceLocal": 2597.5,
-   "priceUsd": 16.199,
+   "priceLocal": 2468,
+   "priceUsd": 15.3914,
    "returns": {
-    "d1": 8.21,
-    "w1": 23.9,
-    "m1": -34.65,
-    "m3": -49.18,
-    "m6": -46.18,
-    "y1": -11.28
+    "d1": -4.99,
+    "w1": 11.3,
+    "m1": -33.82,
+    "m3": -52.65,
+    "m6": -48.2,
+    "y1": -15.61
    },
-   "marketCapUsd": 26.8288,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 25.4912,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 89.54,
+    "realisedVolPct": 89.69,
     "maxDrawdownPct": -73.74,
     "julyDrawdownPct": -42.04
    },
    "trend200": {
-    "ma200": 4714.4408,
-    "distancePct": -44.9,
+    "ma200": 4708.1183,
+    "distancePct": -47.58,
     "above": false,
     "observations": 486
    }
@@ -173,27 +173,27 @@
    "provider": "yahoo",
    "providerName": "Hamamatsu Photonics K.K.",
    "currency": "JPY",
-   "priceLocal": 2224.5,
-   "priceUsd": 13.8729,
+   "priceLocal": 2168,
+   "priceUsd": 13.5205,
    "returns": {
-    "d1": 3.63,
-    "w1": 15.99,
-    "m1": 3.09,
-    "m3": -6.75,
-    "m6": -24.17,
-    "y1": 38.47
+    "d1": -2.54,
+    "w1": 7.12,
+    "m1": 2.03,
+    "m3": -8.57,
+    "m6": -24.58,
+    "y1": 27.5
    },
-   "marketCapUsd": 3.9982,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 3.8966,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 59.91,
+    "realisedVolPct": 59.74,
     "maxDrawdownPct": -38.67,
     "julyDrawdownPct": -23.78
    },
    "trend200": {
-    "ma200": 2250.57,
-    "distancePct": -1.16,
+    "ma200": 2253.0225,
+    "distancePct": -3.77,
     "above": false,
     "observations": 486
    }
@@ -203,27 +203,27 @@
    "provider": "yahoo",
    "providerName": "Zhongji Innolight Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 484.13,
-   "priceUsd": 72.7061,
+   "priceLocal": 440,
+   "priceUsd": 66.0787,
    "returns": {
-    "d1": -2.12,
-    "w1": 12.55,
-    "m1": 0.59,
-    "m3": -39.95,
-    "m6": -61.55,
-    "y1": -1.92
+    "d1": -9.12,
+    "w1": -14.71,
+    "m1": -17.39,
+    "m3": -45.47,
+    "m6": -62.08,
+    "y1": -12.86
    },
-   "marketCapUsd": 85.0469,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 77.8348,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 77.73,
+    "realisedVolPct": 78.3,
     "maxDrawdownPct": -71.57,
     "julyDrawdownPct": -34.31
    },
    "trend200": {
-    "ma200": 822.7376,
-    "distancePct": -41.16,
+    "ma200": 822.1376,
+    "distancePct": -46.48,
     "above": false,
     "observations": 486
    }
@@ -233,27 +233,27 @@
    "provider": "yahoo",
    "providerName": "Suzhou TFC Optical Communication Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 158.46,
-   "priceUsd": 23.7974,
+   "priceLocal": 140.2,
+   "priceUsd": 21.0551,
    "returns": {
-    "d1": 1.77,
-    "w1": 18.27,
-    "m1": 27.9,
-    "m3": -35.78,
-    "m6": -53.06,
-    "y1": 35.71
+    "d1": -11.52,
+    "w1": -12.61,
+    "m1": 3.24,
+    "m3": -43.13,
+    "m6": -56.32,
+    "y1": 11.24
    },
-   "marketCapUsd": 25.9587,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 22.9674,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 95.02,
+    "realisedVolPct": 95.54,
     "maxDrawdownPct": -71.24,
     "julyDrawdownPct": -46.91
    },
    "trend200": {
-    "ma200": 234.7996,
-    "distancePct": -32.51,
+    "ma200": 234.5482,
+    "distancePct": -40.23,
     "above": false,
     "observations": 486
    }
@@ -263,27 +263,27 @@
    "provider": "yahoo",
    "providerName": "Eoptolink Technology Inc., Ltd.",
    "currency": "CNY",
-   "priceLocal": 214.14,
-   "priceUsd": 32.1593,
+   "priceLocal": 196.5,
+   "priceUsd": 29.5102,
    "returns": {
-    "d1": -3.53,
-    "w1": 13.3,
-    "m1": 23.24,
-    "m3": -43.88,
-    "m6": -60.72,
-    "y1": -14.75
+    "d1": -8.24,
+    "w1": -13.33,
+    "m1": 0.14,
+    "m3": -48.65,
+    "m6": -62.6,
+    "y1": -22.05
    },
-   "marketCapUsd": 44.8538,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 41.1589,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 85.54,
+    "realisedVolPct": 85.98,
     "maxDrawdownPct": -74.08,
     "julyDrawdownPct": -33.35
    },
    "trend200": {
-    "ma200": 379.1066,
-    "distancePct": -43.51,
+    "ma200": 378.6634,
+    "distancePct": -48.11,
     "above": false,
     "observations": 486
    }
@@ -293,27 +293,27 @@
    "provider": "yahoo",
    "providerName": "Yuanjie Semiconductor Technology Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 821.03,
-   "priceUsd": 123.3014,
+   "priceLocal": 792,
+   "priceUsd": 118.9417,
    "returns": {
-    "d1": 1.41,
-    "w1": 39.88,
-    "m1": 35.42,
-    "m3": -45.1,
-    "m6": -39.25,
-    "y1": 129.21
+    "d1": -3.54,
+    "w1": 12.49,
+    "m1": 19.99,
+    "m3": -45.5,
+    "m6": -39.02,
+    "y1": 110.42
    },
-   "marketCapUsd": 15.3511,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 14.8083,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 96.47,
+    "realisedVolPct": 96.44,
     "maxDrawdownPct": -69.72,
     "julyDrawdownPct": -34.99
    },
    "trend200": {
-    "ma200": 1131.5249,
-    "distancePct": -27.44,
+    "ma200": 1132.7145,
+    "distancePct": -30.08,
     "above": false,
     "observations": 486
    }
@@ -413,27 +413,27 @@
    "provider": "yahoo",
    "providerName": "Accelink Technologies Co,Ltd.",
    "currency": "CNY",
-   "priceLocal": 123.7,
-   "priceUsd": 18.5771,
+   "priceLocal": 112,
+   "priceUsd": 16.82,
    "returns": {
-    "d1": 6.76,
-    "w1": 56.32,
-    "m1": 33.86,
-    "m3": -28.1,
-    "m6": -42.99,
-    "y1": 117.05
+    "d1": -9.46,
+    "w1": 28.73,
+    "m1": 14.18,
+    "m3": -32.63,
+    "m6": -49.95,
+    "y1": 95.58
    },
-   "marketCapUsd": 15.3766,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 13.9222,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 80.74,
+    "realisedVolPct": 81.41,
     "maxDrawdownPct": -71.7,
     "julyDrawdownPct": -38.69
    },
    "trend200": {
-    "ma200": 151.2939,
-    "distancePct": -18.24,
+    "ma200": 151.5054,
+    "distancePct": -26.08,
     "above": false,
     "observations": 486
    }
@@ -893,27 +893,27 @@
    "provider": "yahoo",
    "providerName": "ZTE Corporation",
    "currency": "CNY",
-   "priceLocal": 27.7,
-   "priceUsd": 4.16,
+   "priceLocal": 26.95,
+   "priceUsd": 4.0473,
    "returns": {
-    "d1": -1.04,
-    "w1": 7.96,
-    "m1": -0.05,
-    "m3": -16.12,
-    "m6": -25.39,
-    "y1": -32.12
+    "d1": -2.71,
+    "w1": -1.41,
+    "m1": -5.5,
+    "m3": -17.79,
+    "m6": -29.96,
+    "y1": -33.41
    },
-   "marketCapUsd": 19.8993,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 19.3605,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 42.55,
-    "maxDrawdownPct": -41.27,
+    "realisedVolPct": 42.62,
+    "maxDrawdownPct": -40.75,
     "julyDrawdownPct": -16.78
    },
    "trend200": {
-    "ma200": 34.0131,
-    "distancePct": -18.56,
+    "ma200": 33.9623,
+    "distancePct": -20.65,
     "above": false,
     "observations": 486
    }
@@ -1395,27 +1395,27 @@
    "provider": "yahoo",
    "providerName": "Harmonic Drive Systems Inc.",
    "currency": "JPY",
-   "priceLocal": 4774,
-   "priceUsd": 29.7725,
+   "priceLocal": 4312,
+   "priceUsd": 26.8913,
    "returns": {
-    "d1": 6.54,
-    "w1": 29.12,
-    "m1": -9.99,
-    "m3": -14.84,
-    "m6": -31.22,
-    "y1": 44.64
+    "d1": -9.68,
+    "w1": 7.66,
+    "m1": -13.7,
+    "m3": -27.05,
+    "m6": -39.4,
+    "y1": 14.27
    },
-   "marketCapUsd": 2.8188,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 2.546,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 84.08,
+    "realisedVolPct": 83.7,
     "maxDrawdownPct": -58.8,
     "julyDrawdownPct": -38.81
    },
    "trend200": {
-    "ma200": 5635.11,
-    "distancePct": -15.28,
+    "ma200": 5639.395,
+    "distancePct": -23.54,
     "above": false,
     "observations": 486
    }
@@ -1425,27 +1425,27 @@
    "provider": "yahoo",
    "providerName": "Nabtesco Corporation",
    "currency": "JPY",
-   "priceLocal": 3809,
-   "priceUsd": 23.7544,
+   "priceLocal": 3581,
+   "priceUsd": 22.3325,
    "returns": {
-    "d1": 5.98,
-    "w1": 15.47,
-    "m1": -12.75,
-    "m3": -16.04,
-    "m6": -27.72,
-    "y1": 7.63
+    "d1": -5.99,
+    "w1": 3.32,
+    "m1": -15.19,
+    "m3": -22.12,
+    "m6": -31.03,
+    "y1": -9.4
    },
-   "marketCapUsd": 2.7104,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 2.5481,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 56.73,
+    "realisedVolPct": 56.03,
     "maxDrawdownPct": -46.65,
     "julyDrawdownPct": -27.01
    },
    "trend200": {
-    "ma200": 4691.075,
-    "distancePct": -18.8,
+    "ma200": 4686.425,
+    "distancePct": -23.59,
     "above": false,
     "observations": 486
    }
@@ -1575,27 +1575,27 @@
    "provider": "yahoo",
    "providerName": "Keyence Corporation",
    "currency": "JPY",
-   "priceLocal": 15955,
-   "priceUsd": 99.5016,
+   "priceLocal": 15400,
+   "priceUsd": 96.0404,
    "returns": {
-    "d1": 2.74,
-    "w1": 10.46,
-    "m1": 4.51,
-    "m3": -0.91,
-    "m6": -0.78,
-    "y1": 47.82
+    "d1": -3.48,
+    "w1": 2.9,
+    "m1": 0.62,
+    "m3": -3.96,
+    "m6": -1.73,
+    "y1": 33.43
    },
-   "marketCapUsd": 120.9978,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 116.7889,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 41.19,
+    "realisedVolPct": 40.88,
     "maxDrawdownPct": -20.43,
     "julyDrawdownPct": -13.17
    },
    "trend200": {
-    "ma200": 14633.345,
-    "distancePct": 9.03,
+    "ma200": 14657.085,
+    "distancePct": 5.07,
     "above": true,
     "observations": 486
    }
@@ -1605,27 +1605,27 @@
    "provider": "yahoo",
    "providerName": "Fanuc Corporation",
    "currency": "JPY",
-   "priceLocal": 5764,
-   "priceUsd": 35.9466,
+   "priceLocal": 5526,
+   "priceUsd": 34.4623,
    "returns": {
-    "d1": 3.08,
-    "w1": 12.1,
-    "m1": 0.13,
-    "m3": -3.09,
-    "m6": -26.43,
-    "y1": 6.06
+    "d1": -4.13,
+    "w1": 2.67,
+    "m1": -3.14,
+    "m3": -9.68,
+    "m6": -28.01,
+    "y1": -10.34
    },
-   "marketCapUsd": 33.2475,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 31.8746,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 53.39,
+    "realisedVolPct": 52.09,
     "maxDrawdownPct": -40.12,
     "julyDrawdownPct": -19.94
    },
    "trend200": {
-    "ma200": 6430.235,
-    "distancePct": -10.36,
+    "ma200": 6425.01,
+    "distancePct": -13.99,
     "above": false,
     "observations": 486
    }
@@ -1635,27 +1635,27 @@
    "provider": "yahoo",
    "providerName": "YASKAWA Electric Corporation",
    "currency": "JPY",
-   "priceLocal": 3893,
-   "priceUsd": 24.2783,
+   "priceLocal": 3675,
+   "priceUsd": 22.9187,
    "returns": {
-    "d1": 5.22,
-    "w1": 19.81,
-    "m1": -2.49,
-    "m3": -16.21,
-    "m6": -44.17,
-    "y1": -11.86
+    "d1": -5.6,
+    "w1": 7.85,
+    "m1": -5.53,
+    "m3": -22.05,
+    "m6": -46.64,
+    "y1": -25.57
    },
-   "marketCapUsd": 6.2987,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 5.946,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 61.33,
+    "realisedVolPct": 60.6,
     "maxDrawdownPct": -58.46,
     "julyDrawdownPct": -39.53
    },
    "trend200": {
-    "ma200": 5175.985,
-    "distancePct": -24.79,
+    "ma200": 5168.295,
+    "distancePct": -28.89,
     "above": false,
     "observations": 486
    }
@@ -1665,27 +1665,27 @@
    "provider": "yahoo",
    "providerName": "Ubtech Robotics Corp Ltd",
    "currency": "HKD",
-   "priceLocal": 63,
-   "priceUsd": 8.043,
+   "priceLocal": 58.45,
+   "priceUsd": 7.4621,
    "returns": {
-    "d1": -2.33,
-    "w1": 17.54,
-    "m1": 1.55,
-    "m3": -20.34,
-    "m6": -42.97,
-    "y1": -42.76
+    "d1": -7.22,
+    "w1": -1.5,
+    "m1": -8.04,
+    "m3": -31.71,
+    "m6": -47.01,
+    "y1": -48.75
    },
-   "marketCapUsd": 4.1085,
-   "asOf": "2026-12-03",
+   "marketCapUsd": 3.8117,
+   "asOf": "2026-12-04",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 68.01,
+    "realisedVolPct": 68.3,
     "maxDrawdownPct": -63.03,
     "julyDrawdownPct": -27.82
    },
    "trend200": {
-    "ma200": 91.733,
-    "distancePct": -31.32,
+    "ma200": 91.3873,
+    "distancePct": -36.04,
     "above": false,
     "observations": 493
    }
@@ -2332,11 +2332,6 @@
   "3081": {
    "currency": "TWD",
    "points": [
-    [
-     "2025-11-20",
-     395.4546,
-     339.3409
-    ],
     [
      "2025-11-21",
      377.7273,
@@ -3591,17 +3586,17 @@
      "2026-12-03",
      1830,
      2141.5955
+    ],
+    [
+     "2026-12-04",
+     1670,
+     2144.7864
     ]
    ]
   },
   "4979": {
    "currency": "TWD",
    "points": [
-    [
-     "2025-11-20",
-     198,
-     187.575
-    ],
     [
      "2025-11-21",
      192,
@@ -4856,17 +4851,17 @@
      "2026-12-03",
      334,
      485.1675
+    ],
+    [
+     "2026-12-04",
+     338.5,
+     485.22
     ]
    ]
   },
   "5801": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     965.4,
-     735.948
-    ],
     [
      "2025-11-20",
      989.5,
@@ -6121,17 +6116,17 @@
      "2026-12-03",
      2273.5,
      3636.6225
+    ],
+    [
+     "2026-12-04",
+     2107.5,
+     3639.91
     ]
    ]
   },
   "5802": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     1485.5,
-     855.8606
-    ],
     [
      "2025-11-20",
      1597,
@@ -7386,17 +7381,17 @@
      "2026-12-03",
      1592.5,
      2352.4838
+    ],
+    [
+     "2026-12-04",
+     1543.5,
+     2350.7763
     ]
    ]
   },
   "5803": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     2973.3333,
-     1603.4008
-    ],
     [
      "2025-11-20",
      3148.3333,
@@ -8651,17 +8646,17 @@
      "2026-12-03",
      2597.5,
      4714.4408
+    ],
+    [
+     "2026-12-04",
+     2468,
+     4708.1183
     ]
    ]
   },
   "6965": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     1510,
-     1603.4225
-    ],
     [
      "2025-11-20",
      1524,
@@ -9916,17 +9911,17 @@
      "2026-12-03",
      2224.5,
      2250.57
+    ],
+    [
+     "2026-12-04",
+     2168,
+     2253.0225
     ]
    ]
   },
   "300308": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-11-20",
-     492,
-     214.7156
-    ],
     [
      "2025-11-21",
      464.01,
@@ -11181,17 +11176,17 @@
      "2026-12-03",
      484.13,
      822.7376
+    ],
+    [
+     "2026-12-04",
+     440,
+     822.1376
     ]
    ]
   },
   "300394": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-11-20",
-     114.3429,
-     71.6827
-    ],
     [
      "2025-11-21",
      105.95,
@@ -12446,17 +12441,17 @@
      "2026-12-03",
      158.46,
      234.7996
+    ],
+    [
+     "2026-12-04",
+     140.2,
+     234.5482
     ]
    ]
   },
   "300502": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-11-20",
-     234.1,
-     126.313
-    ],
     [
      "2025-11-21",
      214.2857,
@@ -13711,17 +13706,17 @@
      "2026-12-03",
      214.14,
      379.1066
+    ],
+    [
+     "2026-12-04",
+     196.5,
+     378.6634
     ]
    ]
   },
   "688498": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-11-20",
-     411.7931,
-     164.1132
-    ],
     [
      "2025-11-21",
      371.6276,
@@ -14976,6 +14971,11 @@
      "2026-12-03",
      821.03,
      1131.5249
+    ],
+    [
+     "2026-12-04",
+     792,
+     1132.7145
     ]
    ]
   },
@@ -18778,11 +18778,6 @@
    "currency": "CNY",
    "points": [
     [
-     "2025-11-20",
-     56.83,
-     52.3045
-    ],
-    [
      "2025-11-21",
      54.4,
      52.304
@@ -20036,6 +20031,11 @@
      "2026-12-03",
      123.7,
      151.2939
+    ],
+    [
+     "2026-12-04",
+     112,
+     151.5054
     ]
    ]
   },
@@ -39018,11 +39018,6 @@
    "currency": "CNY",
    "points": [
     [
-     "2025-11-20",
-     39.19,
-     37.7739
-    ],
-    [
      "2025-11-21",
      38.07,
      37.749
@@ -40276,6 +40271,11 @@
      "2026-12-03",
      27.7,
      34.0131
+    ],
+    [
+     "2026-12-04",
+     26.95,
+     33.9623
     ]
    ]
   },
@@ -60018,11 +60018,6 @@
    "currency": "JPY",
    "points": [
     [
-     "2025-11-19",
-     2708,
-     3175.19
-    ],
-    [
      "2025-11-20",
      2855,
      3168.865
@@ -61276,17 +61271,17 @@
      "2026-12-03",
      4774,
      5635.11
+    ],
+    [
+     "2026-12-04",
+     4312,
+     5639.395
     ]
    ]
   },
   "6268.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     3226,
-     2786.6675
-    ],
     [
      "2025-11-20",
      3272,
@@ -62541,6 +62536,11 @@
      "2026-12-03",
      3809,
      4691.075
+    ],
+    [
+     "2026-12-04",
+     3581,
+     4686.425
     ]
    ]
   },
@@ -67608,11 +67608,6 @@
    "currency": "JPY",
    "points": [
     [
-     "2025-11-19",
-     10670,
-     11750.49
-    ],
-    [
      "2025-11-20",
      10756,
      11735.78
@@ -68866,17 +68861,17 @@
      "2026-12-03",
      15955,
      14633.345
+    ],
+    [
+     "2026-12-04",
+     15400,
+     14657.085
     ]
    ]
   },
   "6954.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     4797,
-     4192.99
-    ],
     [
      "2025-11-20",
      4894,
@@ -70131,17 +70126,17 @@
      "2026-12-03",
      5764,
      6430.235
+    ],
+    [
+     "2026-12-04",
+     5526,
+     6425.01
     ]
    ]
   },
   "6506.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-11-19",
-     3768,
-     3493.6575
-    ],
     [
      "2025-11-20",
      3873,
@@ -71396,17 +71391,17 @@
      "2026-12-03",
      3893,
      5175.985
+    ],
+    [
+     "2026-12-04",
+     3675,
+     5168.295
     ]
    ]
   },
   "9880.HK": {
    "currency": "HKD",
    "points": [
-    [
-     "2025-11-26",
-     111.1,
-     99.139
-    ],
     [
      "2025-11-27",
      108.9,
@@ -72661,6 +72656,11 @@
      "2026-12-03",
      63,
      91.733
+    ],
+    [
+     "2026-12-04",
+     58.45,
+     91.3873
     ]
    ]
   },
@@ -98887,4935 +98887,4935 @@
  },
  "correlations": {
   "000063|002281": {
-   "value": 0.548294,
+   "value": 0.550533,
    "observations": 252
   },
   "000063|300308": {
-   "value": 0.43248,
+   "value": 0.435812,
    "observations": 252
   },
   "000063|300394": {
-   "value": 0.428483,
+   "value": 0.432461,
    "observations": 252
   },
   "000063|300502": {
-   "value": 0.422338,
+   "value": 0.425575,
    "observations": 252
   },
   "000063|3081": {
-   "value": 0.223094,
+   "value": 0.229278,
    "observations": 252
   },
   "000063|4979": {
-   "value": 0.218934,
+   "value": 0.218156,
    "observations": 252
   },
   "000063|5801": {
-   "value": 0.342237,
+   "value": 0.349896,
    "observations": 252
   },
   "000063|5802": {
-   "value": 0.322568,
+   "value": 0.339757,
    "observations": 252
   },
   "000063|5803": {
-   "value": 0.309227,
+   "value": 0.32443,
    "observations": 252
   },
   "000063|6268.T": {
-   "value": 0.320843,
+   "value": 0.329061,
    "observations": 252
   },
   "000063|6324.T": {
-   "value": 0.302666,
+   "value": 0.310091,
    "observations": 252
   },
   "000063|6506.T": {
-   "value": 0.363,
+   "value": 0.362714,
    "observations": 252
   },
   "000063|6861.T": {
-   "value": 0.267222,
+   "value": 0.283378,
    "observations": 252
   },
   "000063|688498": {
-   "value": 0.37588,
+   "value": 0.37775,
    "observations": 252
   },
   "000063|6954.T": {
-   "value": 0.340427,
+   "value": 0.347983,
    "observations": 252
   },
   "000063|6965": {
-   "value": 0.311409,
+   "value": 0.317797,
    "observations": 252
   },
   "000063|9880.HK": {
-   "value": 0.315603,
+   "value": 0.32191,
    "observations": 252
   },
   "000063|AAOI": {
-   "value": 0.080968,
+   "value": 0.080981,
    "observations": 252
   },
   "000063|ABCL": {
-   "value": 0.017686,
+   "value": 0.017673,
    "observations": 252
   },
   "000063|ABSI": {
-   "value": 0.060599,
+   "value": 0.060582,
    "observations": 252
   },
   "000063|ALAB": {
-   "value": 0.122743,
+   "value": 0.122786,
    "observations": 252
   },
   "000063|AMAT": {
-   "value": 0.200389,
+   "value": 0.200444,
    "observations": 252
   },
   "000063|AMZN": {
-   "value": 0.14893,
+   "value": 0.148896,
    "observations": 252
   },
   "000063|ANET": {
-   "value": 0.101769,
+   "value": 0.101786,
    "observations": 252
   },
   "000063|ARQQ": {
-   "value": 0.04297,
+   "value": 0.043219,
    "observations": 252
   },
   "000063|AVGO": {
-   "value": 0.100515,
+   "value": 0.100537,
    "observations": 252
   },
   "000063|AXTI": {
-   "value": 0.085533,
+   "value": 0.085575,
    "observations": 252
   },
   "000063|CGNX": {
-   "value": 0.126448,
+   "value": 0.126468,
    "observations": 252
   },
   "000063|CIEN": {
-   "value": 0.075255,
+   "value": 0.075264,
    "observations": 252
   },
   "000063|COHR": {
-   "value": 0.164935,
+   "value": 0.164972,
    "observations": 252
   },
   "000063|CRDO": {
-   "value": 0.181327,
+   "value": 0.181337,
    "observations": 252
   },
   "000063|CRWV": {
-   "value": 0.171892,
+   "value": 0.17194,
    "observations": 252
   },
   "000063|DNA": {
-   "value": 0.058902,
+   "value": 0.058925,
    "observations": 252
   },
   "000063|EIKN": {
-   "value": -0.101664,
+   "value": -0.101629,
    "observations": 193
   },
   "000063|FN": {
-   "value": 0.084078,
+   "value": 0.084111,
    "observations": 252
   },
   "000063|GENB": {
-   "value": -0.020246,
+   "value": -0.020196,
    "observations": 183
   },
   "000063|GLW": {
-   "value": 0.153928,
+   "value": 0.153969,
    "observations": 252
   },
   "000063|GOOGL": {
-   "value": 0.117371,
+   "value": 0.117375,
    "observations": 252
   },
   "000063|HQ": {
-   "value": 0.133227,
+   "value": 0.13332,
    "observations": 168
   },
   "000063|HSAI": {
-   "value": 0.139555,
+   "value": 0.139582,
    "observations": 252
   },
   "000063|IBM": {
-   "value": -0.129597,
+   "value": -0.129444,
    "observations": 252
   },
   "000063|ILMN": {
-   "value": 0.055812,
+   "value": 0.055829,
    "observations": 252
   },
   "000063|INFQ": {
-   "value": 0.062625,
+   "value": 0.062734,
    "observations": 187
   },
   "000063|IONQ": {
-   "value": 0.025434,
+   "value": 0.025612,
    "observations": 252
   },
   "000063|IOVA": {
-   "value": 0.002133,
+   "value": 0.002119,
    "observations": 252
   },
   "000063|IPGP": {
-   "value": 0.18722,
+   "value": 0.187268,
    "observations": 252
   },
   "000063|LASR": {
-   "value": 0.078825,
+   "value": 0.078883,
    "observations": 252
   },
   "000063|LITE": {
-   "value": 0.092466,
+   "value": 0.092503,
    "observations": 252
   },
   "000063|LPTH": {
-   "value": 0.105313,
+   "value": 0.105351,
    "observations": 252
   },
   "000063|MP": {
-   "value": 0.078394,
+   "value": 0.078434,
    "observations": 252
   },
   "000063|MQ": {
-   "value": -0.139486,
+   "value": -0.139512,
    "observations": 252
   },
   "000063|MRVL": {
-   "value": 0.124747,
+   "value": 0.124798,
    "observations": 252
   },
   "000063|MSFT": {
-   "value": -0.047147,
+   "value": -0.047203,
    "observations": 252
   },
   "000063|MTSI": {
-   "value": 0.136923,
+   "value": 0.136994,
    "observations": 252
   },
   "000063|MXL": {
-   "value": 0.110136,
+   "value": 0.110176,
    "observations": 252
   },
   "000063|NU": {
-   "value": 0.063263,
+   "value": 0.063213,
    "observations": 252
   },
   "000063|NVDA": {
-   "value": 0.154279,
+   "value": 0.15427,
    "observations": 252
   },
   "000063|OUST": {
-   "value": 0.098483,
+   "value": 0.098506,
    "observations": 252
   },
   "000063|POET": {
-   "value": -0.003886,
+   "value": -0.003874,
    "observations": 252
   },
   "000063|QBTS": {
-   "value": 0.014377,
+   "value": 0.014492,
    "observations": 252
   },
   "000063|QNT": {
-   "value": 0.052582,
+   "value": 0.053015,
    "observations": 120
   },
   "000063|QTUM": {
-   "value": 0.169392,
+   "value": 0.169506,
    "observations": 252
   },
   "000063|QUBT": {
-   "value": 0.004503,
+   "value": 0.00462,
    "observations": 252
   },
   "000063|RGTI": {
-   "value": 0.015925,
+   "value": 0.016068,
    "observations": 252
   },
   "000063|RLAY": {
-   "value": -0.036279,
+   "value": -0.036251,
    "observations": 252
   },
   "000063|RXRX": {
-   "value": 0.046847,
+   "value": 0.046867,
    "observations": 252
   },
   "000063|SDGR": {
-   "value": 0.018655,
+   "value": 0.018486,
    "observations": 252
   },
   "000063|SERV": {
-   "value": 0.047058,
+   "value": 0.04702,
    "observations": 252
   },
   "000063|SMTC": {
-   "value": 0.189487,
+   "value": 0.189548,
    "observations": 252
   },
   "000063|SOFI": {
-   "value": 0.021424,
+   "value": 0.021394,
    "observations": 252
   },
   "000063|SYM": {
-   "value": 0.098235,
+   "value": 0.098184,
    "observations": 252
   },
   "000063|TEM": {
-   "value": 0.057072,
+   "value": 0.057093,
    "observations": 252
   },
   "000063|TSEM": {
-   "value": 0.124255,
+   "value": 0.124283,
    "observations": 252
   },
   "000063|TSLA": {
-   "value": 0.152189,
+   "value": 0.152192,
    "observations": 252
   },
   "000063|TWST": {
-   "value": 0.05282,
+   "value": 0.052814,
    "observations": 252
   },
   "000063|TXG": {
-   "value": 0.121909,
+   "value": 0.121856,
    "observations": 252
   },
   "000063|XNDU": {
-   "value": 0.107684,
+   "value": 0.107754,
    "observations": 167
   },
   "002281|300308": {
-   "value": 0.618823,
+   "value": 0.624915,
    "observations": 252
   },
   "002281|300394": {
-   "value": 0.619788,
+   "value": 0.627317,
    "observations": 252
   },
   "002281|300502": {
-   "value": 0.575627,
+   "value": 0.581224,
    "observations": 252
   },
   "002281|3081": {
-   "value": 0.334568,
+   "value": 0.343646,
    "observations": 252
   },
   "002281|4979": {
-   "value": 0.272493,
+   "value": 0.268351,
    "observations": 252
   },
   "002281|5801": {
-   "value": 0.38972,
+   "value": 0.395532,
    "observations": 252
   },
   "002281|5802": {
-   "value": 0.366075,
+   "value": 0.368698,
    "observations": 252
   },
   "002281|5803": {
-   "value": 0.339973,
+   "value": 0.343927,
    "observations": 252
   },
   "002281|6268.T": {
-   "value": 0.356851,
+   "value": 0.36587,
    "observations": 252
   },
   "002281|6324.T": {
-   "value": 0.321032,
+   "value": 0.331975,
    "observations": 252
   },
   "002281|6506.T": {
-   "value": 0.379916,
+   "value": 0.38828,
    "observations": 252
   },
   "002281|6861.T": {
-   "value": 0.270916,
+   "value": 0.279084,
    "observations": 252
   },
   "002281|688498": {
-   "value": 0.633594,
+   "value": 0.634063,
    "observations": 252
   },
   "002281|6954.T": {
-   "value": 0.334537,
+   "value": 0.341216,
    "observations": 252
   },
   "002281|6965": {
-   "value": 0.309438,
+   "value": 0.312252,
    "observations": 252
   },
   "002281|9880.HK": {
-   "value": 0.332257,
+   "value": 0.342971,
    "observations": 252
   },
   "002281|AAOI": {
-   "value": 0.208995,
+   "value": 0.208993,
    "observations": 252
   },
   "002281|ABCL": {
-   "value": 0.053237,
+   "value": 0.053228,
    "observations": 252
   },
   "002281|ABSI": {
-   "value": 0.11145,
+   "value": 0.111436,
    "observations": 252
   },
   "002281|ALAB": {
-   "value": 0.195148,
+   "value": 0.195162,
    "observations": 252
   },
   "002281|AMAT": {
-   "value": 0.201312,
+   "value": 0.201332,
    "observations": 252
   },
   "002281|AMZN": {
-   "value": 0.072224,
+   "value": 0.0722,
    "observations": 252
   },
   "002281|ANET": {
-   "value": 0.165338,
+   "value": 0.16534,
    "observations": 252
   },
   "002281|ARQQ": {
-   "value": 0.17847,
+   "value": 0.1786,
    "observations": 252
   },
   "002281|AVGO": {
-   "value": 0.238934,
+   "value": 0.238935,
    "observations": 252
   },
   "002281|AXTI": {
-   "value": 0.220338,
+   "value": 0.220352,
    "observations": 252
   },
   "002281|CGNX": {
-   "value": 0.191254,
+   "value": 0.191256,
    "observations": 252
   },
   "002281|CIEN": {
-   "value": 0.218184,
+   "value": 0.21818,
    "observations": 252
   },
   "002281|COHR": {
-   "value": 0.293165,
+   "value": 0.293172,
    "observations": 252
   },
   "002281|CRDO": {
-   "value": 0.200002,
+   "value": 0.199997,
    "observations": 252
   },
   "002281|CRWV": {
-   "value": 0.162943,
+   "value": 0.162962,
    "observations": 252
   },
   "002281|DNA": {
-   "value": 0.016081,
+   "value": 0.016093,
    "observations": 252
   },
   "002281|EIKN": {
-   "value": 0.003091,
+   "value": 0.00311,
    "observations": 193
   },
   "002281|FN": {
-   "value": 0.162391,
+   "value": 0.162401,
    "observations": 252
   },
   "002281|GENB": {
-   "value": 0.035937,
+   "value": 0.035961,
    "observations": 183
   },
   "002281|GLW": {
-   "value": 0.303406,
+   "value": 0.303415,
    "observations": 252
   },
   "002281|GOOGL": {
-   "value": 0.143975,
+   "value": 0.143969,
    "observations": 252
   },
   "002281|HQ": {
-   "value": 0.229962,
+   "value": 0.229997,
    "observations": 168
   },
   "002281|HSAI": {
-   "value": 0.125489,
+   "value": 0.125497,
    "observations": 252
   },
   "002281|IBM": {
-   "value": -0.124904,
+   "value": -0.124813,
    "observations": 252
   },
   "002281|ILMN": {
-   "value": 0.040399,
+   "value": 0.040406,
    "observations": 252
   },
   "002281|INFQ": {
-   "value": 0.142165,
+   "value": 0.142213,
    "observations": 187
   },
   "002281|IONQ": {
-   "value": 0.12832,
+   "value": 0.128414,
    "observations": 252
   },
   "002281|IOVA": {
-   "value": 0.032701,
+   "value": 0.032693,
    "observations": 252
   },
   "002281|IPGP": {
-   "value": 0.262876,
+   "value": 0.26289,
    "observations": 252
   },
   "002281|LASR": {
-   "value": 0.144421,
+   "value": 0.144446,
    "observations": 252
   },
   "002281|LITE": {
-   "value": 0.171843,
+   "value": 0.171856,
    "observations": 252
   },
   "002281|LPTH": {
-   "value": 0.215076,
+   "value": 0.215087,
    "observations": 252
   },
   "002281|MP": {
-   "value": 0.127109,
+   "value": 0.127125,
    "observations": 252
   },
   "002281|MQ": {
-   "value": -0.107582,
+   "value": -0.10759,
    "observations": 252
   },
   "002281|MRVL": {
-   "value": 0.267536,
+   "value": 0.267552,
    "observations": 252
   },
   "002281|MSFT": {
-   "value": -0.132539,
+   "value": -0.132564,
    "observations": 252
   },
   "002281|MTSI": {
-   "value": 0.287396,
+   "value": 0.287422,
    "observations": 252
   },
   "002281|MXL": {
-   "value": 0.220973,
+   "value": 0.220985,
    "observations": 252
   },
   "002281|NU": {
-   "value": 0.00191,
+   "value": 0.001881,
    "observations": 252
   },
   "002281|NVDA": {
-   "value": 0.190784,
+   "value": 0.19077,
    "observations": 252
   },
   "002281|OUST": {
-   "value": 0.198357,
+   "value": 0.19836,
    "observations": 252
   },
   "002281|POET": {
-   "value": 0.214414,
+   "value": 0.214412,
    "observations": 252
   },
   "002281|QBTS": {
-   "value": 0.122557,
+   "value": 0.122616,
    "observations": 252
   },
   "002281|QNT": {
-   "value": 0.254365,
+   "value": 0.254557,
    "observations": 120
   },
   "002281|QTUM": {
-   "value": 0.274706,
+   "value": 0.274756,
    "observations": 252
   },
   "002281|QUBT": {
-   "value": 0.131887,
+   "value": 0.131947,
    "observations": 252
   },
   "002281|RGTI": {
-   "value": 0.126056,
+   "value": 0.126131,
    "observations": 252
   },
   "002281|RLAY": {
-   "value": 0.044604,
+   "value": 0.044618,
    "observations": 252
   },
   "002281|RXRX": {
-   "value": 0.142633,
+   "value": 0.142637,
    "observations": 252
   },
   "002281|SDGR": {
-   "value": 0.045541,
+   "value": 0.045445,
    "observations": 252
   },
   "002281|SERV": {
-   "value": 0.058604,
+   "value": 0.05858,
    "observations": 252
   },
   "002281|SMTC": {
-   "value": 0.29089,
+   "value": 0.29091,
    "observations": 252
   },
   "002281|SOFI": {
-   "value": 0.049118,
+   "value": 0.049099,
    "observations": 252
   },
   "002281|SYM": {
-   "value": 0.064615,
+   "value": 0.064583,
    "observations": 252
   },
   "002281|TEM": {
-   "value": 0.064588,
+   "value": 0.064596,
    "observations": 252
   },
   "002281|TSEM": {
-   "value": 0.250814,
+   "value": 0.250818,
    "observations": 252
   },
   "002281|TSLA": {
-   "value": 0.174585,
+   "value": 0.174578,
    "observations": 252
   },
   "002281|TWST": {
-   "value": 0.006505,
+   "value": 0.006501,
    "observations": 252
   },
   "002281|TXG": {
-   "value": 0.11776,
+   "value": 0.117724,
    "observations": 252
   },
   "002281|XNDU": {
-   "value": 0.071053,
+   "value": 0.071083,
    "observations": 167
   },
   "300308|300394": {
-   "value": 0.711139,
+   "value": 0.716045,
    "observations": 252
   },
   "300308|300502": {
-   "value": 0.862516,
+   "value": 0.864015,
    "observations": 252
   },
   "300308|3081": {
-   "value": 0.326193,
+   "value": 0.335426,
    "observations": 252
   },
   "300308|4979": {
-   "value": 0.278019,
+   "value": 0.274373,
    "observations": 252
   },
   "300308|5801": {
-   "value": 0.416445,
+   "value": 0.421682,
    "observations": 252
   },
   "300308|5802": {
-   "value": 0.388604,
+   "value": 0.390133,
    "observations": 252
   },
   "300308|5803": {
-   "value": 0.350916,
+   "value": 0.353907,
    "observations": 252
   },
   "300308|6268.T": {
-   "value": 0.367466,
+   "value": 0.375747,
    "observations": 252
   },
   "300308|6324.T": {
-   "value": 0.326445,
+   "value": 0.336705,
    "observations": 252
   },
   "300308|6506.T": {
-   "value": 0.346641,
+   "value": 0.355671,
    "observations": 252
   },
   "300308|6861.T": {
-   "value": 0.252408,
+   "value": 0.259419,
    "observations": 252
   },
   "300308|688498": {
-   "value": 0.710745,
+   "value": 0.710054,
    "observations": 252
   },
   "300308|6954.T": {
-   "value": 0.326933,
+   "value": 0.333254,
    "observations": 252
   },
   "300308|6965": {
-   "value": 0.394855,
+   "value": 0.396737,
    "observations": 252
   },
   "300308|9880.HK": {
-   "value": 0.327117,
+   "value": 0.337942,
    "observations": 252
   },
   "300308|AAOI": {
-   "value": 0.301323,
+   "value": 0.301334,
    "observations": 252
   },
   "300308|ABCL": {
-   "value": 0.017611,
+   "value": 0.017604,
    "observations": 252
   },
   "300308|ABSI": {
-   "value": 0.159482,
+   "value": 0.159474,
    "observations": 252
   },
   "300308|ALAB": {
-   "value": 0.29766,
+   "value": 0.297687,
    "observations": 252
   },
   "300308|AMAT": {
-   "value": 0.316105,
+   "value": 0.316138,
    "observations": 252
   },
   "300308|AMZN": {
-   "value": 0.131351,
+   "value": 0.131332,
    "observations": 252
   },
   "300308|ANET": {
-   "value": 0.264003,
+   "value": 0.264015,
    "observations": 252
   },
   "300308|ARQQ": {
-   "value": 0.136152,
+   "value": 0.136294,
    "observations": 252
   },
   "300308|AVGO": {
-   "value": 0.271761,
+   "value": 0.271776,
    "observations": 252
   },
   "300308|AXTI": {
-   "value": 0.297016,
+   "value": 0.297043,
    "observations": 252
   },
   "300308|CGNX": {
-   "value": 0.164451,
+   "value": 0.164463,
    "observations": 252
   },
   "300308|CIEN": {
-   "value": 0.276349,
+   "value": 0.276357,
    "observations": 252
   },
   "300308|COHR": {
-   "value": 0.370703,
+   "value": 0.370727,
    "observations": 252
   },
   "300308|CRDO": {
-   "value": 0.294071,
+   "value": 0.294079,
    "observations": 252
   },
   "300308|CRWV": {
-   "value": 0.223574,
+   "value": 0.223603,
    "observations": 252
   },
   "300308|DNA": {
-   "value": 0.149052,
+   "value": 0.149067,
    "observations": 252
   },
   "300308|EIKN": {
-   "value": 0.144949,
+   "value": 0.144972,
    "observations": 193
   },
   "300308|FN": {
-   "value": 0.279722,
+   "value": 0.279743,
    "observations": 252
   },
   "300308|GENB": {
-   "value": 0.129959,
+   "value": 0.129988,
    "observations": 183
   },
   "300308|GLW": {
-   "value": 0.361955,
+   "value": 0.361981,
    "observations": 252
   },
   "300308|GOOGL": {
-   "value": 0.1778,
+   "value": 0.177803,
    "observations": 252
   },
   "300308|HQ": {
-   "value": 0.253152,
+   "value": 0.253205,
    "observations": 168
   },
   "300308|HSAI": {
-   "value": 0.181175,
+   "value": 0.181192,
    "observations": 252
   },
   "300308|IBM": {
-   "value": -0.107102,
+   "value": -0.107015,
    "observations": 252
   },
   "300308|ILMN": {
-   "value": 0.096094,
+   "value": 0.096104,
    "observations": 252
   },
   "300308|INFQ": {
-   "value": 0.178526,
+   "value": 0.178587,
    "observations": 187
   },
   "300308|IONQ": {
-   "value": 0.140337,
+   "value": 0.140439,
    "observations": 252
   },
   "300308|IOVA": {
-   "value": 0.044184,
+   "value": 0.044177,
    "observations": 252
   },
   "300308|IPGP": {
-   "value": 0.251935,
+   "value": 0.251964,
    "observations": 252
   },
   "300308|LASR": {
-   "value": 0.236241,
+   "value": 0.236277,
    "observations": 252
   },
   "300308|LITE": {
-   "value": 0.267274,
+   "value": 0.267298,
    "observations": 252
   },
   "300308|LPTH": {
-   "value": 0.214724,
+   "value": 0.214748,
    "observations": 252
   },
   "300308|MP": {
-   "value": 0.12105,
+   "value": 0.121074,
    "observations": 252
   },
   "300308|MQ": {
-   "value": -0.000134,
+   "value": -0.000147,
    "observations": 252
   },
   "300308|MRVL": {
-   "value": 0.3186,
+   "value": 0.318631,
    "observations": 252
   },
   "300308|MSFT": {
-   "value": -0.004008,
+   "value": -0.004039,
    "observations": 252
   },
   "300308|MTSI": {
-   "value": 0.342793,
+   "value": 0.342836,
    "observations": 252
   },
   "300308|MXL": {
-   "value": 0.250507,
+   "value": 0.250533,
    "observations": 252
   },
   "300308|NU": {
-   "value": 0.071246,
+   "value": 0.071218,
    "observations": 252
   },
   "300308|NVDA": {
-   "value": 0.205105,
+   "value": 0.205101,
    "observations": 252
   },
   "300308|OUST": {
-   "value": 0.281155,
+   "value": 0.28117,
    "observations": 252
   },
   "300308|POET": {
-   "value": 0.24569,
+   "value": 0.2457,
    "observations": 252
   },
   "300308|QBTS": {
-   "value": 0.163447,
+   "value": 0.163514,
    "observations": 252
   },
   "300308|QNT": {
-   "value": 0.164001,
+   "value": 0.16421,
    "observations": 120
   },
   "300308|QTUM": {
-   "value": 0.33165,
+   "value": 0.331717,
    "observations": 252
   },
   "300308|QUBT": {
-   "value": 0.155917,
+   "value": 0.155985,
    "observations": 252
   },
   "300308|RGTI": {
-   "value": 0.127774,
+   "value": 0.127856,
    "observations": 252
   },
   "300308|RLAY": {
-   "value": -0.007606,
+   "value": -0.00759,
    "observations": 252
   },
   "300308|RXRX": {
-   "value": 0.166438,
+   "value": 0.166451,
    "observations": 252
   },
   "300308|SDGR": {
-   "value": 0.078634,
+   "value": 0.078539,
    "observations": 252
   },
   "300308|SERV": {
-   "value": 0.123892,
+   "value": 0.123871,
    "observations": 252
   },
   "300308|SMTC": {
-   "value": 0.331027,
+   "value": 0.331064,
    "observations": 252
   },
   "300308|SOFI": {
-   "value": 0.112465,
+   "value": 0.112449,
    "observations": 252
   },
   "300308|SYM": {
-   "value": 0.121953,
+   "value": 0.121925,
    "observations": 252
   },
   "300308|TEM": {
-   "value": 0.076254,
+   "value": 0.076266,
    "observations": 252
   },
   "300308|TSEM": {
-   "value": 0.334354,
+   "value": 0.334373,
    "observations": 252
   },
   "300308|TSLA": {
-   "value": 0.193225,
+   "value": 0.193228,
    "observations": 252
   },
   "300308|TWST": {
-   "value": 0.051029,
+   "value": 0.051026,
    "observations": 252
   },
   "300308|TXG": {
-   "value": 0.135739,
+   "value": 0.135709,
    "observations": 252
   },
   "300308|XNDU": {
-   "value": 0.160451,
+   "value": 0.16049,
    "observations": 167
   },
   "300394|300502": {
-   "value": 0.739181,
+   "value": 0.742264,
    "observations": 252
   },
   "300394|3081": {
-   "value": 0.327282,
+   "value": 0.33518,
    "observations": 252
   },
   "300394|4979": {
-   "value": 0.26933,
+   "value": 0.267162,
    "observations": 252
   },
   "300394|5801": {
-   "value": 0.446238,
+   "value": 0.451357,
    "observations": 252
   },
   "300394|5802": {
-   "value": 0.42548,
+   "value": 0.426188,
    "observations": 252
   },
   "300394|5803": {
-   "value": 0.356851,
+   "value": 0.35941,
    "observations": 252
   },
   "300394|6268.T": {
-   "value": 0.364491,
+   "value": 0.373253,
    "observations": 252
   },
   "300394|6324.T": {
-   "value": 0.327525,
+   "value": 0.338365,
    "observations": 252
   },
   "300394|6506.T": {
-   "value": 0.345521,
+   "value": 0.355464,
    "observations": 252
   },
   "300394|6861.T": {
-   "value": 0.323289,
+   "value": 0.329499,
    "observations": 252
   },
   "300394|688498": {
-   "value": 0.682924,
+   "value": 0.681295,
    "observations": 252
   },
   "300394|6954.T": {
-   "value": 0.327686,
+   "value": 0.33431,
    "observations": 252
   },
   "300394|6965": {
-   "value": 0.368782,
+   "value": 0.370917,
    "observations": 252
   },
   "300394|9880.HK": {
-   "value": 0.298899,
+   "value": 0.312273,
    "observations": 252
   },
   "300394|AAOI": {
-   "value": 0.246607,
+   "value": 0.24661,
    "observations": 252
   },
   "300394|ABCL": {
-   "value": 0.079799,
+   "value": 0.079792,
    "observations": 252
   },
   "300394|ABSI": {
-   "value": 0.149375,
+   "value": 0.149366,
    "observations": 252
   },
   "300394|ALAB": {
-   "value": 0.20511,
+   "value": 0.205128,
    "observations": 252
   },
   "300394|AMAT": {
-   "value": 0.210913,
+   "value": 0.210935,
    "observations": 252
   },
   "300394|AMZN": {
-   "value": 0.09707,
+   "value": 0.097052,
    "observations": 252
   },
   "300394|ANET": {
-   "value": 0.178051,
+   "value": 0.178056,
    "observations": 252
   },
   "300394|ARQQ": {
-   "value": 0.167745,
+   "value": 0.167859,
    "observations": 252
   },
   "300394|AVGO": {
-   "value": 0.232551,
+   "value": 0.232559,
    "observations": 252
   },
   "300394|AXTI": {
-   "value": 0.238861,
+   "value": 0.238878,
    "observations": 252
   },
   "300394|CGNX": {
-   "value": 0.235941,
+   "value": 0.235948,
    "observations": 252
   },
   "300394|CIEN": {
-   "value": 0.251236,
+   "value": 0.251237,
    "observations": 252
   },
   "300394|COHR": {
-   "value": 0.316533,
+   "value": 0.316547,
    "observations": 252
   },
   "300394|CRDO": {
-   "value": 0.195002,
+   "value": 0.195004,
    "observations": 252
   },
   "300394|CRWV": {
-   "value": 0.240328,
+   "value": 0.240347,
    "observations": 252
   },
   "300394|DNA": {
-   "value": 0.107078,
+   "value": 0.107087,
    "observations": 252
   },
   "300394|EIKN": {
-   "value": 0.087107,
+   "value": 0.087122,
    "observations": 193
   },
   "300394|FN": {
-   "value": 0.187251,
+   "value": 0.187264,
    "observations": 252
   },
   "300394|GENB": {
-   "value": 0.145819,
+   "value": 0.14584,
    "observations": 183
   },
   "300394|GLW": {
-   "value": 0.314526,
+   "value": 0.314541,
    "observations": 252
   },
   "300394|GOOGL": {
-   "value": 0.192526,
+   "value": 0.192525,
    "observations": 252
   },
   "300394|HQ": {
-   "value": 0.210426,
+   "value": 0.210465,
    "observations": 168
   },
   "300394|HSAI": {
-   "value": 0.171775,
+   "value": 0.171785,
    "observations": 252
   },
   "300394|IBM": {
-   "value": -0.068346,
+   "value": -0.068273,
    "observations": 252
   },
   "300394|ILMN": {
-   "value": 0.068199,
+   "value": 0.068206,
    "observations": 252
   },
   "300394|INFQ": {
-   "value": 0.139344,
+   "value": 0.139391,
    "observations": 187
   },
   "300394|IONQ": {
-   "value": 0.121272,
+   "value": 0.121354,
    "observations": 252
   },
   "300394|IOVA": {
-   "value": 0.153443,
+   "value": 0.153436,
    "observations": 252
   },
   "300394|IPGP": {
-   "value": 0.257857,
+   "value": 0.257876,
    "observations": 252
   },
   "300394|LASR": {
-   "value": 0.150251,
+   "value": 0.150276,
    "observations": 252
   },
   "300394|LITE": {
-   "value": 0.228752,
+   "value": 0.228767,
    "observations": 252
   },
   "300394|LPTH": {
-   "value": 0.194887,
+   "value": 0.194902,
    "observations": 252
   },
   "300394|MP": {
-   "value": 0.137971,
+   "value": 0.137988,
    "observations": 252
   },
   "300394|MQ": {
-   "value": -0.050122,
+   "value": -0.050132,
    "observations": 252
   },
   "300394|MRVL": {
-   "value": 0.286204,
+   "value": 0.286224,
    "observations": 252
   },
   "300394|MSFT": {
-   "value": -0.016988,
+   "value": -0.017014,
    "observations": 252
   },
   "300394|MTSI": {
-   "value": 0.276788,
+   "value": 0.276817,
    "observations": 252
   },
   "300394|MXL": {
-   "value": 0.165329,
+   "value": 0.165345,
    "observations": 252
   },
   "300394|NU": {
-   "value": 0.029781,
+   "value": 0.029757,
    "observations": 252
   },
   "300394|NVDA": {
-   "value": 0.21108,
+   "value": 0.211073,
    "observations": 252
   },
   "300394|OUST": {
-   "value": 0.234912,
+   "value": 0.234919,
    "observations": 252
   },
   "300394|POET": {
-   "value": 0.175002,
+   "value": 0.175006,
    "observations": 252
   },
   "300394|QBTS": {
-   "value": 0.149147,
+   "value": 0.149199,
    "observations": 252
   },
   "300394|QNT": {
-   "value": 0.231682,
+   "value": 0.231859,
    "observations": 120
   },
   "300394|QTUM": {
-   "value": 0.286837,
+   "value": 0.286886,
    "observations": 252
   },
   "300394|QUBT": {
-   "value": 0.109915,
+   "value": 0.109968,
    "observations": 252
   },
   "300394|RGTI": {
-   "value": 0.11581,
+   "value": 0.115875,
    "observations": 252
   },
   "300394|RLAY": {
-   "value": 0.07592,
+   "value": 0.075932,
    "observations": 252
   },
   "300394|RXRX": {
-   "value": 0.185631,
+   "value": 0.185639,
    "observations": 252
   },
   "300394|SDGR": {
-   "value": 0.099319,
+   "value": 0.09924,
    "observations": 252
   },
   "300394|SERV": {
-   "value": 0.135601,
+   "value": 0.135582,
    "observations": 252
   },
   "300394|SMTC": {
-   "value": 0.276835,
+   "value": 0.276859,
    "observations": 252
   },
   "300394|SOFI": {
-   "value": 0.059287,
+   "value": 0.059272,
    "observations": 252
   },
   "300394|SYM": {
-   "value": 0.110266,
+   "value": 0.110241,
    "observations": 252
   },
   "300394|TEM": {
-   "value": 0.052777,
+   "value": 0.052786,
    "observations": 252
   },
   "300394|TSEM": {
-   "value": 0.266621,
+   "value": 0.266631,
    "observations": 252
   },
   "300394|TSLA": {
-   "value": 0.180805,
+   "value": 0.180804,
    "observations": 252
   },
   "300394|TWST": {
-   "value": 0.075711,
+   "value": 0.075707,
    "observations": 252
   },
   "300394|TXG": {
-   "value": 0.136058,
+   "value": 0.136031,
    "observations": 252
   },
   "300394|XNDU": {
-   "value": 0.192549,
+   "value": 0.192577,
    "observations": 167
   },
   "300502|3081": {
-   "value": 0.298704,
+   "value": 0.306959,
    "observations": 252
   },
   "300502|4979": {
-   "value": 0.231953,
+   "value": 0.229607,
    "observations": 252
   },
   "300502|5801": {
-   "value": 0.426706,
+   "value": 0.431242,
    "observations": 252
   },
   "300502|5802": {
-   "value": 0.375243,
+   "value": 0.379111,
    "observations": 252
   },
   "300502|5803": {
-   "value": 0.34593,
+   "value": 0.350437,
    "observations": 252
   },
   "300502|6268.T": {
-   "value": 0.298167,
+   "value": 0.30578,
    "observations": 252
   },
   "300502|6324.T": {
-   "value": 0.336914,
+   "value": 0.344962,
    "observations": 252
   },
   "300502|6506.T": {
-   "value": 0.299645,
+   "value": 0.306043,
    "observations": 252
   },
   "300502|6861.T": {
-   "value": 0.232636,
+   "value": 0.240317,
    "observations": 252
   },
   "300502|688498": {
-   "value": 0.705485,
+   "value": 0.705334,
    "observations": 252
   },
   "300502|6954.T": {
-   "value": 0.28843,
+   "value": 0.294171,
    "observations": 252
   },
   "300502|6965": {
-   "value": 0.365222,
+   "value": 0.367486,
    "observations": 252
   },
   "300502|9880.HK": {
-   "value": 0.348041,
+   "value": 0.35623,
    "observations": 252
   },
   "300502|AAOI": {
-   "value": 0.244866,
+   "value": 0.244877,
    "observations": 252
   },
   "300502|ABCL": {
-   "value": 0.004222,
+   "value": 0.004215,
    "observations": 252
   },
   "300502|ABSI": {
-   "value": 0.131114,
+   "value": 0.131107,
    "observations": 252
   },
   "300502|ALAB": {
-   "value": 0.250304,
+   "value": 0.25033,
    "observations": 252
   },
   "300502|AMAT": {
-   "value": 0.291379,
+   "value": 0.291411,
    "observations": 252
   },
   "300502|AMZN": {
-   "value": 0.097576,
+   "value": 0.097558,
    "observations": 252
   },
   "300502|ANET": {
-   "value": 0.233367,
+   "value": 0.233379,
    "observations": 252
   },
   "300502|ARQQ": {
-   "value": 0.136172,
+   "value": 0.136303,
    "observations": 252
   },
   "300502|AVGO": {
-   "value": 0.214474,
+   "value": 0.214489,
    "observations": 252
   },
   "300502|AXTI": {
-   "value": 0.282342,
+   "value": 0.282368,
    "observations": 252
   },
   "300502|CGNX": {
-   "value": 0.161577,
+   "value": 0.161589,
    "observations": 252
   },
   "300502|CIEN": {
-   "value": 0.243646,
+   "value": 0.243655,
    "observations": 252
   },
   "300502|COHR": {
-   "value": 0.346009,
+   "value": 0.346034,
    "observations": 252
   },
   "300502|CRDO": {
-   "value": 0.261387,
+   "value": 0.261396,
    "observations": 252
   },
   "300502|CRWV": {
-   "value": 0.19195,
+   "value": 0.191978,
    "observations": 252
   },
   "300502|DNA": {
-   "value": 0.127362,
+   "value": 0.127376,
    "observations": 252
   },
   "300502|EIKN": {
-   "value": 0.085043,
+   "value": 0.085063,
    "observations": 193
   },
   "300502|FN": {
-   "value": 0.22769,
+   "value": 0.227711,
    "observations": 252
   },
   "300502|GENB": {
-   "value": 0.086902,
+   "value": 0.086929,
    "observations": 183
   },
   "300502|GLW": {
-   "value": 0.319648,
+   "value": 0.319674,
    "observations": 252
   },
   "300502|GOOGL": {
-   "value": 0.177179,
+   "value": 0.177183,
    "observations": 252
   },
   "300502|HQ": {
-   "value": 0.188666,
+   "value": 0.188714,
    "observations": 168
   },
   "300502|HSAI": {
-   "value": 0.167737,
+   "value": 0.167753,
    "observations": 252
   },
   "300502|IBM": {
-   "value": -0.109744,
+   "value": -0.109666,
    "observations": 252
   },
   "300502|ILMN": {
-   "value": 0.101908,
+   "value": 0.101918,
    "observations": 252
   },
   "300502|INFQ": {
-   "value": 0.127694,
+   "value": 0.127749,
    "observations": 187
   },
   "300502|IONQ": {
-   "value": 0.095305,
+   "value": 0.095399,
    "observations": 252
   },
   "300502|IOVA": {
-   "value": 0.040521,
+   "value": 0.040515,
    "observations": 252
   },
   "300502|IPGP": {
-   "value": 0.216941,
+   "value": 0.216969,
    "observations": 252
   },
   "300502|LASR": {
-   "value": 0.160856,
+   "value": 0.160888,
    "observations": 252
   },
   "300502|LITE": {
-   "value": 0.232783,
+   "value": 0.232806,
    "observations": 252
   },
   "300502|LPTH": {
-   "value": 0.150999,
+   "value": 0.151021,
    "observations": 252
   },
   "300502|MP": {
-   "value": 0.081822,
+   "value": 0.081844,
    "observations": 252
   },
   "300502|MQ": {
-   "value": -0.014062,
+   "value": -0.014074,
    "observations": 252
   },
   "300502|MRVL": {
-   "value": 0.300407,
+   "value": 0.300438,
    "observations": 252
   },
   "300502|MSFT": {
-   "value": -0.056827,
+   "value": -0.056856,
    "observations": 252
   },
   "300502|MTSI": {
-   "value": 0.330437,
+   "value": 0.330479,
    "observations": 252
   },
   "300502|MXL": {
-   "value": 0.167314,
+   "value": 0.167337,
    "observations": 252
   },
   "300502|NU": {
-   "value": 0.057853,
+   "value": 0.057828,
    "observations": 252
   },
   "300502|NVDA": {
-   "value": 0.166899,
-   "observations": 252
-  },
-  "300502|OUST": {
-   "value": 0.258719,
-   "observations": 252
-  },
-  "300502|POET": {
-   "value": 0.160003,
-   "observations": 252
-  },
-  "300502|QBTS": {
-   "value": 0.12978,
-   "observations": 252
-  },
-  "300502|QNT": {
-   "value": 0.162504,
-   "observations": 120
-  },
-  "300502|QTUM": {
-   "value": 0.289278,
-   "observations": 252
-  },
-  "300502|QUBT": {
-   "value": 0.080769,
-   "observations": 252
-  },
-  "300502|RGTI": {
-   "value": 0.084478,
-   "observations": 252
-  },
-  "300502|RLAY": {
-   "value": 0.000467,
-   "observations": 252
-  },
-  "300502|RXRX": {
-   "value": 0.114965,
-   "observations": 252
-  },
-  "300502|SDGR": {
-   "value": 0.078322,
-   "observations": 252
-  },
-  "300502|SERV": {
-   "value": 0.096239,
-   "observations": 252
-  },
-  "300502|SMTC": {
-   "value": 0.316743,
-   "observations": 252
-  },
-  "300502|SOFI": {
-   "value": 0.064839,
-   "observations": 252
-  },
-  "300502|SYM": {
-   "value": 0.101858,
-   "observations": 252
-  },
-  "300502|TEM": {
-   "value": 0.036759,
-   "observations": 252
-  },
-  "300502|TSEM": {
-   "value": 0.301634,
-   "observations": 252
-  },
-  "300502|TSLA": {
-   "value": 0.16478,
-   "observations": 252
-  },
-  "300502|TWST": {
-   "value": 0.082157,
-   "observations": 252
-  },
-  "300502|TXG": {
-   "value": 0.119044,
-   "observations": 252
-  },
-  "300502|XNDU": {
-   "value": 0.16586,
-   "observations": 167
-  },
-  "3081|4979": {
-   "value": 0.721,
-   "observations": 252
-  },
-  "3081|5801": {
-   "value": 0.573137,
-   "observations": 252
-  },
-  "3081|5802": {
-   "value": 0.481985,
-   "observations": 252
-  },
-  "3081|5803": {
-   "value": 0.452383,
-   "observations": 252
-  },
-  "3081|6268.T": {
-   "value": 0.380666,
-   "observations": 252
-  },
-  "3081|6324.T": {
-   "value": 0.371405,
-   "observations": 252
-  },
-  "3081|6506.T": {
-   "value": 0.374333,
-   "observations": 252
-  },
-  "3081|6861.T": {
-   "value": 0.188147,
-   "observations": 252
-  },
-  "3081|688498": {
-   "value": 0.314675,
-   "observations": 252
-  },
-  "3081|6954.T": {
-   "value": 0.264859,
-   "observations": 252
-  },
-  "3081|6965": {
-   "value": 0.38634,
-   "observations": 252
-  },
-  "3081|9880.HK": {
-   "value": 0.247831,
-   "observations": 252
-  },
-  "3081|AAOI": {
-   "value": 0.187135,
-   "observations": 252
-  },
-  "3081|ABCL": {
-   "value": 0.102736,
-   "observations": 252
-  },
-  "3081|ABSI": {
-   "value": 0.016672,
-   "observations": 252
-  },
-  "3081|ALAB": {
-   "value": 0.109888,
-   "observations": 252
-  },
-  "3081|AMAT": {
-   "value": 0.180295,
-   "observations": 252
-  },
-  "3081|AMZN": {
-   "value": 0.024891,
-   "observations": 252
-  },
-  "3081|ANET": {
-   "value": 0.221173,
-   "observations": 252
-  },
-  "3081|ARQQ": {
-   "value": 0.05683,
-   "observations": 252
-  },
-  "3081|AVGO": {
-   "value": 0.214732,
-   "observations": 252
-  },
-  "3081|AXTI": {
-   "value": 0.123507,
-   "observations": 252
-  },
-  "3081|CGNX": {
-   "value": 0.159626,
-   "observations": 252
-  },
-  "3081|CIEN": {
-   "value": 0.188147,
-   "observations": 252
-  },
-  "3081|COHR": {
-   "value": 0.188502,
-   "observations": 252
-  },
-  "3081|CRDO": {
-   "value": 0.146206,
-   "observations": 252
-  },
-  "3081|CRWV": {
-   "value": 0.158804,
-   "observations": 252
-  },
-  "3081|DNA": {
-   "value": 0.014071,
-   "observations": 252
-  },
-  "3081|EIKN": {
-   "value": 0.062507,
-   "observations": 194
-  },
-  "3081|FN": {
-   "value": 0.098893,
-   "observations": 252
-  },
-  "3081|GENB": {
-   "value": 0.072263,
-   "observations": 186
-  },
-  "3081|GLW": {
-   "value": 0.147224,
-   "observations": 252
-  },
-  "3081|GOOGL": {
-   "value": 0.082681,
-   "observations": 252
-  },
-  "3081|HQ": {
-   "value": 0.1095,
-   "observations": 171
-  },
-  "3081|HSAI": {
-   "value": 0.040685,
-   "observations": 252
-  },
-  "3081|IBM": {
-   "value": -0.069146,
-   "observations": 252
-  },
-  "3081|ILMN": {
-   "value": 0.089338,
-   "observations": 252
-  },
-  "3081|INFQ": {
-   "value": 0.083134,
-   "observations": 190
-  },
-  "3081|IONQ": {
-   "value": 0.058323,
-   "observations": 252
-  },
-  "3081|IOVA": {
-   "value": 0.037322,
-   "observations": 252
-  },
-  "3081|IPGP": {
-   "value": 0.112629,
-   "observations": 252
-  },
-  "3081|LASR": {
-   "value": 0.108717,
-   "observations": 252
-  },
-  "3081|LITE": {
-   "value": 0.112344,
-   "observations": 252
-  },
-  "3081|LPTH": {
-   "value": 0.057019,
-   "observations": 252
-  },
-  "3081|MP": {
-   "value": 0.128012,
-   "observations": 252
-  },
-  "3081|MQ": {
-   "value": -0.105664,
-   "observations": 252
-  },
-  "3081|MRVL": {
-   "value": 0.166061,
-   "observations": 252
-  },
-  "3081|MSFT": {
-   "value": -0.061222,
-   "observations": 252
-  },
-  "3081|MTSI": {
-   "value": 0.197555,
-   "observations": 252
-  },
-  "3081|MXL": {
-   "value": 0.104804,
-   "observations": 252
-  },
-  "3081|NU": {
-   "value": -0.0133,
-   "observations": 252
-  },
-  "3081|NVDA": {
-   "value": 0.123059,
-   "observations": 252
-  },
-  "3081|OUST": {
-   "value": 0.129841,
-   "observations": 252
-  },
-  "3081|POET": {
-   "value": 0.199922,
-   "observations": 252
-  },
-  "3081|QBTS": {
-   "value": 0.049696,
-   "observations": 252
-  },
-  "3081|QNT": {
-   "value": 0.250784,
-   "observations": 121
-  },
-  "3081|QTUM": {
-   "value": 0.177368,
-   "observations": 252
-  },
-  "3081|QUBT": {
-   "value": 0.079718,
-   "observations": 252
-  },
-  "3081|RGTI": {
-   "value": 0.052715,
-   "observations": 252
-  },
-  "3081|RLAY": {
-   "value": 0.140777,
-   "observations": 252
-  },
-  "3081|RXRX": {
-   "value": 0.107344,
-   "observations": 252
-  },
-  "3081|SDGR": {
-   "value": 0.091216,
-   "observations": 252
-  },
-  "3081|SERV": {
-   "value": 0.045495,
-   "observations": 252
-  },
-  "3081|SMTC": {
-   "value": 0.195403,
-   "observations": 252
-  },
-  "3081|SOFI": {
-   "value": 0.074847,
-   "observations": 252
-  },
-  "3081|SYM": {
-   "value": 0.044378,
-   "observations": 252
-  },
-  "3081|TEM": {
-   "value": 0.02328,
-   "observations": 252
-  },
-  "3081|TSEM": {
-   "value": 0.134227,
-   "observations": 252
-  },
-  "3081|TSLA": {
-   "value": 0.048921,
-   "observations": 252
-  },
-  "3081|TWST": {
-   "value": 0.086773,
-   "observations": 252
-  },
-  "3081|TXG": {
-   "value": 0.061933,
-   "observations": 252
-  },
-  "3081|XNDU": {
-   "value": 0.076006,
-   "observations": 170
-  },
-  "4979|5801": {
-   "value": 0.540164,
-   "observations": 252
-  },
-  "4979|5802": {
-   "value": 0.471682,
-   "observations": 252
-  },
-  "4979|5803": {
-   "value": 0.455348,
-   "observations": 252
-  },
-  "4979|6268.T": {
-   "value": 0.396422,
-   "observations": 252
-  },
-  "4979|6324.T": {
-   "value": 0.396014,
-   "observations": 252
-  },
-  "4979|6506.T": {
-   "value": 0.405317,
-   "observations": 252
-  },
-  "4979|6861.T": {
-   "value": 0.22429,
-   "observations": 252
-  },
-  "4979|688498": {
-   "value": 0.295992,
-   "observations": 252
-  },
-  "4979|6954.T": {
-   "value": 0.244773,
-   "observations": 252
-  },
-  "4979|6965": {
-   "value": 0.341878,
-   "observations": 252
-  },
-  "4979|9880.HK": {
-   "value": 0.248072,
-   "observations": 252
-  },
-  "4979|AAOI": {
-   "value": 0.197217,
-   "observations": 252
-  },
-  "4979|ABCL": {
-   "value": 0.156055,
-   "observations": 252
-  },
-  "4979|ABSI": {
-   "value": 0.080703,
-   "observations": 252
-  },
-  "4979|ALAB": {
-   "value": 0.106496,
-   "observations": 252
-  },
-  "4979|AMAT": {
-   "value": 0.18229,
-   "observations": 252
-  },
-  "4979|AMZN": {
-   "value": 0.078587,
-   "observations": 252
-  },
-  "4979|ANET": {
-   "value": 0.169222,
-   "observations": 252
-  },
-  "4979|ARQQ": {
-   "value": 0.119888,
-   "observations": 252
-  },
-  "4979|AVGO": {
-   "value": 0.200264,
-   "observations": 252
-  },
-  "4979|AXTI": {
-   "value": 0.172657,
-   "observations": 252
-  },
-  "4979|CGNX": {
-   "value": 0.147879,
-   "observations": 252
-  },
-  "4979|CIEN": {
-   "value": 0.16724,
-   "observations": 252
-  },
-  "4979|COHR": {
-   "value": 0.187291,
-   "observations": 252
-  },
-  "4979|CRDO": {
-   "value": 0.152904,
-   "observations": 252
-  },
-  "4979|CRWV": {
-   "value": 0.191012,
-   "observations": 252
-  },
-  "4979|DNA": {
-   "value": 0.168905,
-   "observations": 252
-  },
-  "4979|EIKN": {
-   "value": 0.074738,
-   "observations": 194
-  },
-  "4979|FN": {
-   "value": 0.124704,
-   "observations": 252
-  },
-  "4979|GENB": {
-   "value": 0.138568,
-   "observations": 186
-  },
-  "4979|GLW": {
-   "value": 0.153451,
-   "observations": 252
-  },
-  "4979|GOOGL": {
-   "value": 0.136846,
-   "observations": 252
-  },
-  "4979|HQ": {
-   "value": 0.147733,
-   "observations": 171
-  },
-  "4979|HSAI": {
-   "value": 0.098874,
-   "observations": 252
-  },
-  "4979|IBM": {
-   "value": 0.053745,
-   "observations": 252
-  },
-  "4979|ILMN": {
-   "value": 0.111776,
-   "observations": 252
-  },
-  "4979|INFQ": {
-   "value": 0.13956,
-   "observations": 190
-  },
-  "4979|IONQ": {
-   "value": 0.143592,
-   "observations": 252
-  },
-  "4979|IOVA": {
-   "value": 0.055661,
-   "observations": 252
-  },
-  "4979|IPGP": {
-   "value": 0.090456,
-   "observations": 252
-  },
-  "4979|LASR": {
-   "value": 0.109265,
-   "observations": 252
-  },
-  "4979|LITE": {
-   "value": 0.16411,
-   "observations": 252
-  },
-  "4979|LPTH": {
-   "value": 0.133679,
-   "observations": 252
-  },
-  "4979|MP": {
-   "value": 0.175573,
-   "observations": 252
-  },
-  "4979|MQ": {
-   "value": -0.005989,
-   "observations": 252
-  },
-  "4979|MRVL": {
-   "value": 0.135263,
-   "observations": 252
-  },
-  "4979|MSFT": {
-   "value": 0.004052,
-   "observations": 252
-  },
-  "4979|MTSI": {
-   "value": 0.158129,
-   "observations": 252
-  },
-  "4979|MXL": {
-   "value": 0.152719,
-   "observations": 252
-  },
-  "4979|NU": {
-   "value": 0.05247,
-   "observations": 252
-  },
-  "4979|NVDA": {
-   "value": 0.114036,
-   "observations": 252
-  },
-  "4979|OUST": {
-   "value": 0.143644,
-   "observations": 252
-  },
-  "4979|POET": {
-   "value": 0.202148,
-   "observations": 252
-  },
-  "4979|QBTS": {
-   "value": 0.157966,
-   "observations": 252
-  },
-  "4979|QNT": {
-   "value": 0.197355,
-   "observations": 121
-  },
-  "4979|QTUM": {
-   "value": 0.22502,
-   "observations": 252
-  },
-  "4979|QUBT": {
-   "value": 0.142576,
-   "observations": 252
-  },
-  "4979|RGTI": {
-   "value": 0.134121,
-   "observations": 252
-  },
-  "4979|RLAY": {
-   "value": 0.109284,
-   "observations": 252
-  },
-  "4979|RXRX": {
-   "value": 0.188231,
-   "observations": 252
-  },
-  "4979|SDGR": {
-   "value": 0.1878,
-   "observations": 252
-  },
-  "4979|SERV": {
-   "value": 0.105031,
-   "observations": 252
-  },
-  "4979|SMTC": {
-   "value": 0.186479,
-   "observations": 252
-  },
-  "4979|SOFI": {
-   "value": 0.14532,
-   "observations": 252
-  },
-  "4979|SYM": {
-   "value": 0.094651,
-   "observations": 252
-  },
-  "4979|TEM": {
-   "value": 0.116641,
-   "observations": 252
-  },
-  "4979|TSEM": {
-   "value": 0.148949,
-   "observations": 252
-  },
-  "4979|TSLA": {
-   "value": 0.064575,
-   "observations": 252
-  },
-  "4979|TWST": {
-   "value": 0.194438,
-   "observations": 252
-  },
-  "4979|TXG": {
-   "value": 0.16284,
-   "observations": 252
-  },
-  "4979|XNDU": {
-   "value": 0.11017,
-   "observations": 170
-  },
-  "5801|5802": {
-   "value": 0.798743,
-   "observations": 252
-  },
-  "5801|5803": {
-   "value": 0.765507,
-   "observations": 252
-  },
-  "5801|6268.T": {
-   "value": 0.557391,
-   "observations": 252
-  },
-  "5801|6324.T": {
-   "value": 0.580341,
-   "observations": 252
-  },
-  "5801|6506.T": {
-   "value": 0.55214,
-   "observations": 252
-  },
-  "5801|6861.T": {
-   "value": 0.380757,
-   "observations": 252
-  },
-  "5801|688498": {
-   "value": 0.399454,
-   "observations": 252
-  },
-  "5801|6954.T": {
-   "value": 0.469082,
-   "observations": 252
-  },
-  "5801|6965": {
-   "value": 0.574189,
-   "observations": 252
-  },
-  "5801|9880.HK": {
-   "value": 0.355717,
-   "observations": 252
-  },
-  "5801|AAOI": {
-   "value": 0.261642,
-   "observations": 252
-  },
-  "5801|ABCL": {
-   "value": 0.063992,
-   "observations": 252
-  },
-  "5801|ABSI": {
-   "value": 0.04619,
-   "observations": 252
-  },
-  "5801|ALAB": {
-   "value": 0.191904,
-   "observations": 252
-  },
-  "5801|AMAT": {
-   "value": 0.316432,
-   "observations": 252
-  },
-  "5801|AMZN": {
-   "value": 0.07941,
-   "observations": 252
-  },
-  "5801|ANET": {
-   "value": 0.290005,
-   "observations": 252
-  },
-  "5801|ARQQ": {
-   "value": 0.061754,
-   "observations": 252
-  },
-  "5801|AVGO": {
-   "value": 0.207341,
-   "observations": 252
-  },
-  "5801|AXTI": {
-   "value": 0.200921,
-   "observations": 252
-  },
-  "5801|CGNX": {
-   "value": 0.268889,
-   "observations": 252
-  },
-  "5801|CIEN": {
-   "value": 0.223104,
-   "observations": 252
-  },
-  "5801|COHR": {
-   "value": 0.281563,
-   "observations": 252
-  },
-  "5801|CRDO": {
-   "value": 0.229069,
-   "observations": 252
-  },
-  "5801|CRWV": {
-   "value": 0.207709,
-   "observations": 252
-  },
-  "5801|DNA": {
-   "value": 0.043125,
-   "observations": 252
-  },
-  "5801|EIKN": {
-   "value": 0.057814,
-   "observations": 193
-  },
-  "5801|FN": {
-   "value": 0.179855,
-   "observations": 252
-  },
-  "5801|GENB": {
-   "value": 0.162356,
-   "observations": 180
-  },
-  "5801|GLW": {
-   "value": 0.281866,
-   "observations": 252
-  },
-  "5801|GOOGL": {
-   "value": 0.070164,
-   "observations": 252
-  },
-  "5801|HQ": {
-   "value": 0.150523,
-   "observations": 166
-  },
-  "5801|HSAI": {
-   "value": 0.128831,
-   "observations": 252
-  },
-  "5801|IBM": {
-   "value": -0.070781,
-   "observations": 252
-  },
-  "5801|ILMN": {
-   "value": 0.043192,
-   "observations": 252
-  },
-  "5801|INFQ": {
-   "value": 0.08127,
-   "observations": 187
-  },
-  "5801|IONQ": {
-   "value": 0.043257,
-   "observations": 252
-  },
-  "5801|IOVA": {
-   "value": 0.008609,
-   "observations": 252
-  },
-  "5801|IPGP": {
-   "value": 0.268572,
-   "observations": 252
-  },
-  "5801|LASR": {
-   "value": 0.093078,
-   "observations": 252
-  },
-  "5801|LITE": {
-   "value": 0.198153,
-   "observations": 252
-  },
-  "5801|LPTH": {
-   "value": 0.138678,
-   "observations": 252
-  },
-  "5801|MP": {
-   "value": 0.140996,
-   "observations": 252
-  },
-  "5801|MQ": {
-   "value": -0.128354,
-   "observations": 252
-  },
-  "5801|MRVL": {
-   "value": 0.228165,
-   "observations": 252
-  },
-  "5801|MSFT": {
-   "value": 0.023834,
-   "observations": 252
-  },
-  "5801|MTSI": {
-   "value": 0.29392,
-   "observations": 252
-  },
-  "5801|MXL": {
-   "value": 0.188306,
-   "observations": 252
-  },
-  "5801|NU": {
-   "value": 0.036247,
-   "observations": 252
-  },
-  "5801|NVDA": {
-   "value": 0.270332,
-   "observations": 252
-  },
-  "5801|OUST": {
-   "value": 0.179885,
-   "observations": 252
-  },
-  "5801|POET": {
-   "value": 0.140668,
-   "observations": 252
-  },
-  "5801|QBTS": {
-   "value": 0.040606,
-   "observations": 252
-  },
-  "5801|QNT": {
-   "value": 0.185265,
-   "observations": 118
-  },
-  "5801|QTUM": {
-   "value": 0.281002,
-   "observations": 252
-  },
-  "5801|QUBT": {
-   "value": 0.033906,
-   "observations": 252
-  },
-  "5801|RGTI": {
-   "value": 0.028646,
-   "observations": 252
-  },
-  "5801|RLAY": {
-   "value": 0.096887,
-   "observations": 252
-  },
-  "5801|RXRX": {
-   "value": 0.040987,
-   "observations": 252
-  },
-  "5801|SDGR": {
-   "value": 0.009887,
-   "observations": 252
-  },
-  "5801|SERV": {
-   "value": 0.070538,
-   "observations": 252
-  },
-  "5801|SMTC": {
-   "value": 0.256775,
-   "observations": 252
-  },
-  "5801|SOFI": {
-   "value": 0.00661,
-   "observations": 252
-  },
-  "5801|SYM": {
-   "value": 0.062079,
-   "observations": 252
-  },
-  "5801|TEM": {
-   "value": -0.072134,
-   "observations": 252
-  },
-  "5801|TSEM": {
-   "value": 0.219911,
-   "observations": 252
-  },
-  "5801|TSLA": {
-   "value": 0.167149,
-   "observations": 252
-  },
-  "5801|TWST": {
-   "value": 0.08208,
-   "observations": 252
-  },
-  "5801|TXG": {
-   "value": 0.076566,
-   "observations": 252
-  },
-  "5801|XNDU": {
-   "value": 0.133977,
-   "observations": 165
-  },
-  "5802|5803": {
-   "value": 0.733101,
-   "observations": 252
-  },
-  "5802|6268.T": {
-   "value": 0.599327,
-   "observations": 252
-  },
-  "5802|6324.T": {
-   "value": 0.552304,
-   "observations": 252
-  },
-  "5802|6506.T": {
-   "value": 0.592644,
-   "observations": 252
-  },
-  "5802|6861.T": {
-   "value": 0.467363,
-   "observations": 252
-  },
-  "5802|688498": {
-   "value": 0.37723,
-   "observations": 252
-  },
-  "5802|6954.T": {
-   "value": 0.533136,
-   "observations": 252
-  },
-  "5802|6965": {
-   "value": 0.580526,
-   "observations": 252
-  },
-  "5802|9880.HK": {
-   "value": 0.314827,
-   "observations": 252
-  },
-  "5802|AAOI": {
-   "value": 0.246062,
-   "observations": 252
-  },
-  "5802|ABCL": {
-   "value": 0.064909,
-   "observations": 252
-  },
-  "5802|ABSI": {
-   "value": 0.058158,
-   "observations": 252
-  },
-  "5802|ALAB": {
-   "value": 0.156361,
-   "observations": 252
-  },
-  "5802|AMAT": {
-   "value": 0.269815,
-   "observations": 252
-  },
-  "5802|AMZN": {
-   "value": 0.032632,
-   "observations": 252
-  },
-  "5802|ANET": {
-   "value": 0.285985,
-   "observations": 252
-  },
-  "5802|ARQQ": {
-   "value": 0.09259,
-   "observations": 252
-  },
-  "5802|AVGO": {
-   "value": 0.187306,
-   "observations": 252
-  },
-  "5802|AXTI": {
-   "value": 0.219052,
-   "observations": 252
-  },
-  "5802|CGNX": {
-   "value": 0.239791,
-   "observations": 252
-  },
-  "5802|CIEN": {
-   "value": 0.247971,
-   "observations": 252
-  },
-  "5802|COHR": {
-   "value": 0.289587,
-   "observations": 252
-  },
-  "5802|CRDO": {
-   "value": 0.177074,
-   "observations": 252
-  },
-  "5802|CRWV": {
-   "value": 0.238015,
-   "observations": 252
-  },
-  "5802|DNA": {
-   "value": 0.114855,
-   "observations": 252
-  },
-  "5802|EIKN": {
-   "value": 0.051109,
-   "observations": 193
-  },
-  "5802|FN": {
-   "value": 0.171749,
-   "observations": 252
-  },
-  "5802|GENB": {
-   "value": 0.078686,
-   "observations": 180
-  },
-  "5802|GLW": {
-   "value": 0.267243,
-   "observations": 252
-  },
-  "5802|GOOGL": {
-   "value": 0.064443,
-   "observations": 252
-  },
-  "5802|HQ": {
-   "value": 0.165876,
-   "observations": 166
-  },
-  "5802|HSAI": {
-   "value": 0.117455,
-   "observations": 252
-  },
-  "5802|IBM": {
-   "value": -0.053087,
-   "observations": 252
-  },
-  "5802|ILMN": {
-   "value": 0.085736,
-   "observations": 252
-  },
-  "5802|INFQ": {
-   "value": 0.094857,
-   "observations": 187
-  },
-  "5802|IONQ": {
-   "value": 0.038965,
-   "observations": 252
-  },
-  "5802|IOVA": {
-   "value": -0.025313,
-   "observations": 252
-  },
-  "5802|IPGP": {
-   "value": 0.247041,
-   "observations": 252
-  },
-  "5802|LASR": {
-   "value": 0.113669,
-   "observations": 252
-  },
-  "5802|LITE": {
-   "value": 0.206995,
-   "observations": 252
-  },
-  "5802|LPTH": {
-   "value": 0.144845,
-   "observations": 252
-  },
-  "5802|MP": {
-   "value": 0.18873,
-   "observations": 252
-  },
-  "5802|MQ": {
-   "value": -0.091521,
-   "observations": 252
-  },
-  "5802|MRVL": {
-   "value": 0.201976,
-   "observations": 252
-  },
-  "5802|MSFT": {
-   "value": 0.019142,
-   "observations": 252
-  },
-  "5802|MTSI": {
-   "value": 0.253681,
-   "observations": 252
-  },
-  "5802|MXL": {
-   "value": 0.167085,
-   "observations": 252
-  },
-  "5802|NU": {
-   "value": 0.091364,
-   "observations": 252
-  },
-  "5802|NVDA": {
-   "value": 0.258537,
-   "observations": 252
-  },
-  "5802|OUST": {
-   "value": 0.128651,
-   "observations": 252
-  },
-  "5802|POET": {
-   "value": 0.147187,
-   "observations": 252
-  },
-  "5802|QBTS": {
-   "value": 0.106655,
-   "observations": 252
-  },
-  "5802|QNT": {
-   "value": 0.177439,
-   "observations": 118
-  },
-  "5802|QTUM": {
-   "value": 0.269218,
-   "observations": 252
-  },
-  "5802|QUBT": {
-   "value": 0.065354,
-   "observations": 252
-  },
-  "5802|RGTI": {
-   "value": 0.06386,
-   "observations": 252
-  },
-  "5802|RLAY": {
-   "value": 0.077903,
-   "observations": 252
-  },
-  "5802|RXRX": {
-   "value": 0.042061,
-   "observations": 252
-  },
-  "5802|SDGR": {
-   "value": 0.054605,
-   "observations": 252
-  },
-  "5802|SERV": {
-   "value": 0.09447,
-   "observations": 252
-  },
-  "5802|SMTC": {
-   "value": 0.216008,
-   "observations": 252
-  },
-  "5802|SOFI": {
-   "value": 0.014973,
-   "observations": 252
-  },
-  "5802|SYM": {
-   "value": 0.109419,
-   "observations": 252
-  },
-  "5802|TEM": {
-   "value": -0.064493,
-   "observations": 252
-  },
-  "5802|TSEM": {
-   "value": 0.1888,
-   "observations": 252
-  },
-  "5802|TSLA": {
-   "value": 0.161365,
-   "observations": 252
-  },
-  "5802|TWST": {
-   "value": 0.117322,
-   "observations": 252
-  },
-  "5802|TXG": {
-   "value": 0.097847,
-   "observations": 252
-  },
-  "5802|XNDU": {
-   "value": 0.157676,
-   "observations": 165
-  },
-  "5803|6268.T": {
-   "value": 0.540386,
-   "observations": 252
-  },
-  "5803|6324.T": {
-   "value": 0.559513,
-   "observations": 252
-  },
-  "5803|6506.T": {
-   "value": 0.5861,
-   "observations": 252
-  },
-  "5803|6861.T": {
-   "value": 0.376142,
-   "observations": 252
-  },
-  "5803|688498": {
-   "value": 0.411864,
-   "observations": 252
-  },
-  "5803|6954.T": {
-   "value": 0.48669,
-   "observations": 252
-  },
-  "5803|6965": {
-   "value": 0.483317,
-   "observations": 252
-  },
-  "5803|9880.HK": {
-   "value": 0.301114,
-   "observations": 252
-  },
-  "5803|AAOI": {
-   "value": 0.224468,
-   "observations": 252
-  },
-  "5803|ABCL": {
-   "value": 0.122318,
-   "observations": 252
-  },
-  "5803|ABSI": {
-   "value": 0.074366,
-   "observations": 252
-  },
-  "5803|ALAB": {
-   "value": 0.110316,
-   "observations": 252
-  },
-  "5803|AMAT": {
-   "value": 0.22672,
-   "observations": 252
-  },
-  "5803|AMZN": {
-   "value": 0.088231,
-   "observations": 252
-  },
-  "5803|ANET": {
-   "value": 0.209644,
-   "observations": 252
-  },
-  "5803|ARQQ": {
-   "value": 0.111759,
-   "observations": 252
-  },
-  "5803|AVGO": {
-   "value": 0.13139,
-   "observations": 252
-  },
-  "5803|AXTI": {
-   "value": 0.215445,
-   "observations": 252
-  },
-  "5803|CGNX": {
-   "value": 0.191307,
-   "observations": 252
-  },
-  "5803|CIEN": {
-   "value": 0.19717,
-   "observations": 252
-  },
-  "5803|COHR": {
-   "value": 0.282639,
-   "observations": 252
-  },
-  "5803|CRDO": {
-   "value": 0.180195,
-   "observations": 252
-  },
-  "5803|CRWV": {
-   "value": 0.180642,
-   "observations": 252
-  },
-  "5803|DNA": {
-   "value": 0.105059,
-   "observations": 252
-  },
-  "5803|EIKN": {
-   "value": 0.017355,
-   "observations": 193
-  },
-  "5803|FN": {
-   "value": 0.179643,
-   "observations": 252
-  },
-  "5803|GENB": {
-   "value": 0.179715,
-   "observations": 180
-  },
-  "5803|GLW": {
-   "value": 0.25091,
-   "observations": 252
-  },
-  "5803|GOOGL": {
-   "value": 0.027663,
-   "observations": 252
-  },
-  "5803|HQ": {
-   "value": 0.128866,
-   "observations": 166
-  },
-  "5803|HSAI": {
-   "value": 0.131463,
-   "observations": 252
-  },
-  "5803|IBM": {
-   "value": -0.02034,
-   "observations": 252
-  },
-  "5803|ILMN": {
-   "value": 0.06288,
-   "observations": 252
-  },
-  "5803|INFQ": {
-   "value": 0.134449,
-   "observations": 187
-  },
-  "5803|IONQ": {
-   "value": 0.068477,
-   "observations": 252
-  },
-  "5803|IOVA": {
-   "value": -0.001207,
-   "observations": 252
-  },
-  "5803|IPGP": {
-   "value": 0.172389,
-   "observations": 252
-  },
-  "5803|LASR": {
-   "value": 0.088645,
-   "observations": 252
-  },
-  "5803|LITE": {
-   "value": 0.192339,
-   "observations": 252
-  },
-  "5803|LPTH": {
-   "value": 0.114158,
-   "observations": 252
-  },
-  "5803|MP": {
-   "value": 0.191444,
-   "observations": 252
-  },
-  "5803|MQ": {
-   "value": -0.154109,
-   "observations": 252
-  },
-  "5803|MRVL": {
-   "value": 0.110631,
-   "observations": 252
-  },
-  "5803|MSFT": {
-   "value": 0.001852,
-   "observations": 252
-  },
-  "5803|MTSI": {
-   "value": 0.241924,
-   "observations": 252
-  },
-  "5803|MXL": {
-   "value": 0.162143,
-   "observations": 252
-  },
-  "5803|NU": {
-   "value": 0.008174,
-   "observations": 252
-  },
-  "5803|NVDA": {
-   "value": 0.225474,
-   "observations": 252
-  },
-  "5803|OUST": {
-   "value": 0.103423,
-   "observations": 252
-  },
-  "5803|POET": {
-   "value": 0.044842,
-   "observations": 252
-  },
-  "5803|QBTS": {
-   "value": 0.098885,
-   "observations": 252
-  },
-  "5803|QNT": {
-   "value": 0.158437,
-   "observations": 118
-  },
-  "5803|QTUM": {
-   "value": 0.216058,
-   "observations": 252
-  },
-  "5803|QUBT": {
-   "value": 0.084552,
-   "observations": 252
-  },
-  "5803|RGTI": {
-   "value": 0.081216,
-   "observations": 252
-  },
-  "5803|RLAY": {
-   "value": 0.07002,
-   "observations": 252
-  },
-  "5803|RXRX": {
-   "value": 0.047395,
-   "observations": 252
-  },
-  "5803|SDGR": {
-   "value": 0.024372,
-   "observations": 252
-  },
-  "5803|SERV": {
-   "value": 0.050399,
-   "observations": 252
-  },
-  "5803|SMTC": {
-   "value": 0.201269,
-   "observations": 252
-  },
-  "5803|SOFI": {
-   "value": -0.01941,
-   "observations": 252
-  },
-  "5803|SYM": {
-   "value": 0.03969,
-   "observations": 252
-  },
-  "5803|TEM": {
-   "value": -0.042936,
-   "observations": 252
-  },
-  "5803|TSEM": {
    "value": 0.166897,
    "observations": 252
   },
+  "300502|OUST": {
+   "value": 0.258735,
+   "observations": 252
+  },
+  "300502|POET": {
+   "value": 0.160013,
+   "observations": 252
+  },
+  "300502|QBTS": {
+   "value": 0.129842,
+   "observations": 252
+  },
+  "300502|QNT": {
+   "value": 0.162698,
+   "observations": 120
+  },
+  "300502|QTUM": {
+   "value": 0.289341,
+   "observations": 252
+  },
+  "300502|QUBT": {
+   "value": 0.080831,
+   "observations": 252
+  },
+  "300502|RGTI": {
+   "value": 0.084554,
+   "observations": 252
+  },
+  "300502|RLAY": {
+   "value": 0.000482,
+   "observations": 252
+  },
+  "300502|RXRX": {
+   "value": 0.114978,
+   "observations": 252
+  },
+  "300502|SDGR": {
+   "value": 0.078236,
+   "observations": 252
+  },
+  "300502|SERV": {
+   "value": 0.09622,
+   "observations": 252
+  },
+  "300502|SMTC": {
+   "value": 0.316779,
+   "observations": 252
+  },
+  "300502|SOFI": {
+   "value": 0.064824,
+   "observations": 252
+  },
+  "300502|SYM": {
+   "value": 0.101833,
+   "observations": 252
+  },
+  "300502|TEM": {
+   "value": 0.03677,
+   "observations": 252
+  },
+  "300502|TSEM": {
+   "value": 0.301653,
+   "observations": 252
+  },
+  "300502|TSLA": {
+   "value": 0.164783,
+   "observations": 252
+  },
+  "300502|TWST": {
+   "value": 0.082155,
+   "observations": 252
+  },
+  "300502|TXG": {
+   "value": 0.119017,
+   "observations": 252
+  },
+  "300502|XNDU": {
+   "value": 0.165896,
+   "observations": 167
+  },
+  "3081|4979": {
+   "value": 0.714793,
+   "observations": 252
+  },
+  "3081|5801": {
+   "value": 0.577592,
+   "observations": 252
+  },
+  "3081|5802": {
+   "value": 0.483407,
+   "observations": 252
+  },
+  "3081|5803": {
+   "value": 0.45648,
+   "observations": 252
+  },
+  "3081|6268.T": {
+   "value": 0.391419,
+   "observations": 252
+  },
+  "3081|6324.T": {
+   "value": 0.379781,
+   "observations": 252
+  },
+  "3081|6506.T": {
+   "value": 0.38552,
+   "observations": 252
+  },
+  "3081|6861.T": {
+   "value": 0.195871,
+   "observations": 252
+  },
+  "3081|688498": {
+   "value": 0.319047,
+   "observations": 252
+  },
+  "3081|6954.T": {
+   "value": 0.272788,
+   "observations": 252
+  },
+  "3081|6965": {
+   "value": 0.389957,
+   "observations": 252
+  },
+  "3081|9880.HK": {
+   "value": 0.256158,
+   "observations": 252
+  },
+  "3081|AAOI": {
+   "value": 0.187144,
+   "observations": 252
+  },
+  "3081|ABCL": {
+   "value": 0.102782,
+   "observations": 252
+  },
+  "3081|ABSI": {
+   "value": 0.016712,
+   "observations": 252
+  },
+  "3081|ALAB": {
+   "value": 0.109824,
+   "observations": 252
+  },
+  "3081|AMAT": {
+   "value": 0.180218,
+   "observations": 252
+  },
+  "3081|AMZN": {
+   "value": 0.024976,
+   "observations": 252
+  },
+  "3081|ANET": {
+   "value": 0.221181,
+   "observations": 252
+  },
+  "3081|ARQQ": {
+   "value": 0.056316,
+   "observations": 252
+  },
+  "3081|AVGO": {
+   "value": 0.214729,
+   "observations": 252
+  },
+  "3081|AXTI": {
+   "value": 0.123443,
+   "observations": 252
+  },
+  "3081|CGNX": {
+   "value": 0.159608,
+   "observations": 252
+  },
+  "3081|CIEN": {
+   "value": 0.188166,
+   "observations": 252
+  },
+  "3081|COHR": {
+   "value": 0.188466,
+   "observations": 252
+  },
+  "3081|CRDO": {
+   "value": 0.146221,
+   "observations": 252
+  },
+  "3081|CRWV": {
+   "value": 0.158739,
+   "observations": 252
+  },
+  "3081|DNA": {
+   "value": 0.014026,
+   "observations": 252
+  },
+  "3081|EIKN": {
+   "value": 0.062445,
+   "observations": 194
+  },
+  "3081|FN": {
+   "value": 0.098847,
+   "observations": 252
+  },
+  "3081|GENB": {
+   "value": 0.072181,
+   "observations": 186
+  },
+  "3081|GLW": {
+   "value": 0.147171,
+   "observations": 252
+  },
+  "3081|GOOGL": {
+   "value": 0.082694,
+   "observations": 252
+  },
+  "3081|HQ": {
+   "value": 0.109344,
+   "observations": 171
+  },
+  "3081|HSAI": {
+   "value": 0.040641,
+   "observations": 252
+  },
+  "3081|IBM": {
+   "value": -0.069481,
+   "observations": 252
+  },
+  "3081|ILMN": {
+   "value": 0.089321,
+   "observations": 252
+  },
+  "3081|INFQ": {
+   "value": 0.082938,
+   "observations": 190
+  },
+  "3081|IONQ": {
+   "value": 0.057953,
+   "observations": 252
+  },
+  "3081|IOVA": {
+   "value": 0.037356,
+   "observations": 252
+  },
+  "3081|IPGP": {
+   "value": 0.112547,
+   "observations": 252
+  },
+  "3081|LASR": {
+   "value": 0.108617,
+   "observations": 252
+  },
+  "3081|LITE": {
+   "value": 0.112289,
+   "observations": 252
+  },
+  "3081|LPTH": {
+   "value": 0.05695,
+   "observations": 252
+  },
+  "3081|MP": {
+   "value": 0.127955,
+   "observations": 252
+  },
+  "3081|MQ": {
+   "value": -0.105635,
+   "observations": 252
+  },
+  "3081|MRVL": {
+   "value": 0.16599,
+   "observations": 252
+  },
+  "3081|MSFT": {
+   "value": -0.061119,
+   "observations": 252
+  },
+  "3081|MTSI": {
+   "value": 0.197449,
+   "observations": 252
+  },
+  "3081|MXL": {
+   "value": 0.104743,
+   "observations": 252
+  },
+  "3081|NU": {
+   "value": -0.01318,
+   "observations": 252
+  },
+  "3081|NVDA": {
+   "value": 0.123107,
+   "observations": 252
+  },
+  "3081|OUST": {
+   "value": 0.129823,
+   "observations": 252
+  },
+  "3081|POET": {
+   "value": 0.199936,
+   "observations": 252
+  },
+  "3081|QBTS": {
+   "value": 0.049463,
+   "observations": 252
+  },
+  "3081|QNT": {
+   "value": 0.250011,
+   "observations": 121
+  },
+  "3081|QTUM": {
+   "value": 0.177166,
+   "observations": 252
+  },
+  "3081|QUBT": {
+   "value": 0.079485,
+   "observations": 252
+  },
+  "3081|RGTI": {
+   "value": 0.05242,
+   "observations": 252
+  },
+  "3081|RLAY": {
+   "value": 0.140741,
+   "observations": 252
+  },
+  "3081|RXRX": {
+   "value": 0.107324,
+   "observations": 252
+  },
+  "3081|SDGR": {
+   "value": 0.091585,
+   "observations": 252
+  },
+  "3081|SERV": {
+   "value": 0.045588,
+   "observations": 252
+  },
+  "3081|SMTC": {
+   "value": 0.195318,
+   "observations": 252
+  },
+  "3081|SOFI": {
+   "value": 0.074928,
+   "observations": 252
+  },
+  "3081|SYM": {
+   "value": 0.044503,
+   "observations": 252
+  },
+  "3081|TEM": {
+   "value": 0.023243,
+   "observations": 252
+  },
+  "3081|TSEM": {
+   "value": 0.134197,
+   "observations": 252
+  },
+  "3081|TSLA": {
+   "value": 0.048928,
+   "observations": 252
+  },
+  "3081|TWST": {
+   "value": 0.0868,
+   "observations": 252
+  },
+  "3081|TXG": {
+   "value": 0.062058,
+   "observations": 252
+  },
+  "3081|XNDU": {
+   "value": 0.075909,
+   "observations": 170
+  },
+  "4979|5801": {
+   "value": 0.537558,
+   "observations": 252
+  },
+  "4979|5802": {
+   "value": 0.470557,
+   "observations": 252
+  },
+  "4979|5803": {
+   "value": 0.454199,
+   "observations": 252
+  },
+  "4979|6268.T": {
+   "value": 0.394092,
+   "observations": 252
+  },
+  "4979|6324.T": {
+   "value": 0.391582,
+   "observations": 252
+  },
+  "4979|6506.T": {
+   "value": 0.404592,
+   "observations": 252
+  },
+  "4979|6861.T": {
+   "value": 0.222491,
+   "observations": 252
+  },
+  "4979|688498": {
+   "value": 0.295646,
+   "observations": 252
+  },
+  "4979|6954.T": {
+   "value": 0.243489,
+   "observations": 252
+  },
+  "4979|6965": {
+   "value": 0.341363,
+   "observations": 252
+  },
+  "4979|9880.HK": {
+   "value": 0.246438,
+   "observations": 252
+  },
+  "4979|AAOI": {
+   "value": 0.197231,
+   "observations": 252
+  },
+  "4979|ABCL": {
+   "value": 0.156115,
+   "observations": 252
+  },
+  "4979|ABSI": {
+   "value": 0.080758,
+   "observations": 252
+  },
+  "4979|ALAB": {
+   "value": 0.106431,
+   "observations": 252
+  },
+  "4979|AMAT": {
+   "value": 0.182214,
+   "observations": 252
+  },
+  "4979|AMZN": {
+   "value": 0.078685,
+   "observations": 252
+  },
+  "4979|ANET": {
+   "value": 0.169223,
+   "observations": 252
+  },
+  "4979|ARQQ": {
+   "value": 0.119371,
+   "observations": 252
+  },
+  "4979|AVGO": {
+   "value": 0.200262,
+   "observations": 252
+  },
+  "4979|AXTI": {
+   "value": 0.172602,
+   "observations": 252
+  },
+  "4979|CGNX": {
+   "value": 0.14786,
+   "observations": 252
+  },
+  "4979|CIEN": {
+   "value": 0.167258,
+   "observations": 252
+  },
+  "4979|COHR": {
+   "value": 0.187256,
+   "observations": 252
+  },
+  "4979|CRDO": {
+   "value": 0.152923,
+   "observations": 252
+  },
+  "4979|CRWV": {
+   "value": 0.190954,
+   "observations": 252
+  },
+  "4979|DNA": {
+   "value": 0.16889,
+   "observations": 252
+  },
+  "4979|EIKN": {
+   "value": 0.074679,
+   "observations": 194
+  },
+  "4979|FN": {
+   "value": 0.124663,
+   "observations": 252
+  },
+  "4979|GENB": {
+   "value": 0.138501,
+   "observations": 186
+  },
+  "4979|GLW": {
+   "value": 0.1534,
+   "observations": 252
+  },
+  "4979|GOOGL": {
+   "value": 0.136871,
+   "observations": 252
+  },
+  "4979|HQ": {
+   "value": 0.147586,
+   "observations": 171
+  },
+  "4979|HSAI": {
+   "value": 0.09884,
+   "observations": 252
+  },
+  "4979|IBM": {
+   "value": 0.053424,
+   "observations": 252
+  },
+  "4979|ILMN": {
+   "value": 0.111764,
+   "observations": 252
+  },
+  "4979|INFQ": {
+   "value": 0.139373,
+   "observations": 190
+  },
+  "4979|IONQ": {
+   "value": 0.143228,
+   "observations": 252
+  },
+  "4979|IOVA": {
+   "value": 0.0557,
+   "observations": 252
+  },
+  "4979|IPGP": {
+   "value": 0.090368,
+   "observations": 252
+  },
+  "4979|LASR": {
+   "value": 0.109163,
+   "observations": 252
+  },
+  "4979|LITE": {
+   "value": 0.164065,
+   "observations": 252
+  },
+  "4979|LPTH": {
+   "value": 0.133624,
+   "observations": 252
+  },
+  "4979|MP": {
+   "value": 0.175525,
+   "observations": 252
+  },
+  "4979|MQ": {
+   "value": -0.005941,
+   "observations": 252
+  },
+  "4979|MRVL": {
+   "value": 0.135186,
+   "observations": 252
+  },
+  "4979|MSFT": {
+   "value": 0.004172,
+   "observations": 252
+  },
+  "4979|MTSI": {
+   "value": 0.158014,
+   "observations": 252
+  },
+  "4979|MXL": {
+   "value": 0.152668,
+   "observations": 252
+  },
+  "4979|NU": {
+   "value": 0.052607,
+   "observations": 252
+  },
+  "4979|NVDA": {
+   "value": 0.114085,
+   "observations": 252
+  },
+  "4979|OUST": {
+   "value": 0.14363,
+   "observations": 252
+  },
+  "4979|POET": {
+   "value": 0.202165,
+   "observations": 252
+  },
+  "4979|QBTS": {
+   "value": 0.157747,
+   "observations": 252
+  },
+  "4979|QNT": {
+   "value": 0.196548,
+   "observations": 121
+  },
+  "4979|QTUM": {
+   "value": 0.224823,
+   "observations": 252
+  },
+  "4979|QUBT": {
+   "value": 0.142349,
+   "observations": 252
+  },
+  "4979|RGTI": {
+   "value": 0.133834,
+   "observations": 252
+  },
+  "4979|RLAY": {
+   "value": 0.109242,
+   "observations": 252
+  },
+  "4979|RXRX": {
+   "value": 0.188229,
+   "observations": 252
+  },
+  "4979|SDGR": {
+   "value": 0.188202,
+   "observations": 252
+  },
+  "4979|SERV": {
+   "value": 0.10514,
+   "observations": 252
+  },
+  "4979|SMTC": {
+   "value": 0.186392,
+   "observations": 252
+  },
+  "4979|SOFI": {
+   "value": 0.145419,
+   "observations": 252
+  },
+  "4979|SYM": {
+   "value": 0.094791,
+   "observations": 252
+  },
+  "4979|TEM": {
+   "value": 0.116622,
+   "observations": 252
+  },
+  "4979|TSEM": {
+   "value": 0.148923,
+   "observations": 252
+  },
+  "4979|TSLA": {
+   "value": 0.064586,
+   "observations": 252
+  },
+  "4979|TWST": {
+   "value": 0.19449,
+   "observations": 252
+  },
+  "4979|TXG": {
+   "value": 0.162991,
+   "observations": 252
+  },
+  "4979|XNDU": {
+   "value": 0.110082,
+   "observations": 170
+  },
+  "5801|5802": {
+   "value": 0.799302,
+   "observations": 252
+  },
+  "5801|5803": {
+   "value": 0.766781,
+   "observations": 252
+  },
+  "5801|6268.T": {
+   "value": 0.563892,
+   "observations": 252
+  },
+  "5801|6324.T": {
+   "value": 0.584176,
+   "observations": 252
+  },
+  "5801|6506.T": {
+   "value": 0.555676,
+   "observations": 252
+  },
+  "5801|6861.T": {
+   "value": 0.385482,
+   "observations": 252
+  },
+  "5801|688498": {
+   "value": 0.401428,
+   "observations": 252
+  },
+  "5801|6954.T": {
+   "value": 0.473841,
+   "observations": 252
+  },
+  "5801|6965": {
+   "value": 0.57672,
+   "observations": 252
+  },
+  "5801|9880.HK": {
+   "value": 0.363872,
+   "observations": 252
+  },
+  "5801|AAOI": {
+   "value": 0.261634,
+   "observations": 252
+  },
+  "5801|ABCL": {
+   "value": 0.063977,
+   "observations": 252
+  },
+  "5801|ABSI": {
+   "value": 0.046172,
+   "observations": 252
+  },
+  "5801|ALAB": {
+   "value": 0.191931,
+   "observations": 252
+  },
+  "5801|AMAT": {
+   "value": 0.31646,
+   "observations": 252
+  },
+  "5801|AMZN": {
+   "value": 0.079369,
+   "observations": 252
+  },
+  "5801|ANET": {
+   "value": 0.29,
+   "observations": 252
+  },
+  "5801|ARQQ": {
+   "value": 0.06198,
+   "observations": 252
+  },
+  "5801|AVGO": {
+   "value": 0.207347,
+   "observations": 252
+  },
+  "5801|AXTI": {
+   "value": 0.200944,
+   "observations": 252
+  },
+  "5801|CGNX": {
+   "value": 0.268888,
+   "observations": 252
+  },
+  "5801|CIEN": {
+   "value": 0.223096,
+   "observations": 252
+  },
+  "5801|COHR": {
+   "value": 0.281574,
+   "observations": 252
+  },
+  "5801|CRDO": {
+   "value": 0.229061,
+   "observations": 252
+  },
+  "5801|CRWV": {
+   "value": 0.20774,
+   "observations": 252
+  },
+  "5801|DNA": {
+   "value": 0.043143,
+   "observations": 252
+  },
+  "5801|EIKN": {
+   "value": 0.057844,
+   "observations": 193
+  },
+  "5801|FN": {
+   "value": 0.179872,
+   "observations": 252
+  },
+  "5801|GENB": {
+   "value": 0.162389,
+   "observations": 180
+  },
+  "5801|GLW": {
+   "value": 0.281884,
+   "observations": 252
+  },
+  "5801|GOOGL": {
+   "value": 0.07016,
+   "observations": 252
+  },
+  "5801|HQ": {
+   "value": 0.150591,
+   "observations": 166
+  },
+  "5801|HSAI": {
+   "value": 0.128846,
+   "observations": 252
+  },
+  "5801|IBM": {
+   "value": -0.070632,
+   "observations": 252
+  },
+  "5801|ILMN": {
+   "value": 0.043204,
+   "observations": 252
+  },
+  "5801|INFQ": {
+   "value": 0.081363,
+   "observations": 187
+  },
+  "5801|IONQ": {
+   "value": 0.043423,
+   "observations": 252
+  },
+  "5801|IOVA": {
+   "value": 0.008596,
+   "observations": 252
+  },
+  "5801|IPGP": {
+   "value": 0.268597,
+   "observations": 252
+  },
+  "5801|LASR": {
+   "value": 0.093124,
+   "observations": 252
+  },
+  "5801|LITE": {
+   "value": 0.198172,
+   "observations": 252
+  },
+  "5801|LPTH": {
+   "value": 0.138702,
+   "observations": 252
+  },
+  "5801|MP": {
+   "value": 0.141023,
+   "observations": 252
+  },
+  "5801|MQ": {
+   "value": -0.128368,
+   "observations": 252
+  },
+  "5801|MRVL": {
+   "value": 0.228196,
+   "observations": 252
+  },
+  "5801|MSFT": {
+   "value": 0.023783,
+   "observations": 252
+  },
+  "5801|MTSI": {
+   "value": 0.293965,
+   "observations": 252
+  },
+  "5801|MXL": {
+   "value": 0.188331,
+   "observations": 252
+  },
+  "5801|NU": {
+   "value": 0.036197,
+   "observations": 252
+  },
+  "5801|NVDA": {
+   "value": 0.270304,
+   "observations": 252
+  },
+  "5801|OUST": {
+   "value": 0.179893,
+   "observations": 252
+  },
+  "5801|POET": {
+   "value": 0.14067,
+   "observations": 252
+  },
+  "5801|QBTS": {
+   "value": 0.040711,
+   "observations": 252
+  },
+  "5801|QNT": {
+   "value": 0.185626,
+   "observations": 118
+  },
+  "5801|QTUM": {
+   "value": 0.281091,
+   "observations": 252
+  },
+  "5801|QUBT": {
+   "value": 0.034015,
+   "observations": 252
+  },
+  "5801|RGTI": {
+   "value": 0.028779,
+   "observations": 252
+  },
+  "5801|RLAY": {
+   "value": 0.09691,
+   "observations": 252
+  },
+  "5801|RXRX": {
+   "value": 0.041002,
+   "observations": 252
+  },
+  "5801|SDGR": {
+   "value": 0.009732,
+   "observations": 252
+  },
+  "5801|SERV": {
+   "value": 0.070497,
+   "observations": 252
+  },
+  "5801|SMTC": {
+   "value": 0.256812,
+   "observations": 252
+  },
+  "5801|SOFI": {
+   "value": 0.006579,
+   "observations": 252
+  },
+  "5801|SYM": {
+   "value": 0.062027,
+   "observations": 252
+  },
+  "5801|TEM": {
+   "value": -0.072111,
+   "observations": 252
+  },
+  "5801|TSEM": {
+   "value": 0.21992,
+   "observations": 252
+  },
+  "5801|TSLA": {
+   "value": 0.16714,
+   "observations": 252
+  },
+  "5801|TWST": {
+   "value": 0.082069,
+   "observations": 252
+  },
+  "5801|TXG": {
+   "value": 0.076511,
+   "observations": 252
+  },
+  "5801|XNDU": {
+   "value": 0.134024,
+   "observations": 165
+  },
+  "5802|5803": {
+   "value": 0.733753,
+   "observations": 252
+  },
+  "5802|6268.T": {
+   "value": 0.600841,
+   "observations": 252
+  },
+  "5802|6324.T": {
+   "value": 0.555459,
+   "observations": 252
+  },
+  "5802|6506.T": {
+   "value": 0.593687,
+   "observations": 252
+  },
+  "5802|6861.T": {
+   "value": 0.46912,
+   "observations": 252
+  },
+  "5802|688498": {
+   "value": 0.380475,
+   "observations": 252
+  },
+  "5802|6954.T": {
+   "value": 0.534667,
+   "observations": 252
+  },
+  "5802|6965": {
+   "value": 0.581615,
+   "observations": 252
+  },
+  "5802|9880.HK": {
+   "value": 0.317503,
+   "observations": 252
+  },
+  "5802|AAOI": {
+   "value": 0.246051,
+   "observations": 252
+  },
+  "5802|ABCL": {
+   "value": 0.064888,
+   "observations": 252
+  },
+  "5802|ABSI": {
+   "value": 0.058133,
+   "observations": 252
+  },
+  "5802|ALAB": {
+   "value": 0.156399,
+   "observations": 252
+  },
+  "5802|AMAT": {
+   "value": 0.269855,
+   "observations": 252
+  },
+  "5802|AMZN": {
+   "value": 0.032581,
+   "observations": 252
+  },
+  "5802|ANET": {
+   "value": 0.285976,
+   "observations": 252
+  },
+  "5802|ARQQ": {
+   "value": 0.092891,
+   "observations": 252
+  },
+  "5802|AVGO": {
+   "value": 0.187314,
+   "observations": 252
+  },
+  "5802|AXTI": {
+   "value": 0.21908,
+   "observations": 252
+  },
+  "5802|CGNX": {
+   "value": 0.23979,
+   "observations": 252
+  },
+  "5802|CIEN": {
+   "value": 0.247955,
+   "observations": 252
+  },
+  "5802|COHR": {
+   "value": 0.289598,
+   "observations": 252
+  },
+  "5802|CRDO": {
+   "value": 0.177067,
+   "observations": 252
+  },
+  "5802|CRWV": {
+   "value": 0.238052,
+   "observations": 252
+  },
+  "5802|DNA": {
+   "value": 0.114872,
+   "observations": 252
+  },
+  "5802|EIKN": {
+   "value": 0.05115,
+   "observations": 193
+  },
+  "5802|FN": {
+   "value": 0.171771,
+   "observations": 252
+  },
+  "5802|GENB": {
+   "value": 0.078739,
+   "observations": 180
+  },
+  "5802|GLW": {
+   "value": 0.267266,
+   "observations": 252
+  },
+  "5802|GOOGL": {
+   "value": 0.064438,
+   "observations": 252
+  },
+  "5802|HQ": {
+   "value": 0.165964,
+   "observations": 166
+  },
+  "5802|HSAI": {
+   "value": 0.117475,
+   "observations": 252
+  },
+  "5802|IBM": {
+   "value": -0.052887,
+   "observations": 252
+  },
+  "5802|ILMN": {
+   "value": 0.085747,
+   "observations": 252
+  },
+  "5802|INFQ": {
+   "value": 0.094978,
+   "observations": 187
+  },
+  "5802|IONQ": {
+   "value": 0.039189,
+   "observations": 252
+  },
+  "5802|IOVA": {
+   "value": -0.025328,
+   "observations": 252
+  },
+  "5802|IPGP": {
+   "value": 0.247073,
+   "observations": 252
+  },
+  "5802|LASR": {
+   "value": 0.113728,
+   "observations": 252
+  },
+  "5802|LITE": {
+   "value": 0.207018,
+   "observations": 252
+  },
+  "5802|LPTH": {
+   "value": 0.144875,
+   "observations": 252
+  },
+  "5802|MP": {
+   "value": 0.188759,
+   "observations": 252
+  },
+  "5802|MQ": {
+   "value": -0.091543,
+   "observations": 252
+  },
+  "5802|MRVL": {
+   "value": 0.202018,
+   "observations": 252
+  },
+  "5802|MSFT": {
+   "value": 0.019072,
+   "observations": 252
+  },
+  "5802|MTSI": {
+   "value": 0.253743,
+   "observations": 252
+  },
+  "5802|MXL": {
+   "value": 0.167118,
+   "observations": 252
+  },
+  "5802|NU": {
+   "value": 0.091291,
+   "observations": 252
+  },
+  "5802|NVDA": {
+   "value": 0.258497,
+   "observations": 252
+  },
+  "5802|OUST": {
+   "value": 0.128665,
+   "observations": 252
+  },
+  "5802|POET": {
+   "value": 0.147189,
+   "observations": 252
+  },
+  "5802|QBTS": {
+   "value": 0.10679,
+   "observations": 252
+  },
+  "5802|QNT": {
+   "value": 0.177962,
+   "observations": 118
+  },
+  "5802|QTUM": {
+   "value": 0.269336,
+   "observations": 252
+  },
+  "5802|QUBT": {
+   "value": 0.065497,
+   "observations": 252
+  },
+  "5802|RGTI": {
+   "value": 0.064036,
+   "observations": 252
+  },
+  "5802|RLAY": {
+   "value": 0.077934,
+   "observations": 252
+  },
+  "5802|RXRX": {
+   "value": 0.04208,
+   "observations": 252
+  },
+  "5802|SDGR": {
+   "value": 0.054392,
+   "observations": 252
+  },
+  "5802|SERV": {
+   "value": 0.094412,
+   "observations": 252
+  },
+  "5802|SMTC": {
+   "value": 0.21606,
+   "observations": 252
+  },
+  "5802|SOFI": {
+   "value": 0.014931,
+   "observations": 252
+  },
+  "5802|SYM": {
+   "value": 0.109343,
+   "observations": 252
+  },
+  "5802|TEM": {
+   "value": -0.064463,
+   "observations": 252
+  },
+  "5802|TSEM": {
+   "value": 0.188813,
+   "observations": 252
+  },
+  "5802|TSLA": {
+   "value": 0.161351,
+   "observations": 252
+  },
+  "5802|TWST": {
+   "value": 0.117303,
+   "observations": 252
+  },
+  "5802|TXG": {
+   "value": 0.09777,
+   "observations": 252
+  },
+  "5802|XNDU": {
+   "value": 0.157735,
+   "observations": 165
+  },
+  "5803|6268.T": {
+   "value": 0.543237,
+   "observations": 252
+  },
+  "5803|6324.T": {
+   "value": 0.563934,
+   "observations": 252
+  },
+  "5803|6506.T": {
+   "value": 0.588017,
+   "observations": 252
+  },
+  "5803|6861.T": {
+   "value": 0.379287,
+   "observations": 252
+  },
+  "5803|688498": {
+   "value": 0.414855,
+   "observations": 252
+  },
+  "5803|6954.T": {
+   "value": 0.489109,
+   "observations": 252
+  },
+  "5803|6965": {
+   "value": 0.484834,
+   "observations": 252
+  },
+  "5803|9880.HK": {
+   "value": 0.3049,
+   "observations": 252
+  },
+  "5803|AAOI": {
+   "value": 0.224459,
+   "observations": 252
+  },
+  "5803|ABCL": {
+   "value": 0.122295,
+   "observations": 252
+  },
+  "5803|ABSI": {
+   "value": 0.074344,
+   "observations": 252
+  },
+  "5803|ALAB": {
+   "value": 0.11035,
+   "observations": 252
+  },
+  "5803|AMAT": {
+   "value": 0.226755,
+   "observations": 252
+  },
+  "5803|AMZN": {
+   "value": 0.088184,
+   "observations": 252
+  },
+  "5803|ANET": {
+   "value": 0.209642,
+   "observations": 252
+  },
+  "5803|ARQQ": {
+   "value": 0.112002,
+   "observations": 252
+  },
+  "5803|AVGO": {
+   "value": 0.1314,
+   "observations": 252
+  },
+  "5803|AXTI": {
+   "value": 0.215468,
+   "observations": 252
+  },
+  "5803|CGNX": {
+   "value": 0.191309,
+   "observations": 252
+  },
+  "5803|CIEN": {
+   "value": 0.19716,
+   "observations": 252
+  },
+  "5803|COHR": {
+   "value": 0.282648,
+   "observations": 252
+  },
+  "5803|CRDO": {
+   "value": 0.180187,
+   "observations": 252
+  },
+  "5803|CRWV": {
+   "value": 0.180676,
+   "observations": 252
+  },
+  "5803|DNA": {
+   "value": 0.105073,
+   "observations": 252
+  },
+  "5803|EIKN": {
+   "value": 0.017391,
+   "observations": 193
+  },
+  "5803|FN": {
+   "value": 0.17966,
+   "observations": 252
+  },
+  "5803|GENB": {
+   "value": 0.179746,
+   "observations": 180
+  },
+  "5803|GLW": {
+   "value": 0.250929,
+   "observations": 252
+  },
+  "5803|GOOGL": {
+   "value": 0.027662,
+   "observations": 252
+  },
+  "5803|HQ": {
+   "value": 0.128939,
+   "observations": 166
+  },
+  "5803|HSAI": {
+   "value": 0.131477,
+   "observations": 252
+  },
+  "5803|IBM": {
+   "value": -0.02018,
+   "observations": 252
+  },
+  "5803|ILMN": {
+   "value": 0.06289,
+   "observations": 252
+  },
+  "5803|INFQ": {
+   "value": 0.13454,
+   "observations": 187
+  },
+  "5803|IONQ": {
+   "value": 0.068657,
+   "observations": 252
+  },
+  "5803|IOVA": {
+   "value": -0.001221,
+   "observations": 252
+  },
+  "5803|IPGP": {
+   "value": 0.17242,
+   "observations": 252
+  },
+  "5803|LASR": {
+   "value": 0.088694,
+   "observations": 252
+  },
+  "5803|LITE": {
+   "value": 0.192357,
+   "observations": 252
+  },
+  "5803|LPTH": {
+   "value": 0.114184,
+   "observations": 252
+  },
+  "5803|MP": {
+   "value": 0.191467,
+   "observations": 252
+  },
+  "5803|MQ": {
+   "value": -0.15412,
+   "observations": 252
+  },
+  "5803|MRVL": {
+   "value": 0.110672,
+   "observations": 252
+  },
+  "5803|MSFT": {
+   "value": 0.001797,
+   "observations": 252
+  },
+  "5803|MTSI": {
+   "value": 0.241974,
+   "observations": 252
+  },
+  "5803|MXL": {
+   "value": 0.162169,
+   "observations": 252
+  },
+  "5803|NU": {
+   "value": 0.008121,
+   "observations": 252
+  },
+  "5803|NVDA": {
+   "value": 0.225443,
+   "observations": 252
+  },
+  "5803|OUST": {
+   "value": 0.103436,
+   "observations": 252
+  },
+  "5803|POET": {
+   "value": 0.044851,
+   "observations": 252
+  },
+  "5803|QBTS": {
+   "value": 0.098995,
+   "observations": 252
+  },
+  "5803|QNT": {
+   "value": 0.158842,
+   "observations": 118
+  },
+  "5803|QTUM": {
+   "value": 0.216157,
+   "observations": 252
+  },
+  "5803|QUBT": {
+   "value": 0.084667,
+   "observations": 252
+  },
+  "5803|RGTI": {
+   "value": 0.081358,
+   "observations": 252
+  },
+  "5803|RLAY": {
+   "value": 0.070046,
+   "observations": 252
+  },
+  "5803|RXRX": {
+   "value": 0.04741,
+   "observations": 252
+  },
+  "5803|SDGR": {
+   "value": 0.0242,
+   "observations": 252
+  },
+  "5803|SERV": {
+   "value": 0.050355,
+   "observations": 252
+  },
+  "5803|SMTC": {
+   "value": 0.201311,
+   "observations": 252
+  },
+  "5803|SOFI": {
+   "value": -0.019442,
+   "observations": 252
+  },
+  "5803|SYM": {
+   "value": 0.039633,
+   "observations": 252
+  },
+  "5803|TEM": {
+   "value": -0.042913,
+   "observations": 252
+  },
+  "5803|TSEM": {
+   "value": 0.166908,
+   "observations": 252
+  },
   "5803|TSLA": {
-   "value": 0.164718,
+   "value": 0.164705,
    "observations": 252
   },
   "5803|TWST": {
-   "value": 0.160986,
+   "value": 0.160966,
    "observations": 252
   },
   "5803|TXG": {
-   "value": 0.070572,
+   "value": 0.070512,
    "observations": 252
   },
   "5803|XNDU": {
-   "value": 0.122895,
+   "value": 0.122944,
    "observations": 165
   },
   "6268.T|6324.T": {
-   "value": 0.756044,
+   "value": 0.768523,
    "observations": 252
   },
   "6268.T|6506.T": {
-   "value": 0.804563,
+   "value": 0.808219,
    "observations": 252
   },
   "6268.T|6861.T": {
-   "value": 0.585381,
+   "value": 0.590638,
    "observations": 252
   },
   "6268.T|688498": {
-   "value": 0.275836,
+   "value": 0.27881,
    "observations": 252
   },
   "6268.T|6954.T": {
-   "value": 0.756014,
+   "value": 0.75787,
    "observations": 252
   },
   "6268.T|6965": {
-   "value": 0.629256,
+   "value": 0.629598,
    "observations": 252
   },
   "6268.T|9880.HK": {
-   "value": 0.37832,
+   "value": 0.384966,
    "observations": 252
   },
   "6268.T|AAOI": {
-   "value": 0.233543,
+   "value": 0.233523,
    "observations": 252
   },
   "6268.T|ABCL": {
-   "value": 0.098429,
+   "value": 0.098395,
    "observations": 252
   },
   "6268.T|ABSI": {
-   "value": 0.218064,
+   "value": 0.218005,
    "observations": 252
   },
   "6268.T|ALAB": {
-   "value": 0.17222,
+   "value": 0.172262,
    "observations": 252
   },
   "6268.T|AMAT": {
-   "value": 0.269414,
+   "value": 0.269457,
    "observations": 252
   },
   "6268.T|AMZN": {
-   "value": 0.142262,
+   "value": 0.142178,
    "observations": 252
   },
   "6268.T|ANET": {
-   "value": 0.246433,
+   "value": 0.246419,
    "observations": 252
   },
   "6268.T|ARQQ": {
-   "value": 0.089103,
+   "value": 0.089488,
    "observations": 252
   },
   "6268.T|AVGO": {
-   "value": 0.19736,
+   "value": 0.197363,
    "observations": 252
   },
   "6268.T|AXTI": {
-   "value": 0.211306,
+   "value": 0.211337,
    "observations": 252
   },
   "6268.T|CGNX": {
-   "value": 0.274519,
+   "value": 0.274505,
    "observations": 252
   },
   "6268.T|CIEN": {
-   "value": 0.246713,
+   "value": 0.246686,
    "observations": 252
   },
   "6268.T|COHR": {
-   "value": 0.260624,
+   "value": 0.260634,
    "observations": 252
   },
   "6268.T|CRDO": {
-   "value": 0.216001,
+   "value": 0.21598,
    "observations": 252
   },
   "6268.T|CRWV": {
-   "value": 0.148119,
+   "value": 0.148174,
    "observations": 252
   },
   "6268.T|DNA": {
-   "value": 0.084103,
+   "value": 0.084125,
    "observations": 252
   },
   "6268.T|EIKN": {
-   "value": 0.033444,
+   "value": 0.033498,
    "observations": 193
   },
   "6268.T|FN": {
-   "value": 0.170329,
+   "value": 0.170353,
    "observations": 252
   },
   "6268.T|GENB": {
-   "value": 0.15615,
+   "value": 0.156198,
    "observations": 180
   },
   "6268.T|GLW": {
-   "value": 0.28539,
+   "value": 0.285409,
    "observations": 252
   },
   "6268.T|GOOGL": {
-   "value": 0.130067,
+   "value": 0.130048,
    "observations": 252
   },
   "6268.T|HQ": {
-   "value": 0.190417,
+   "value": 0.190515,
    "observations": 166
   },
   "6268.T|HSAI": {
-   "value": 0.22084,
+   "value": 0.220846,
    "observations": 252
   },
   "6268.T|IBM": {
-   "value": -0.049905,
+   "value": -0.049646,
    "observations": 252
   },
   "6268.T|ILMN": {
-   "value": 0.126569,
+   "value": 0.126574,
    "observations": 252
   },
   "6268.T|INFQ": {
-   "value": 0.087869,
+   "value": 0.088017,
    "observations": 187
   },
   "6268.T|IONQ": {
-   "value": 0.113853,
+   "value": 0.114128,
    "observations": 252
   },
   "6268.T|IOVA": {
-   "value": -0.015134,
+   "value": -0.015153,
    "observations": 252
   },
   "6268.T|IPGP": {
-   "value": 0.202387,
+   "value": 0.202428,
    "observations": 252
   },
   "6268.T|LASR": {
-   "value": 0.154676,
+   "value": 0.154741,
    "observations": 252
   },
   "6268.T|LITE": {
-   "value": 0.240259,
+   "value": 0.240277,
    "observations": 252
   },
   "6268.T|LPTH": {
-   "value": 0.145755,
+   "value": 0.145789,
    "observations": 252
   },
   "6268.T|MP": {
-   "value": 0.254429,
+   "value": 0.254452,
    "observations": 252
   },
   "6268.T|MQ": {
-   "value": -0.110707,
+   "value": -0.110729,
    "observations": 252
   },
   "6268.T|MRVL": {
-   "value": 0.197744,
+   "value": 0.197793,
    "observations": 252
   },
   "6268.T|MSFT": {
-   "value": 0.019772,
+   "value": 0.019682,
    "observations": 252
   },
   "6268.T|MTSI": {
-   "value": 0.222753,
+   "value": 0.22283,
    "observations": 252
   },
   "6268.T|MXL": {
-   "value": 0.197194,
+   "value": 0.197226,
    "observations": 252
   },
   "6268.T|NU": {
-   "value": 0.054704,
+   "value": 0.054612,
    "observations": 252
   },
   "6268.T|NVDA": {
-   "value": 0.199327,
+   "value": 0.199278,
    "observations": 252
   },
   "6268.T|OUST": {
-   "value": 0.174247,
+   "value": 0.174255,
    "observations": 252
   },
   "6268.T|POET": {
-   "value": 0.06854,
+   "value": 0.068549,
    "observations": 252
   },
   "6268.T|QBTS": {
-   "value": 0.154685,
+   "value": 0.154848,
    "observations": 252
   },
   "6268.T|QNT": {
-   "value": 0.200436,
+   "value": 0.201023,
    "observations": 118
   },
   "6268.T|QTUM": {
-   "value": 0.282113,
+   "value": 0.282255,
    "observations": 252
   },
   "6268.T|QUBT": {
-   "value": 0.112493,
+   "value": 0.112668,
    "observations": 252
   },
   "6268.T|RGTI": {
-   "value": 0.13662,
+   "value": 0.136834,
    "observations": 252
   },
   "6268.T|RLAY": {
-   "value": 0.12787,
+   "value": 0.1279,
    "observations": 252
   },
   "6268.T|RXRX": {
-   "value": 0.138558,
+   "value": 0.138566,
    "observations": 252
   },
   "6268.T|SDGR": {
-   "value": 0.088614,
+   "value": 0.088332,
    "observations": 252
   },
   "6268.T|SERV": {
-   "value": 0.133629,
+   "value": 0.133545,
    "observations": 252
   },
   "6268.T|SMTC": {
-   "value": 0.176844,
+   "value": 0.17691,
    "observations": 252
   },
   "6268.T|SOFI": {
-   "value": 0.073916,
+   "value": 0.073851,
    "observations": 252
   },
   "6268.T|SYM": {
-   "value": 0.015185,
+   "value": 0.015099,
    "observations": 252
   },
   "6268.T|TEM": {
-   "value": 0.098913,
+   "value": 0.098929,
    "observations": 252
   },
   "6268.T|TSEM": {
-   "value": 0.246182,
+   "value": 0.246184,
    "observations": 252
   },
   "6268.T|TSLA": {
-   "value": 0.173928,
+   "value": 0.173904,
    "observations": 252
   },
   "6268.T|TWST": {
-   "value": 0.150308,
+   "value": 0.150275,
    "observations": 252
   },
   "6268.T|TXG": {
-   "value": 0.128182,
+   "value": 0.128076,
    "observations": 252
   },
   "6268.T|XNDU": {
-   "value": 0.129333,
+   "value": 0.129407,
    "observations": 165
   },
   "6324.T|6506.T": {
-   "value": 0.755259,
+   "value": 0.76026,
    "observations": 252
   },
   "6324.T|6861.T": {
-   "value": 0.550534,
+   "value": 0.557185,
    "observations": 252
   },
   "6324.T|688498": {
-   "value": 0.297351,
+   "value": 0.300226,
    "observations": 252
   },
   "6324.T|6954.T": {
-   "value": 0.667113,
+   "value": 0.67529,
    "observations": 252
   },
   "6324.T|6965": {
-   "value": 0.652309,
+   "value": 0.657699,
    "observations": 252
   },
   "6324.T|9880.HK": {
-   "value": 0.409951,
+   "value": 0.41719,
    "observations": 252
   },
   "6324.T|AAOI": {
-   "value": 0.198146,
+   "value": 0.198142,
    "observations": 252
   },
   "6324.T|ABCL": {
-   "value": 0.023275,
+   "value": 0.02326,
    "observations": 252
   },
   "6324.T|ABSI": {
-   "value": 0.132792,
+   "value": 0.132765,
    "observations": 252
   },
   "6324.T|ALAB": {
-   "value": 0.150238,
+   "value": 0.150273,
    "observations": 252
   },
   "6324.T|AMAT": {
-   "value": 0.26502,
+   "value": 0.265057,
    "observations": 252
   },
   "6324.T|AMZN": {
-   "value": 0.063598,
+   "value": 0.063552,
    "observations": 252
   },
   "6324.T|ANET": {
-   "value": 0.191198,
+   "value": 0.1912,
    "observations": 252
   },
   "6324.T|ARQQ": {
-   "value": 0.106358,
+   "value": 0.106617,
    "observations": 252
   },
   "6324.T|AVGO": {
-   "value": 0.171512,
+   "value": 0.171522,
    "observations": 252
   },
   "6324.T|AXTI": {
-   "value": 0.232256,
+   "value": 0.232282,
    "observations": 252
   },
   "6324.T|CGNX": {
-   "value": 0.280387,
+   "value": 0.280385,
    "observations": 252
   },
   "6324.T|CIEN": {
-   "value": 0.179275,
+   "value": 0.179269,
    "observations": 252
   },
   "6324.T|COHR": {
-   "value": 0.258028,
+   "value": 0.258043,
    "observations": 252
   },
   "6324.T|CRDO": {
-   "value": 0.179306,
+   "value": 0.179301,
    "observations": 252
   },
   "6324.T|CRWV": {
-   "value": 0.154245,
+   "value": 0.154286,
    "observations": 252
   },
   "6324.T|DNA": {
-   "value": 0.081271,
+   "value": 0.081289,
    "observations": 252
   },
   "6324.T|EIKN": {
-   "value": 0.007507,
+   "value": 0.007546,
    "observations": 193
   },
   "6324.T|FN": {
-   "value": 0.168801,
+   "value": 0.168823,
    "observations": 252
   },
   "6324.T|GENB": {
-   "value": 0.130585,
+   "value": 0.130625,
    "observations": 180
   },
   "6324.T|GLW": {
-   "value": 0.247016,
+   "value": 0.24704,
    "observations": 252
   },
   "6324.T|GOOGL": {
-   "value": 0.132171,
+   "value": 0.132162,
    "observations": 252
   },
   "6324.T|HQ": {
-   "value": 0.179356,
+   "value": 0.17943,
    "observations": 166
   },
   "6324.T|HSAI": {
-   "value": 0.185529,
+   "value": 0.185542,
    "observations": 252
   },
   "6324.T|IBM": {
-   "value": -0.071985,
+   "value": -0.071812,
    "observations": 252
   },
   "6324.T|ILMN": {
-   "value": 0.089592,
+   "value": 0.089602,
    "observations": 252
   },
   "6324.T|INFQ": {
-   "value": 0.044674,
+   "value": 0.04478,
    "observations": 187
   },
   "6324.T|IONQ": {
-   "value": 0.103373,
+   "value": 0.103561,
    "observations": 252
   },
   "6324.T|IOVA": {
-   "value": -0.072484,
+   "value": -0.072493,
    "observations": 252
   },
   "6324.T|IPGP": {
-   "value": 0.179829,
+   "value": 0.179865,
    "observations": 252
   },
   "6324.T|LASR": {
-   "value": 0.12633,
+   "value": 0.126381,
    "observations": 252
   },
   "6324.T|LITE": {
-   "value": 0.178041,
+   "value": 0.178064,
    "observations": 252
   },
   "6324.T|LPTH": {
-   "value": 0.08729,
+   "value": 0.087322,
    "observations": 252
   },
   "6324.T|MP": {
-   "value": 0.22091,
+   "value": 0.220935,
    "observations": 252
   },
   "6324.T|MQ": {
-   "value": -0.108762,
+   "value": -0.10878,
    "observations": 252
   },
   "6324.T|MRVL": {
-   "value": 0.169208,
+   "value": 0.169249,
    "observations": 252
   },
   "6324.T|MSFT": {
-   "value": 0.000189,
+   "value": 0.00013,
    "observations": 252
   },
   "6324.T|MTSI": {
-   "value": 0.226768,
+   "value": 0.226826,
    "observations": 252
   },
   "6324.T|MXL": {
-   "value": 0.140622,
+   "value": 0.140654,
    "observations": 252
   },
   "6324.T|NU": {
-   "value": 0.023046,
+   "value": 0.022989,
    "observations": 252
   },
   "6324.T|NVDA": {
-   "value": 0.1916,
+   "value": 0.191574,
    "observations": 252
   },
   "6324.T|OUST": {
-   "value": 0.156908,
+   "value": 0.15692,
    "observations": 252
   },
   "6324.T|POET": {
-   "value": 0.009756,
+   "value": 0.009769,
    "observations": 252
   },
   "6324.T|QBTS": {
-   "value": 0.138183,
+   "value": 0.138298,
    "observations": 252
   },
   "6324.T|QNT": {
-   "value": 0.215684,
+   "value": 0.216092,
    "observations": 118
   },
   "6324.T|QTUM": {
-   "value": 0.252153,
+   "value": 0.252258,
    "observations": 252
   },
   "6324.T|QUBT": {
-   "value": 0.070696,
+   "value": 0.07082,
    "observations": 252
   },
   "6324.T|RGTI": {
-   "value": 0.111688,
+   "value": 0.111837,
    "observations": 252
   },
   "6324.T|RLAY": {
-   "value": 0.076827,
+   "value": 0.076855,
    "observations": 252
   },
   "6324.T|RXRX": {
-   "value": 0.043689,
+   "value": 0.043706,
    "observations": 252
   },
   "6324.T|SDGR": {
-   "value": 0.038122,
+   "value": 0.037939,
    "observations": 252
   },
   "6324.T|SERV": {
-   "value": 0.148233,
+   "value": 0.148179,
    "observations": 252
   },
   "6324.T|SMTC": {
-   "value": 0.182587,
+   "value": 0.182636,
    "observations": 252
   },
   "6324.T|SOFI": {
-   "value": 0.067353,
+   "value": 0.067312,
    "observations": 252
   },
   "6324.T|SYM": {
-   "value": 0.020902,
+   "value": 0.020844,
    "observations": 252
   },
   "6324.T|TEM": {
-   "value": 0.03213,
+   "value": 0.032149,
    "observations": 252
   },
   "6324.T|TSEM": {
-   "value": 0.200845,
+   "value": 0.200857,
    "observations": 252
   },
   "6324.T|TSLA": {
-   "value": 0.198596,
+   "value": 0.198583,
    "observations": 252
   },
   "6324.T|TWST": {
-   "value": 0.066398,
+   "value": 0.066387,
    "observations": 252
   },
   "6324.T|TXG": {
-   "value": 0.024347,
+   "value": 0.024287,
    "observations": 252
   },
   "6324.T|XNDU": {
-   "value": 0.198657,
+   "value": 0.198704,
    "observations": 165
   },
   "6506.T|6861.T": {
-   "value": 0.600705,
+   "value": 0.604203,
    "observations": 252
   },
   "6506.T|688498": {
-   "value": 0.312856,
+   "value": 0.315102,
    "observations": 252
   },
   "6506.T|6954.T": {
-   "value": 0.778868,
+   "value": 0.781054,
    "observations": 252
   },
   "6506.T|6965": {
-   "value": 0.622685,
+   "value": 0.624112,
    "observations": 252
   },
   "6506.T|9880.HK": {
-   "value": 0.399554,
+   "value": 0.404652,
    "observations": 252
   },
   "6506.T|AAOI": {
-   "value": 0.182406,
+   "value": 0.1824,
    "observations": 252
   },
   "6506.T|ABCL": {
-   "value": 0.116953,
+   "value": 0.116922,
    "observations": 252
   },
   "6506.T|ABSI": {
-   "value": 0.16111,
+   "value": 0.161068,
    "observations": 252
   },
   "6506.T|ALAB": {
-   "value": 0.162696,
+   "value": 0.16274,
    "observations": 252
   },
   "6506.T|AMAT": {
-   "value": 0.249238,
+   "value": 0.249288,
    "observations": 252
   },
   "6506.T|AMZN": {
-   "value": 0.082469,
+   "value": 0.082402,
    "observations": 252
   },
   "6506.T|ANET": {
-   "value": 0.252024,
+   "value": 0.252018,
    "observations": 252
   },
   "6506.T|ARQQ": {
-   "value": 0.139987,
+   "value": 0.140339,
    "observations": 252
   },
   "6506.T|AVGO": {
-   "value": 0.172311,
+   "value": 0.172322,
    "observations": 252
   },
   "6506.T|AXTI": {
-   "value": 0.162445,
+   "value": 0.162485,
    "observations": 252
   },
   "6506.T|CGNX": {
-   "value": 0.233475,
+   "value": 0.233474,
    "observations": 252
   },
   "6506.T|CIEN": {
-   "value": 0.178168,
+   "value": 0.178157,
    "observations": 252
   },
   "6506.T|COHR": {
-   "value": 0.229024,
+   "value": 0.229045,
    "observations": 252
   },
   "6506.T|CRDO": {
-   "value": 0.212584,
+   "value": 0.21257,
    "observations": 252
   },
   "6506.T|CRWV": {
-   "value": 0.187687,
+   "value": 0.187737,
    "observations": 252
   },
   "6506.T|DNA": {
-   "value": 0.095904,
+   "value": 0.095926,
    "observations": 252
   },
   "6506.T|EIKN": {
-   "value": 0.100043,
+   "value": 0.100085,
    "observations": 193
   },
   "6506.T|FN": {
-   "value": 0.146197,
+   "value": 0.146227,
    "observations": 252
   },
   "6506.T|GENB": {
-   "value": 0.176737,
+   "value": 0.176783,
    "observations": 180
   },
   "6506.T|GLW": {
-   "value": 0.253229,
+   "value": 0.253257,
    "observations": 252
   },
   "6506.T|GOOGL": {
-   "value": 0.114958,
+   "value": 0.114946,
    "observations": 252
   },
   "6506.T|HQ": {
-   "value": 0.204369,
+   "value": 0.204466,
    "observations": 166
   },
   "6506.T|HSAI": {
-   "value": 0.183188,
+   "value": 0.183203,
    "observations": 252
   },
   "6506.T|IBM": {
-   "value": 0.06514,
+   "value": 0.065364,
    "observations": 252
   },
   "6506.T|ILMN": {
-   "value": 0.123461,
+   "value": 0.12347,
    "observations": 252
   },
   "6506.T|INFQ": {
-   "value": 0.106,
+   "value": 0.10614,
    "observations": 187
   },
   "6506.T|IONQ": {
-   "value": 0.153626,
+   "value": 0.153878,
    "observations": 252
   },
   "6506.T|IOVA": {
-   "value": -0.049147,
+   "value": -0.049161,
    "observations": 252
   },
   "6506.T|IPGP": {
-   "value": 0.174266,
+   "value": 0.174313,
    "observations": 252
   },
   "6506.T|LASR": {
-   "value": 0.121566,
+   "value": 0.121635,
    "observations": 252
   },
   "6506.T|LITE": {
-   "value": 0.142153,
+   "value": 0.142187,
    "observations": 252
   },
   "6506.T|LPTH": {
-   "value": 0.151448,
+   "value": 0.151482,
    "observations": 252
   },
   "6506.T|MP": {
-   "value": 0.252444,
+   "value": 0.252471,
    "observations": 252
   },
   "6506.T|MQ": {
-   "value": -0.11769,
+   "value": -0.117712,
    "observations": 252
   },
   "6506.T|MRVL": {
-   "value": 0.163827,
+   "value": 0.163882,
    "observations": 252
   },
   "6506.T|MSFT": {
-   "value": 0.029968,
+   "value": 0.029884,
    "observations": 252
   },
   "6506.T|MTSI": {
-   "value": 0.212517,
+   "value": 0.212595,
    "observations": 252
   },
   "6506.T|MXL": {
-   "value": 0.163944,
+   "value": 0.163983,
    "observations": 252
   },
   "6506.T|NU": {
-   "value": 0.080421,
+   "value": 0.080335,
    "observations": 252
   },
   "6506.T|NVDA": {
-   "value": 0.144746,
+   "value": 0.144713,
    "observations": 252
   },
   "6506.T|OUST": {
-   "value": 0.185465,
+   "value": 0.185475,
    "observations": 252
   },
   "6506.T|POET": {
-   "value": 0.108272,
+   "value": 0.108278,
    "observations": 252
   },
   "6506.T|QBTS": {
-   "value": 0.194275,
+   "value": 0.194425,
    "observations": 252
   },
   "6506.T|QNT": {
-   "value": 0.158096,
+   "value": 0.15868,
    "observations": 118
   },
   "6506.T|QTUM": {
-   "value": 0.270894,
+   "value": 0.271034,
    "observations": 252
   },
   "6506.T|QUBT": {
-   "value": 0.182434,
+   "value": 0.182589,
    "observations": 252
   },
   "6506.T|RGTI": {
-   "value": 0.168285,
+   "value": 0.168482,
    "observations": 252
   },
   "6506.T|RLAY": {
-   "value": 0.117316,
+   "value": 0.117348,
    "observations": 252
   },
   "6506.T|RXRX": {
-   "value": 0.133905,
+   "value": 0.133916,
    "observations": 252
   },
   "6506.T|SDGR": {
-   "value": 0.098479,
+   "value": 0.098219,
    "observations": 252
   },
   "6506.T|SERV": {
-   "value": 0.152124,
+   "value": 0.152047,
    "observations": 252
   },
   "6506.T|SMTC": {
-   "value": 0.161804,
+   "value": 0.161871,
    "observations": 252
   },
   "6506.T|SOFI": {
-   "value": 0.077006,
+   "value": 0.076948,
    "observations": 252
   },
   "6506.T|SYM": {
-   "value": 0.010784,
+   "value": 0.010705,
    "observations": 252
   },
   "6506.T|TEM": {
-   "value": 0.049772,
+   "value": 0.049794,
    "observations": 252
   },
   "6506.T|TSEM": {
-   "value": 0.161393,
+   "value": 0.161412,
    "observations": 252
   },
   "6506.T|TSLA": {
-   "value": 0.196341,
+   "value": 0.196321,
    "observations": 252
   },
   "6506.T|TWST": {
-   "value": 0.133815,
+   "value": 0.13379,
    "observations": 252
   },
   "6506.T|TXG": {
-   "value": 0.09225,
+   "value": 0.09216,
    "observations": 252
   },
   "6506.T|XNDU": {
-   "value": 0.125648,
+   "value": 0.125723,
    "observations": 165
   },
   "6861.T|688498": {
-   "value": 0.209456,
+   "value": 0.213504,
    "observations": 252
   },
   "6861.T|6954.T": {
-   "value": 0.624592,
+   "value": 0.627735,
    "observations": 252
   },
   "6861.T|6965": {
-   "value": 0.525446,
+   "value": 0.527311,
    "observations": 252
   },
   "6861.T|9880.HK": {
-   "value": 0.296657,
+   "value": 0.302317,
    "observations": 252
   },
   "6861.T|AAOI": {
-   "value": 0.088206,
+   "value": 0.088217,
    "observations": 252
   },
   "6861.T|ABCL": {
-   "value": 0.15523,
+   "value": 0.155184,
    "observations": 252
   },
   "6861.T|ABSI": {
-   "value": 0.20702,
+   "value": 0.206959,
    "observations": 252
   },
   "6861.T|ALAB": {
-   "value": 0.080344,
+   "value": 0.080428,
    "observations": 252
   },
   "6861.T|AMAT": {
-   "value": 0.152138,
+   "value": 0.152235,
    "observations": 252
   },
   "6861.T|AMZN": {
-   "value": 0.137932,
+   "value": 0.137829,
    "observations": 252
   },
   "6861.T|ANET": {
-   "value": 0.145439,
+   "value": 0.145455,
    "observations": 252
   },
   "6861.T|ARQQ": {
-   "value": 0.103596,
+   "value": 0.10413,
    "observations": 252
   },
   "6861.T|AVGO": {
-   "value": 0.139395,
+   "value": 0.139423,
    "observations": 252
   },
   "6861.T|AXTI": {
-   "value": 0.094421,
+   "value": 0.094497,
    "observations": 252
   },
   "6861.T|CGNX": {
-   "value": 0.192182,
+   "value": 0.192196,
    "observations": 252
   },
   "6861.T|CIEN": {
-   "value": 0.102669,
+   "value": 0.102671,
    "observations": 252
   },
   "6861.T|COHR": {
-   "value": 0.112828,
+   "value": 0.112884,
    "observations": 252
   },
   "6861.T|CRDO": {
-   "value": 0.143497,
+   "value": 0.143495,
    "observations": 252
   },
   "6861.T|CRWV": {
-   "value": 0.154058,
+   "value": 0.154145,
    "observations": 252
   },
   "6861.T|DNA": {
-   "value": 0.084242,
+   "value": 0.08428,
    "observations": 252
   },
   "6861.T|EIKN": {
-   "value": 0.045421,
+   "value": 0.045496,
    "observations": 193
   },
   "6861.T|FN": {
-   "value": 0.086904,
+   "value": 0.086963,
    "observations": 252
   },
   "6861.T|GENB": {
-   "value": 0.147667,
+   "value": 0.147751,
    "observations": 180
   },
   "6861.T|GLW": {
-   "value": 0.160424,
+   "value": 0.160491,
    "observations": 252
   },
   "6861.T|GOOGL": {
-   "value": 0.151037,
+   "value": 0.151019,
    "observations": 252
   },
   "6861.T|HQ": {
-   "value": 0.123711,
+   "value": 0.123881,
    "observations": 166
   },
   "6861.T|HSAI": {
-   "value": 0.149596,
+   "value": 0.149632,
    "observations": 252
   },
   "6861.T|IBM": {
-   "value": 0.060735,
+   "value": 0.061071,
    "observations": 252
   },
   "6861.T|ILMN": {
-   "value": 0.064481,
+   "value": 0.064506,
    "observations": 252
   },
   "6861.T|INFQ": {
-   "value": 0.057266,
+   "value": 0.057483,
    "observations": 187
   },
   "6861.T|IONQ": {
-   "value": 0.103988,
+   "value": 0.104376,
    "observations": 252
   },
   "6861.T|IOVA": {
-   "value": 0.022891,
+   "value": 0.022859,
    "observations": 252
   },
   "6861.T|IPGP": {
-   "value": 0.106406,
+   "value": 0.106492,
    "observations": 252
   },
   "6861.T|LASR": {
-   "value": 0.064633,
+   "value": 0.064748,
    "observations": 252
   },
   "6861.T|LITE": {
-   "value": 0.093581,
+   "value": 0.093644,
    "observations": 252
   },
   "6861.T|LPTH": {
-   "value": 0.0711,
+   "value": 0.071168,
    "observations": 252
   },
   "6861.T|MP": {
-   "value": 0.153038,
+   "value": 0.153103,
    "observations": 252
   },
   "6861.T|MQ": {
-   "value": -0.004742,
+   "value": -0.004795,
    "observations": 252
   },
   "6861.T|MRVL": {
-   "value": 0.11791,
+   "value": 0.118004,
    "observations": 252
   },
   "6861.T|MSFT": {
-   "value": 0.165985,
+   "value": 0.165844,
    "observations": 252
   },
   "6861.T|MTSI": {
-   "value": 0.074972,
+   "value": 0.075116,
    "observations": 252
   },
   "6861.T|MXL": {
-   "value": 0.124865,
+   "value": 0.124936,
    "observations": 252
   },
   "6861.T|NU": {
-   "value": 0.103879,
+   "value": 0.103752,
    "observations": 252
   },
   "6861.T|NVDA": {
-   "value": 0.144324,
+   "value": 0.14428,
    "observations": 252
   },
   "6861.T|OUST": {
-   "value": 0.145112,
+   "value": 0.145141,
    "observations": 252
   },
   "6861.T|POET": {
-   "value": -0.09362,
+   "value": -0.09358,
    "observations": 252
   },
   "6861.T|QBTS": {
-   "value": 0.171689,
+   "value": 0.171923,
    "observations": 252
   },
   "6861.T|QNT": {
-   "value": 0.178824,
+   "value": 0.179797,
    "observations": 118
   },
   "6861.T|QTUM": {
-   "value": 0.197173,
+   "value": 0.197402,
    "observations": 252
   },
   "6861.T|QUBT": {
-   "value": 0.096334,
+   "value": 0.096585,
    "observations": 252
   },
   "6861.T|RGTI": {
-   "value": 0.129576,
+   "value": 0.129881,
    "observations": 252
   },
   "6861.T|RLAY": {
-   "value": 0.064236,
+   "value": 0.064296,
    "observations": 252
   },
   "6861.T|RXRX": {
-   "value": 0.113063,
+   "value": 0.113089,
    "observations": 252
   },
   "6861.T|SDGR": {
-   "value": 0.058811,
+   "value": 0.058436,
    "observations": 252
   },
   "6861.T|SERV": {
-   "value": 0.136105,
+   "value": 0.136001,
    "observations": 252
   },
   "6861.T|SMTC": {
-   "value": 0.030804,
+   "value": 0.030928,
    "observations": 252
   },
   "6861.T|SOFI": {
-   "value": 0.094168,
+   "value": 0.094083,
    "observations": 252
   },
   "6861.T|SYM": {
-   "value": 0.0229,
+   "value": 0.022782,
    "observations": 252
   },
   "6861.T|TEM": {
-   "value": 0.004461,
+   "value": 0.004502,
    "observations": 252
   },
   "6861.T|TSEM": {
-   "value": 0.037922,
+   "value": 0.037973,
    "observations": 252
   },
   "6861.T|TSLA": {
-   "value": 0.164753,
+   "value": 0.164735,
    "observations": 252
   },
   "6861.T|TWST": {
-   "value": 0.070515,
+   "value": 0.070493,
    "observations": 252
   },
   "6861.T|TXG": {
-   "value": 0.077219,
+   "value": 0.077091,
    "observations": 252
   },
   "6861.T|XNDU": {
-   "value": 0.124607,
+   "value": 0.124726,
    "observations": 165
   },
   "688498|6954.T": {
-   "value": 0.242278,
+   "value": 0.244914,
    "observations": 252
   },
   "688498|6965": {
-   "value": 0.304305,
+   "value": 0.3058,
    "observations": 252
   },
   "688498|9880.HK": {
-   "value": 0.327514,
+   "value": 0.330129,
    "observations": 252
   },
   "688498|AAOI": {
-   "value": 0.200007,
+   "value": 0.200011,
    "observations": 252
   },
   "688498|ABCL": {
-   "value": 0.103086,
+   "value": 0.103079,
    "observations": 252
   },
   "688498|ABSI": {
-   "value": 0.072514,
+   "value": 0.072505,
    "observations": 252
   },
   "688498|ALAB": {
-   "value": 0.195841,
+   "value": 0.195859,
    "observations": 252
   },
   "688498|AMAT": {
-   "value": 0.206219,
+   "value": 0.206242,
    "observations": 252
   },
   "688498|AMZN": {
-   "value": 0.076787,
+   "value": 0.076769,
    "observations": 252
   },
   "688498|ANET": {
-   "value": 0.15491,
+   "value": 0.154916,
    "observations": 252
   },
   "688498|ARQQ": {
-   "value": 0.154824,
+   "value": 0.154937,
    "observations": 252
   },
   "688498|AVGO": {
-   "value": 0.172318,
+   "value": 0.172326,
    "observations": 252
   },
   "688498|AXTI": {
-   "value": 0.192794,
+   "value": 0.192812,
    "observations": 252
   },
   "688498|CGNX": {
-   "value": 0.138444,
+   "value": 0.138451,
    "observations": 252
   },
   "688498|CIEN": {
-   "value": 0.180264,
+   "value": 0.180267,
    "observations": 252
   },
   "688498|COHR": {
-   "value": 0.280458,
+   "value": 0.280472,
    "observations": 252
   },
   "688498|CRDO": {
-   "value": 0.169253,
+   "value": 0.169255,
    "observations": 252
   },
   "688498|CRWV": {
-   "value": 0.171066,
+   "value": 0.171086,
    "observations": 252
   },
   "688498|DNA": {
-   "value": 0.075489,
+   "value": 0.075499,
    "observations": 252
   },
   "688498|EIKN": {
-   "value": 0.088313,
+   "value": 0.088329,
    "observations": 193
   },
   "688498|FN": {
-   "value": 0.175276,
+   "value": 0.17529,
    "observations": 252
   },
   "688498|GENB": {
-   "value": 0.079561,
+   "value": 0.079583,
    "observations": 183
   },
   "688498|GLW": {
-   "value": 0.277669,
+   "value": 0.277685,
    "observations": 252
   },
   "688498|GOOGL": {
-   "value": 0.136007,
+   "value": 0.136006,
    "observations": 252
   },
   "688498|HQ": {
-   "value": 0.197294,
+   "value": 0.197333,
    "observations": 168
   },
   "688498|HSAI": {
-   "value": 0.11525,
+   "value": 0.11526,
    "observations": 252
   },
   "688498|IBM": {
-   "value": -0.142342,
+   "value": -0.142269,
    "observations": 252
   },
   "688498|ILMN": {
-   "value": 0.063323,
+   "value": 0.06333,
    "observations": 252
   },
   "688498|INFQ": {
-   "value": 0.100824,
+   "value": 0.10087,
    "observations": 187
   },
   "688498|IONQ": {
-   "value": 0.108111,
+   "value": 0.108192,
    "observations": 252
   },
   "688498|IOVA": {
-   "value": 0.048634,
+   "value": 0.048627,
    "observations": 252
   },
   "688498|IPGP": {
-   "value": 0.184147,
+   "value": 0.184167,
    "observations": 252
   },
   "688498|LASR": {
-   "value": 0.155542,
+   "value": 0.155567,
    "observations": 252
   },
   "688498|LITE": {
-   "value": 0.155303,
+   "value": 0.155318,
    "observations": 252
   },
   "688498|LPTH": {
-   "value": 0.181632,
+   "value": 0.181648,
    "observations": 252
   },
   "688498|MP": {
-   "value": 0.087956,
+   "value": 0.087974,
    "observations": 252
   },
   "688498|MQ": {
-   "value": -0.027148,
+   "value": -0.027158,
    "observations": 252
   },
   "688498|MRVL": {
-   "value": 0.220362,
+   "value": 0.220383,
    "observations": 252
   },
   "688498|MSFT": {
-   "value": -0.090071,
+   "value": -0.090096,
    "observations": 252
   },
   "688498|MTSI": {
-   "value": 0.238711,
+   "value": 0.238741,
    "observations": 252
   },
   "688498|MXL": {
-   "value": 0.205097,
+   "value": 0.205114,
    "observations": 252
   },
   "688498|NU": {
-   "value": 0.025199,
+   "value": 0.025175,
    "observations": 252
   },
   "688498|NVDA": {
-   "value": 0.119446,
+   "value": 0.11944,
    "observations": 252
   },
   "688498|OUST": {
-   "value": 0.212569,
+   "value": 0.212577,
    "observations": 252
   },
   "688498|POET": {
-   "value": 0.168106,
+   "value": 0.168111,
    "observations": 252
   },
   "688498|QBTS": {
-   "value": 0.133877,
+   "value": 0.13393,
    "observations": 252
   },
   "688498|QNT": {
-   "value": 0.157986,
+   "value": 0.15816,
    "observations": 120
   },
   "688498|QTUM": {
-   "value": 0.223569,
+   "value": 0.223619,
    "observations": 252
   },
   "688498|QUBT": {
-   "value": 0.093626,
+   "value": 0.09368,
    "observations": 252
   },
   "688498|RGTI": {
-   "value": 0.077823,
+   "value": 0.077889,
    "observations": 252
   },
   "688498|RLAY": {
-   "value": 0.053525,
+   "value": 0.053538,
    "observations": 252
   },
   "688498|RXRX": {
-   "value": 0.181665,
+   "value": 0.181673,
    "observations": 252
   },
   "688498|SDGR": {
-   "value": 0.103052,
+   "value": 0.102974,
    "observations": 252
   },
   "688498|SERV": {
-   "value": 0.083615,
+   "value": 0.083596,
    "observations": 252
   },
   "688498|SMTC": {
-   "value": 0.243507,
+   "value": 0.243532,
    "observations": 252
   },
   "688498|SOFI": {
-   "value": 0.037329,
+   "value": 0.037315,
    "observations": 252
   },
   "688498|SYM": {
-   "value": 0.069614,
+   "value": 0.069589,
    "observations": 252
   },
   "688498|TEM": {
-   "value": 0.079727,
+   "value": 0.079736,
    "observations": 252
   },
   "688498|TSEM": {
-   "value": 0.263003,
+   "value": 0.263013,
    "observations": 252
   },
   "688498|TSLA": {
-   "value": 0.154975,
+   "value": 0.154974,
    "observations": 252
   },
   "688498|TWST": {
-   "value": 0.079013,
+   "value": 0.079009,
    "observations": 252
   },
   "688498|TXG": {
-   "value": 0.109347,
+   "value": 0.109321,
    "observations": 252
   },
   "688498|XNDU": {
-   "value": 0.160236,
+   "value": 0.160264,
    "observations": 167
   },
   "6954.T|6965": {
-   "value": 0.592063,
+   "value": 0.592982,
    "observations": 252
   },
   "6954.T|9880.HK": {
-   "value": 0.325756,
+   "value": 0.330516,
    "observations": 252
   },
   "6954.T|AAOI": {
-   "value": 0.07849,
+   "value": 0.078501,
    "observations": 252
   },
   "6954.T|ABCL": {
-   "value": 0.060996,
+   "value": 0.06097,
    "observations": 252
   },
   "6954.T|ABSI": {
-   "value": 0.171252,
+   "value": 0.17121,
    "observations": 252
   },
   "6954.T|ALAB": {
-   "value": 0.034439,
+   "value": 0.034509,
    "observations": 252
   },
   "6954.T|AMAT": {
-   "value": 0.139486,
+   "value": 0.139564,
    "observations": 252
   },
   "6954.T|AMZN": {
-   "value": 0.015577,
+   "value": 0.01551,
    "observations": 252
   },
   "6954.T|ANET": {
-   "value": 0.147036,
+   "value": 0.14705,
    "observations": 252
   },
   "6954.T|ARQQ": {
-   "value": 0.055157,
+   "value": 0.055576,
    "observations": 252
   },
   "6954.T|AVGO": {
-   "value": 0.068212,
+   "value": 0.068242,
    "observations": 252
   },
   "6954.T|AXTI": {
-   "value": 0.14431,
+   "value": 0.144365,
    "observations": 252
   },
   "6954.T|CGNX": {
-   "value": 0.162529,
+   "value": 0.162544,
    "observations": 252
   },
   "6954.T|CIEN": {
-   "value": 0.087263,
+   "value": 0.087267,
    "observations": 252
   },
   "6954.T|COHR": {
-   "value": 0.144387,
+   "value": 0.144429,
    "observations": 252
   },
   "6954.T|CRDO": {
-   "value": 0.10718,
+   "value": 0.107184,
    "observations": 252
   },
   "6954.T|CRWV": {
-   "value": 0.093182,
+   "value": 0.093257,
    "observations": 252
   },
   "6954.T|DNA": {
-   "value": 0.014484,
+   "value": 0.014521,
    "observations": 252
   },
   "6954.T|EIKN": {
-   "value": 0.023958,
+   "value": 0.024021,
    "observations": 193
   },
   "6954.T|FN": {
-   "value": 0.052108,
+   "value": 0.052158,
    "observations": 252
   },
   "6954.T|GENB": {
-   "value": 0.109346,
+   "value": 0.109419,
    "observations": 180
   },
   "6954.T|GLW": {
-   "value": 0.136348,
+   "value": 0.136403,
    "observations": 252
   },
   "6954.T|GOOGL": {
-   "value": 0.038108,
+   "value": 0.038106,
    "observations": 252
   },
   "6954.T|HQ": {
-   "value": 0.10087,
+   "value": 0.101008,
    "observations": 166
   },
   "6954.T|HSAI": {
-   "value": 0.140733,
+   "value": 0.140763,
    "observations": 252
   },
   "6954.T|IBM": {
-   "value": -0.054542,
+   "value": -0.054271,
    "observations": 252
   },
   "6954.T|ILMN": {
-   "value": 0.086916,
+   "value": 0.086934,
    "observations": 252
   },
   "6954.T|INFQ": {
-   "value": 0.031308,
+   "value": 0.031487,
    "observations": 187
   },
   "6954.T|IONQ": {
-   "value": 0.091785,
+   "value": 0.092087,
    "observations": 252
   },
   "6954.T|IOVA": {
-   "value": -0.026428,
+   "value": -0.026449,
    "observations": 252
   },
   "6954.T|IPGP": {
-   "value": 0.087557,
+   "value": 0.087626,
    "observations": 252
   },
   "6954.T|LASR": {
-   "value": 0.047013,
+   "value": 0.047104,
    "observations": 252
   },
   "6954.T|LITE": {
-   "value": 0.096871,
+   "value": 0.09692,
    "observations": 252
   },
   "6954.T|LPTH": {
-   "value": 0.059196,
+   "value": 0.059251,
    "observations": 252
   },
   "6954.T|MP": {
-   "value": 0.191929,
+   "value": 0.191977,
    "observations": 252
   },
   "6954.T|MQ": {
-   "value": -0.105873,
+   "value": -0.105905,
    "observations": 252
   },
   "6954.T|MRVL": {
-   "value": 0.078757,
+   "value": 0.078834,
    "observations": 252
   },
   "6954.T|MSFT": {
-   "value": 0.013206,
+   "value": 0.013112,
    "observations": 252
   },
   "6954.T|MTSI": {
-   "value": 0.124796,
+   "value": 0.124903,
    "observations": 252
   },
   "6954.T|MXL": {
-   "value": 0.084542,
+   "value": 0.084602,
    "observations": 252
   },
   "6954.T|NU": {
-   "value": 0.009999,
+   "value": 0.00991,
    "observations": 252
   },
   "6954.T|NVDA": {
-   "value": 0.122459,
+   "value": 0.122429,
    "observations": 252
   },
   "6954.T|OUST": {
-   "value": 0.105061,
+   "value": 0.105088,
    "observations": 252
   },
   "6954.T|POET": {
-   "value": -0.013428,
+   "value": -0.013405,
    "observations": 252
   },
   "6954.T|QBTS": {
-   "value": 0.114337,
+   "value": 0.114525,
    "observations": 252
   },
   "6954.T|QNT": {
-   "value": 0.069409,
+   "value": 0.070176,
    "observations": 118
   },
   "6954.T|QTUM": {
-   "value": 0.14891,
+   "value": 0.149094,
    "observations": 252
   },
   "6954.T|QUBT": {
-   "value": 0.094748,
+   "value": 0.094944,
    "observations": 252
   },
   "6954.T|RGTI": {
-   "value": 0.102602,
+   "value": 0.102842,
    "observations": 252
   },
   "6954.T|RLAY": {
-   "value": 0.058073,
+   "value": 0.058121,
    "observations": 252
   },
   "6954.T|RXRX": {
-   "value": 0.054538,
+   "value": 0.054565,
    "observations": 252
   },
   "6954.T|SDGR": {
-   "value": 0.039782,
+   "value": 0.039493,
    "observations": 252
   },
   "6954.T|SERV": {
-   "value": 0.060713,
+   "value": 0.060641,
    "observations": 252
   },
   "6954.T|SMTC": {
-   "value": 0.079128,
+   "value": 0.079221,
    "observations": 252
   },
   "6954.T|SOFI": {
-   "value": -0.029648,
+   "value": -0.029701,
    "observations": 252
   },
   "6954.T|SYM": {
-   "value": -0.064405,
+   "value": -0.064489,
    "observations": 252
   },
   "6954.T|TEM": {
-   "value": -0.024667,
+   "value": -0.024632,
    "observations": 252
   },
   "6954.T|TSEM": {
-   "value": 0.105466,
+   "value": 0.105499,
    "observations": 252
   },
   "6954.T|TSLA": {
-   "value": 0.084675,
+   "value": 0.08467,
    "observations": 252
   },
   "6954.T|TWST": {
-   "value": 0.036735,
+   "value": 0.036721,
    "observations": 252
   },
   "6954.T|TXG": {
-   "value": 0.101054,
+   "value": 0.100954,
    "observations": 252
   },
   "6954.T|XNDU": {
-   "value": 0.068622,
+   "value": 0.068725,
    "observations": 165
   },
   "6965|9880.HK": {
-   "value": 0.318183,
+   "value": 0.319565,
    "observations": 252
   },
   "6965|AAOI": {
-   "value": 0.125366,
+   "value": 0.125371,
    "observations": 252
   },
   "6965|ABCL": {
-   "value": 0.068505,
+   "value": 0.068482,
    "observations": 252
   },
   "6965|ABSI": {
-   "value": 0.133525,
+   "value": 0.13349,
    "observations": 252
   },
   "6965|ALAB": {
-   "value": 0.102272,
+   "value": 0.102328,
    "observations": 252
   },
   "6965|AMAT": {
-   "value": 0.182152,
-   "observations": 252
-  },
-  "6965|AMZN": {
-   "value": 0.094068,
-   "observations": 252
-  },
-  "6965|ANET": {
-   "value": 0.189174,
-   "observations": 252
-  },
-  "6965|ARQQ": {
-   "value": 0.074561,
-   "observations": 252
-  },
-  "6965|AVGO": {
-   "value": 0.128509,
-   "observations": 252
-  },
-  "6965|AXTI": {
-   "value": 0.157069,
-   "observations": 252
-  },
-  "6965|CGNX": {
-   "value": 0.169802,
-   "observations": 252
-  },
-  "6965|CIEN": {
-   "value": 0.085171,
-   "observations": 252
-  },
-  "6965|COHR": {
-   "value": 0.117788,
-   "observations": 252
-  },
-  "6965|CRDO": {
-   "value": 0.074506,
-   "observations": 252
-  },
-  "6965|CRWV": {
-   "value": 0.100834,
-   "observations": 252
-  },
-  "6965|DNA": {
-   "value": 0.059134,
-   "observations": 252
-  },
-  "6965|EIKN": {
-   "value": 0.065165,
-   "observations": 193
-  },
-  "6965|FN": {
-   "value": 0.084304,
-   "observations": 252
-  },
-  "6965|GENB": {
-   "value": 0.08969,
-   "observations": 180
-  },
-  "6965|GLW": {
-   "value": 0.131924,
-   "observations": 252
-  },
-  "6965|GOOGL": {
-   "value": 0.123229,
-   "observations": 252
-  },
-  "6965|HQ": {
-   "value": 0.142563,
-   "observations": 166
-  },
-  "6965|HSAI": {
-   "value": 0.047648,
-   "observations": 252
-  },
-  "6965|IBM": {
-   "value": -0.028819,
-   "observations": 252
-  },
-  "6965|ILMN": {
-   "value": 0.125257,
-   "observations": 252
-  },
-  "6965|INFQ": {
-   "value": 0.029512,
-   "observations": 187
-  },
-  "6965|IONQ": {
-   "value": 0.001832,
-   "observations": 252
-  },
-  "6965|IOVA": {
-   "value": 0.003636,
-   "observations": 252
-  },
-  "6965|IPGP": {
-   "value": 0.114496,
-   "observations": 252
-  },
-  "6965|LASR": {
-   "value": 0.058464,
-   "observations": 252
-  },
-  "6965|LITE": {
-   "value": 0.071226,
-   "observations": 252
-  },
-  "6965|LPTH": {
-   "value": 0.062292,
-   "observations": 252
-  },
-  "6965|MP": {
-   "value": 0.17064,
-   "observations": 252
-  },
-  "6965|MQ": {
-   "value": 0.034234,
-   "observations": 252
-  },
-  "6965|MRVL": {
-   "value": 0.122145,
-   "observations": 252
-  },
-  "6965|MSFT": {
-   "value": 0.092765,
-   "observations": 252
-  },
-  "6965|MTSI": {
-   "value": 0.150093,
-   "observations": 252
-  },
-  "6965|MXL": {
-   "value": 0.130694,
-   "observations": 252
-  },
-  "6965|NU": {
-   "value": 0.061762,
-   "observations": 252
-  },
-  "6965|NVDA": {
-   "value": 0.149779,
-   "observations": 252
-  },
-  "6965|OUST": {
-   "value": 0.121524,
-   "observations": 252
-  },
-  "6965|POET": {
-   "value": -0.020425,
-   "observations": 252
-  },
-  "6965|QBTS": {
-   "value": 0.058463,
-   "observations": 252
-  },
-  "6965|QNT": {
-   "value": 0.145012,
-   "observations": 118
-  },
-  "6965|QTUM": {
-   "value": 0.176205,
-   "observations": 252
-  },
-  "6965|QUBT": {
-   "value": -0.015724,
-   "observations": 252
-  },
-  "6965|RGTI": {
-   "value": 0.033129,
-   "observations": 252
-  },
-  "6965|RLAY": {
-   "value": 0.007701,
-   "observations": 252
-  },
-  "6965|RXRX": {
-   "value": 0.103991,
-   "observations": 252
-  },
-  "6965|SDGR": {
-   "value": 0.069459,
-   "observations": 252
-  },
-  "6965|SERV": {
-   "value": 0.125981,
-   "observations": 252
-  },
-  "6965|SMTC": {
-   "value": 0.12614,
-   "observations": 252
-  },
-  "6965|SOFI": {
-   "value": 0.088192,
-   "observations": 252
-  },
-  "6965|SYM": {
-   "value": -0.009198,
-   "observations": 252
-  },
-  "6965|TEM": {
-   "value": 0.004881,
-   "observations": 252
-  },
-  "6965|TSEM": {
-   "value": 0.074602,
-   "observations": 252
-  },
-  "6965|TSLA": {
-   "value": 0.085607,
-   "observations": 252
-  },
-  "6965|TWST": {
-   "value": 0.07205,
-   "observations": 252
-  },
-  "6965|TXG": {
-   "value": 0.060667,
-   "observations": 252
-  },
-  "6965|XNDU": {
-   "value": 0.091489,
-   "observations": 165
-  },
-  "9880.HK|AAOI": {
-   "value": 0.232658,
-   "observations": 252
-  },
-  "9880.HK|ABCL": {
-   "value": 0.038476,
-   "observations": 252
-  },
-  "9880.HK|ABSI": {
-   "value": 0.071287,
-   "observations": 252
-  },
-  "9880.HK|ALAB": {
-   "value": 0.170832,
-   "observations": 252
-  },
-  "9880.HK|AMAT": {
-   "value": 0.251688,
-   "observations": 252
-  },
-  "9880.HK|AMZN": {
-   "value": 0.180655,
-   "observations": 252
-  },
-  "9880.HK|ANET": {
-   "value": 0.198784,
-   "observations": 252
-  },
-  "9880.HK|ARQQ": {
-   "value": 0.122514,
-   "observations": 252
-  },
-  "9880.HK|AVGO": {
-   "value": 0.171905,
-   "observations": 252
-  },
-  "9880.HK|AXTI": {
-   "value": 0.1232,
-   "observations": 252
-  },
-  "9880.HK|CGNX": {
-   "value": 0.177406,
-   "observations": 252
-  },
-  "9880.HK|CIEN": {
-   "value": 0.181179,
-   "observations": 252
-  },
-  "9880.HK|COHR": {
-   "value": 0.26872,
-   "observations": 252
-  },
-  "9880.HK|CRDO": {
-   "value": 0.147769,
-   "observations": 252
-  },
-  "9880.HK|CRWV": {
-   "value": 0.140742,
-   "observations": 252
-  },
-  "9880.HK|DNA": {
-   "value": 0.090347,
-   "observations": 252
-  },
-  "9880.HK|EIKN": {
-   "value": 0.083018,
-   "observations": 199
-  },
-  "9880.HK|FN": {
    "value": 0.182218,
    "observations": 252
   },
+  "6965|AMZN": {
+   "value": 0.094002,
+   "observations": 252
+  },
+  "6965|ANET": {
+   "value": 0.189182,
+   "observations": 252
+  },
+  "6965|ARQQ": {
+   "value": 0.07493,
+   "observations": 252
+  },
+  "6965|AVGO": {
+   "value": 0.128531,
+   "observations": 252
+  },
+  "6965|AXTI": {
+   "value": 0.157116,
+   "observations": 252
+  },
+  "6965|CGNX": {
+   "value": 0.169814,
+   "observations": 252
+  },
+  "6965|CIEN": {
+   "value": 0.085174,
+   "observations": 252
+  },
+  "6965|COHR": {
+   "value": 0.117827,
+   "observations": 252
+  },
+  "6965|CRDO": {
+   "value": 0.074511,
+   "observations": 252
+  },
+  "6965|CRWV": {
+   "value": 0.100899,
+   "observations": 252
+  },
+  "6965|DNA": {
+   "value": 0.059163,
+   "observations": 252
+  },
+  "6965|EIKN": {
+   "value": 0.065213,
+   "observations": 193
+  },
+  "6965|FN": {
+   "value": 0.084345,
+   "observations": 252
+  },
+  "6965|GENB": {
+   "value": 0.089753,
+   "observations": 180
+  },
+  "6965|GLW": {
+   "value": 0.131973,
+   "observations": 252
+  },
+  "6965|GOOGL": {
+   "value": 0.12322,
+   "observations": 252
+  },
+  "6965|HQ": {
+   "value": 0.142675,
+   "observations": 166
+  },
+  "6965|HSAI": {
+   "value": 0.047682,
+   "observations": 252
+  },
+  "6965|IBM": {
+   "value": -0.028581,
+   "observations": 252
+  },
+  "6965|ILMN": {
+   "value": 0.12527,
+   "observations": 252
+  },
+  "6965|INFQ": {
+   "value": 0.02966,
+   "observations": 187
+  },
+  "6965|IONQ": {
+   "value": 0.002107,
+   "observations": 252
+  },
+  "6965|IOVA": {
+   "value": 0.003615,
+   "observations": 252
+  },
+  "6965|IPGP": {
+   "value": 0.114555,
+   "observations": 252
+  },
+  "6965|LASR": {
+   "value": 0.058544,
+   "observations": 252
+  },
+  "6965|LITE": {
+   "value": 0.071272,
+   "observations": 252
+  },
+  "6965|LPTH": {
+   "value": 0.062341,
+   "observations": 252
+  },
+  "6965|MP": {
+   "value": 0.170684,
+   "observations": 252
+  },
+  "6965|MQ": {
+   "value": 0.034194,
+   "observations": 252
+  },
+  "6965|MRVL": {
+   "value": 0.12221,
+   "observations": 252
+  },
+  "6965|MSFT": {
+   "value": 0.092675,
+   "observations": 252
+  },
+  "6965|MTSI": {
+   "value": 0.150186,
+   "observations": 252
+  },
+  "6965|MXL": {
+   "value": 0.130743,
+   "observations": 252
+  },
+  "6965|NU": {
+   "value": 0.061679,
+   "observations": 252
+  },
+  "6965|NVDA": {
+   "value": 0.149749,
+   "observations": 252
+  },
+  "6965|OUST": {
+   "value": 0.121547,
+   "observations": 252
+  },
+  "6965|POET": {
+   "value": -0.020405,
+   "observations": 252
+  },
+  "6965|QBTS": {
+   "value": 0.058635,
+   "observations": 252
+  },
+  "6965|QNT": {
+   "value": 0.145645,
+   "observations": 118
+  },
+  "6965|QTUM": {
+   "value": 0.176365,
+   "observations": 252
+  },
+  "6965|QUBT": {
+   "value": -0.015542,
+   "observations": 252
+  },
+  "6965|RGTI": {
+   "value": 0.033347,
+   "observations": 252
+  },
+  "6965|RLAY": {
+   "value": 0.007747,
+   "observations": 252
+  },
+  "6965|RXRX": {
+   "value": 0.104011,
+   "observations": 252
+  },
+  "6965|SDGR": {
+   "value": 0.0692,
+   "observations": 252
+  },
+  "6965|SERV": {
+   "value": 0.125911,
+   "observations": 252
+  },
+  "6965|SMTC": {
+   "value": 0.126217,
+   "observations": 252
+  },
+  "6965|SOFI": {
+   "value": 0.088135,
+   "observations": 252
+  },
+  "6965|SYM": {
+   "value": -0.009276,
+   "observations": 252
+  },
+  "6965|TEM": {
+   "value": 0.004909,
+   "observations": 252
+  },
+  "6965|TSEM": {
+   "value": 0.074634,
+   "observations": 252
+  },
+  "6965|TSLA": {
+   "value": 0.085603,
+   "observations": 252
+  },
+  "6965|TWST": {
+   "value": 0.072035,
+   "observations": 252
+  },
+  "6965|TXG": {
+   "value": 0.060581,
+   "observations": 252
+  },
+  "6965|XNDU": {
+   "value": 0.091573,
+   "observations": 165
+  },
+  "9880.HK|AAOI": {
+   "value": 0.23267,
+   "observations": 252
+  },
+  "9880.HK|ABCL": {
+   "value": 0.038466,
+   "observations": 252
+  },
+  "9880.HK|ABSI": {
+   "value": 0.071276,
+   "observations": 252
+  },
+  "9880.HK|ALAB": {
+   "value": 0.170864,
+   "observations": 252
+  },
+  "9880.HK|AMAT": {
+   "value": 0.251731,
+   "observations": 252
+  },
+  "9880.HK|AMZN": {
+   "value": 0.180631,
+   "observations": 252
+  },
+  "9880.HK|ANET": {
+   "value": 0.198799,
+   "observations": 252
+  },
+  "9880.HK|ARQQ": {
+   "value": 0.122696,
+   "observations": 252
+  },
+  "9880.HK|AVGO": {
+   "value": 0.171923,
+   "observations": 252
+  },
+  "9880.HK|AXTI": {
+   "value": 0.123232,
+   "observations": 252
+  },
+  "9880.HK|CGNX": {
+   "value": 0.177421,
+   "observations": 252
+  },
+  "9880.HK|CIEN": {
+   "value": 0.181188,
+   "observations": 252
+  },
+  "9880.HK|COHR": {
+   "value": 0.26875,
+   "observations": 252
+  },
+  "9880.HK|CRDO": {
+   "value": 0.147776,
+   "observations": 252
+  },
+  "9880.HK|CRWV": {
+   "value": 0.140777,
+   "observations": 252
+  },
+  "9880.HK|DNA": {
+   "value": 0.090365,
+   "observations": 252
+  },
+  "9880.HK|EIKN": {
+   "value": 0.083045,
+   "observations": 199
+  },
+  "9880.HK|FN": {
+   "value": 0.182244,
+   "observations": 252
+  },
   "9880.HK|GENB": {
-   "value": 0.057575,
+   "value": 0.057611,
    "observations": 187
   },
   "9880.HK|GLW": {
-   "value": 0.238063,
+   "value": 0.238095,
    "observations": 252
   },
   "9880.HK|GOOGL": {
-   "value": 0.204754,
+   "value": 0.204759,
    "observations": 252
   },
   "9880.HK|HQ": {
-   "value": 0.146754,
+   "value": 0.14682,
    "observations": 172
   },
   "9880.HK|HSAI": {
-   "value": 0.364464,
+   "value": 0.364489,
    "observations": 252
   },
   "9880.HK|IBM": {
-   "value": -0.036429,
+   "value": -0.036319,
    "observations": 252
   },
   "9880.HK|ILMN": {
-   "value": 0.004678,
+   "value": 0.004689,
    "observations": 252
   },
   "9880.HK|INFQ": {
-   "value": 0.147611,
+   "value": 0.147688,
    "observations": 193
   },
   "9880.HK|IONQ": {
-   "value": 0.096204,
+   "value": 0.096336,
    "observations": 252
   },
   "9880.HK|IOVA": {
-   "value": -0.022845,
+   "value": -0.022856,
    "observations": 252
   },
   "9880.HK|IPGP": {
-   "value": 0.229285,
+   "value": 0.22932,
    "observations": 252
   },
   "9880.HK|LASR": {
-   "value": 0.082081,
+   "value": 0.082124,
    "observations": 252
   },
   "9880.HK|LITE": {
-   "value": 0.193869,
+   "value": 0.193899,
    "observations": 252
   },
   "9880.HK|LPTH": {
-   "value": 0.148064,
+   "value": 0.148094,
    "observations": 252
   },
   "9880.HK|MP": {
-   "value": 0.124836,
+   "value": 0.124866,
    "observations": 252
   },
   "9880.HK|MQ": {
-   "value": -0.085147,
+   "value": -0.085165,
    "observations": 252
   },
   "9880.HK|MRVL": {
-   "value": 0.219435,
+   "value": 0.219475,
    "observations": 252
   },
   "9880.HK|MSFT": {
-   "value": 0.015639,
+   "value": 0.015601,
    "observations": 252
   },
   "9880.HK|MTSI": {
-   "value": 0.22806,
+   "value": 0.228113,
    "observations": 252
   },
   "9880.HK|MXL": {
-   "value": 0.133234,
+   "value": 0.133264,
    "observations": 252
   },
   "9880.HK|NU": {
-   "value": 0.005549,
+   "value": 0.005512,
    "observations": 252
   },
   "9880.HK|NVDA": {
-   "value": 0.183147,
+   "value": 0.183142,
    "observations": 252
   },
   "9880.HK|OUST": {
-   "value": 0.198846,
+   "value": 0.198864,
    "observations": 252
   },
   "9880.HK|POET": {
-   "value": 0.028491,
+   "value": 0.0285,
    "observations": 252
   },
   "9880.HK|QBTS": {
-   "value": 0.126682,
+   "value": 0.126768,
    "observations": 252
   },
   "9880.HK|QNT": {
-   "value": 0.05537,
+   "value": 0.055651,
    "observations": 123
   },
   "9880.HK|QTUM": {
-   "value": 0.25982,
+   "value": 0.259905,
    "observations": 252
   },
   "9880.HK|QUBT": {
-   "value": 0.08633,
+   "value": 0.086418,
    "observations": 252
   },
   "9880.HK|RGTI": {
-   "value": 0.126549,
+   "value": 0.126656,
    "observations": 252
   },
   "9880.HK|RLAY": {
-   "value": 0.066463,
+   "value": 0.066486,
    "observations": 252
   },
   "9880.HK|RXRX": {
-   "value": 0.092103,
+   "value": 0.092119,
    "observations": 252
   },
   "9880.HK|SDGR": {
-   "value": 0.079155,
+   "value": 0.079037,
    "observations": 252
   },
   "9880.HK|SERV": {
-   "value": 0.074605,
+   "value": 0.074577,
    "observations": 252
   },
   "9880.HK|SMTC": {
-   "value": 0.177372,
+   "value": 0.177416,
    "observations": 252
   },
   "9880.HK|SOFI": {
-   "value": -0.032563,
+   "value": -0.032587,
    "observations": 252
   },
   "9880.HK|SYM": {
-   "value": 0.097655,
+   "value": 0.097618,
    "observations": 252
   },
   "9880.HK|TEM": {
-   "value": 0.084895,
+   "value": 0.08491,
    "observations": 252
   },
   "9880.HK|TSEM": {
-   "value": 0.198397,
+   "value": 0.198419,
    "observations": 252
   },
   "9880.HK|TSLA": {
-   "value": 0.192857,
+   "value": 0.192861,
    "observations": 252
   },
   "9880.HK|TWST": {
-   "value": 0.06788,
+   "value": 0.067877,
    "observations": 252
   },
   "9880.HK|TXG": {
-   "value": 0.024746,
+   "value": 0.024707,
    "observations": 252
   },
   "9880.HK|XNDU": {
-   "value": 0.069278,
+   "value": 0.069319,
    "observations": 171
   },
   "AAOI|ABCL": {

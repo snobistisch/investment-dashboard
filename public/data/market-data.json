@@ -1,21 +1,21 @@
 {
  "schemaVersion": 1,
- "fetchedAt": "2026-12-17T02:39:17.689Z",
+ "fetchedAt": "2026-12-18T01:37:26.649Z",
  "providers": {
   "equity": "Yahoo Finance (v7 quote + v8 chart)",
   "fx": "ECB reference rates + Yahoo for pairs ECB does not publish"
  },
  "fx": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "source": "ecb+yahoo",
   "usdPer": {
    "USD": 1,
-   "CNY": 6.71179,
-   "JPY": 162.0142,
-   "HKD": 7.834268,
-   "TWD": 33.06
+   "CNY": 6.70507,
+   "JPY": 161.189431,
+   "HKD": 7.833442,
+   "TWD": 33.059
   },
-  "usdPerEur": 1.0704
+  "usdPerEur": 1.0711
  },
  "quotes": {
   "3081": {
@@ -23,27 +23,27 @@
    "provider": "yahoo",
    "providerName": "LandMark Optoelectronics Corporation",
    "currency": "TWD",
-   "priceLocal": 1420,
-   "priceUsd": 42.9522,
+   "priceLocal": 1560,
+   "priceUsd": 47.1884,
    "returns": {
-    "d1": 3.87,
-    "w1": -16.59,
-    "m1": -25.78,
-    "m3": -51.28,
-    "m6": -33.5,
-    "y1": 143.93
+    "d1": 9.98,
+    "w1": -7.88,
+    "m1": -9.06,
+    "m3": -44.76,
+    "m6": -32.72,
+    "y1": 171.27
    },
-   "marketCapUsd": 4.3755,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 4.807,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 97.49,
+    "realisedVolPct": 97.92,
     "maxDrawdownPct": -61.33,
     "julyDrawdownPct": -33.54
    },
    "trend200": {
-    "ma200": 2165.0477,
-    "distancePct": -34.41,
+    "ma200": 2167.1659,
+    "distancePct": -28.02,
     "above": false,
     "observations": 485
    }
@@ -53,27 +53,27 @@
    "provider": "yahoo",
    "providerName": "LuxNet Corporation",
    "currency": "TWD",
-   "priceLocal": 240.5,
-   "priceUsd": 7.2747,
+   "priceLocal": 264.5,
+   "priceUsd": 8.0008,
    "returns": {
-    "d1": -0.36,
-    "w1": -29.26,
-    "m1": -30.06,
-    "m3": -57.69,
-    "m6": -57.9,
-    "y1": -8.78
+    "d1": 10.1,
+    "w1": -19.89,
+    "m1": -17.22,
+    "m3": -54.18,
+    "m6": -55.37,
+    "y1": 2.74
    },
-   "marketCapUsd": 1.0388,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.1425,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 94.06,
+    "realisedVolPct": 94.54,
     "maxDrawdownPct": -66.5,
     "julyDrawdownPct": -38.41
    },
    "trend200": {
-    "ma200": 482.9825,
-    "distancePct": -50.21,
+    "ma200": 482.1975,
+    "distancePct": -45.15,
     "above": false,
     "observations": 485
    }
@@ -83,27 +83,27 @@
    "provider": "yahoo",
    "providerName": "Furukawa Electric Co., Ltd.",
    "currency": "JPY",
-   "priceLocal": 1975,
-   "priceUsd": 12.1903,
+   "priceLocal": 2113,
+   "priceUsd": 13.1088,
    "returns": {
-    "d1": -0.02,
-    "w1": -4.08,
-    "m1": -1.62,
-    "m3": -50.04,
-    "m6": -58.68,
-    "y1": 109.09
+    "d1": 6.76,
+    "w1": -1.09,
+    "m1": 11.17,
+    "m3": -45.93,
+    "m6": -54.66,
+    "y1": 119.17
    },
-   "marketCapUsd": 8.5782,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 9.2245,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 97.73,
+    "realisedVolPct": 97.94,
     "maxDrawdownPct": -74,
     "julyDrawdownPct": -52.2
    },
    "trend200": {
-    "ma200": 3635.7525,
-    "distancePct": -45.68,
+    "ma200": 3634.65,
+    "distancePct": -41.87,
     "above": false,
     "observations": 485
    }
@@ -113,27 +113,27 @@
    "provider": "yahoo",
    "providerName": "Sumitomo Electric Industries, Ltd.",
    "currency": "JPY",
-   "priceLocal": 1440,
-   "priceUsd": 8.8881,
+   "priceLocal": 1526.5,
+   "priceUsd": 9.4702,
    "returns": {
-    "d1": 1.39,
-    "w1": -1.98,
-    "m1": 0.64,
-    "m3": -32.15,
-    "m6": -53.52,
-    "y1": -11.59
+    "d1": 5.78,
+    "w1": 1.14,
+    "m1": 10.71,
+    "m3": -28.39,
+    "m6": -50.21,
+    "y1": -7.79
    },
-   "marketCapUsd": 27.7334,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 29.5497,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 71.57,
+    "realisedVolPct": 71.81,
     "maxDrawdownPct": -64.67,
     "julyDrawdownPct": -38.61
    },
    "trend200": {
-    "ma200": 2321.4413,
-    "distancePct": -37.97,
+    "ma200": 2316.8888,
+    "distancePct": -34.11,
     "above": false,
     "observations": 485
    }
@@ -143,27 +143,27 @@
    "provider": "yahoo",
    "providerName": "Fujikura Ltd.",
    "currency": "JPY",
-   "priceLocal": 2273,
-   "priceUsd": 14.0296,
+   "priceLocal": 2403.5,
+   "priceUsd": 14.911,
    "returns": {
-    "d1": 1.09,
-    "w1": -5.36,
-    "m1": -16.86,
-    "m3": -54.71,
-    "m6": -52.29,
-    "y1": -20.81
+    "d1": 5.51,
+    "w1": -0.09,
+    "m1": -8.72,
+    "m3": -52.45,
+    "m6": -46.41,
+    "y1": -16.7
    },
-   "marketCapUsd": 23.2359,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 24.6956,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 89.37,
+    "realisedVolPct": 89.55,
     "maxDrawdownPct": -73.74,
     "julyDrawdownPct": -42.04
    },
    "trend200": {
-    "ma200": 4652.76,
-    "distancePct": -51.15,
+    "ma200": 4645.6942,
+    "distancePct": -48.26,
     "above": false,
     "observations": 485
    }
@@ -173,27 +173,27 @@
    "provider": "yahoo",
    "providerName": "Hamamatsu Photonics K.K.",
    "currency": "JPY",
-   "priceLocal": 2183,
-   "priceUsd": 13.4741,
+   "priceLocal": 2252.5,
+   "priceUsd": 13.9742,
    "returns": {
-    "d1": 3.24,
-    "w1": -0.45,
-    "m1": 3.47,
-    "m3": -5.43,
-    "m6": -21.98,
-    "y1": 24.57
+    "d1": 2.96,
+    "w1": 1.91,
+    "m1": 9.95,
+    "m3": -2.5,
+    "m6": -19.13,
+    "y1": 28.18
    },
-   "marketCapUsd": 3.8832,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 4.0274,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 59.58,
+    "realisedVolPct": 59.66,
     "maxDrawdownPct": -38.67,
     "julyDrawdownPct": -23.78
    },
    "trend200": {
-    "ma200": 2270.24,
-    "distancePct": -3.84,
+    "ma200": 2272.1825,
+    "distancePct": -0.87,
     "above": false,
     "observations": 485
    }
@@ -203,27 +203,27 @@
    "provider": "yahoo",
    "providerName": "Zhongji Innolight Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 445,
-   "priceUsd": 66.3012,
+   "priceLocal": 457.989990234375,
+   "priceUsd": 68.305,
    "returns": {
-    "d1": 6.06,
-    "w1": 9.58,
-    "m1": 8.33,
-    "m3": -50.94,
-    "m6": -64.83,
-    "y1": -15.18
+    "d1": 2.76,
+    "w1": 10.13,
+    "m1": 15.72,
+    "m3": -48.91,
+    "m6": -66.23,
+    "y1": -18.55
    },
-   "marketCapUsd": 77.7221,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 80.071,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 78.25,
+    "realisedVolPct": 78,
     "maxDrawdownPct": -71.57,
     "julyDrawdownPct": -34.31
    },
    "trend200": {
-    "ma200": 817.0134,
-    "distancePct": -45.53,
+    "ma200": 816.473,
+    "distancePct": -43.91,
     "above": false,
     "observations": 485
    }
@@ -233,27 +233,27 @@
    "provider": "yahoo",
    "providerName": "Suzhou TFC Optical Communication Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 152.85000610351562,
-   "priceUsd": 22.7734,
+   "priceLocal": 154.1999969482422,
+   "priceUsd": 22.9975,
    "returns": {
-    "d1": 5.93,
-    "w1": 10.98,
-    "m1": 38.09,
-    "m3": -43.13,
-    "m6": -53.19,
-    "y1": 12.92
+    "d1": 0.72,
+    "w1": 10.68,
+    "m1": 46.38,
+    "m3": -44.49,
+    "m6": -53.8,
+    "y1": 4.01
    },
-   "marketCapUsd": 24.8418,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 25.0863,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 93.95,
+    "realisedVolPct": 93.51,
     "maxDrawdownPct": -71.24,
     "julyDrawdownPct": -46.91
    },
    "trend200": {
-    "ma200": 231.6791,
-    "distancePct": -34.03,
+    "ma200": 231.2304,
+    "distancePct": -33.31,
     "above": false,
     "observations": 485
    }
@@ -263,27 +263,27 @@
    "provider": "yahoo",
    "providerName": "Eoptolink Technology Inc., Ltd.",
    "currency": "CNY",
-   "priceLocal": 199.14999389648438,
-   "priceUsd": 29.6717,
+   "priceLocal": 202.0500030517578,
+   "priceUsd": 30.1339,
    "returns": {
-    "d1": 5.02,
-    "w1": 11.82,
-    "m1": 18.87,
-    "m3": -52.96,
-    "m6": -64,
-    "y1": -27.99
+    "d1": 1.3,
+    "w1": 9.48,
+    "m1": 25.4,
+    "m3": -52.41,
+    "m6": -64.95,
+    "y1": -33.47
    },
-   "marketCapUsd": 41.3842,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 42.0289,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 86.19,
+    "realisedVolPct": 85.68,
     "maxDrawdownPct": -74.08,
     "julyDrawdownPct": -33.35
    },
    "trend200": {
-    "ma200": 375.3218,
-    "distancePct": -46.94,
+    "ma200": 374.9678,
+    "distancePct": -46.12,
     "above": false,
     "observations": 485
    }
@@ -293,27 +293,27 @@
    "provider": "yahoo",
    "providerName": "Yuanjie Semiconductor Technology Co., Ltd.",
    "currency": "CNY",
-   "priceLocal": 816,
-   "priceUsd": 121.5771,
+   "priceLocal": 808.989990234375,
+   "priceUsd": 120.6535,
    "returns": {
-    "d1": 11.59,
-    "w1": 12.69,
-    "m1": 30.45,
-    "m3": -53.36,
-    "m6": -48.95,
-    "y1": 107.4
+    "d1": -1.02,
+    "w1": 6.16,
+    "m1": 32.78,
+    "m3": -54.69,
+    "m6": -51.24,
+    "y1": 85.37
    },
-   "marketCapUsd": 15.1364,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 15.0214,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 96.67,
+    "realisedVolPct": 96.14,
     "maxDrawdownPct": -69.72,
     "julyDrawdownPct": -34.99
    },
    "trend200": {
-    "ma200": 1141.7376,
-    "distancePct": -28.53,
+    "ma200": 1143.0729,
+    "distancePct": -29.23,
     "above": false,
     "observations": 485
    }
@@ -323,8 +323,8 @@
    "provider": "yahoo",
    "providerName": "Lumentum Holdings Inc.",
    "currency": "USD",
-   "priceLocal": 630.44,
-   "priceUsd": 630.44,
+   "priceLocal": 699.42,
+   "priceUsd": 699.42,
    "returns": {
     "d1": 7.72,
     "w1": 8.21,
@@ -333,8 +333,8 @@
     "m6": -27.53,
     "y1": 99.41
    },
-   "marketCapUsd": 57.1714,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 63.4268,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 101.4,
@@ -345,7 +345,7 @@
     "ma200": 809.4951,
     "distancePct": -22.12,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "COHR": {
@@ -353,8 +353,8 @@
    "provider": "yahoo",
    "providerName": "Coherent Corp.",
    "currency": "USD",
-   "priceLocal": 258.98,
-   "priceUsd": 258.98,
+   "priceLocal": 287.37,
+   "priceUsd": 287.37,
    "returns": {
     "d1": 3.1,
     "w1": 7.57,
@@ -363,8 +363,8 @@
     "m6": -31.64,
     "y1": 47.82
    },
-   "marketCapUsd": 51.0084,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 56.6,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 94.69,
@@ -375,7 +375,7 @@
     "ma200": 296.2527,
     "distancePct": -12.58,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "AXTI": {
@@ -383,8 +383,8 @@
    "provider": "yahoo",
    "providerName": "AXT, Inc.",
    "currency": "USD",
-   "priceLocal": 35.26,
-   "priceUsd": 35.26,
+   "priceLocal": 38.56,
+   "priceUsd": 38.56,
    "returns": {
     "d1": 11.3,
     "w1": 1.85,
@@ -393,8 +393,8 @@
     "m6": -61.72,
     "y1": 171.23
    },
-   "marketCapUsd": 2.3174,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.5343,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 156.69,
@@ -405,7 +405,7 @@
     "ma200": 66.8738,
     "distancePct": -47.27,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "002281": {
@@ -413,27 +413,27 @@
    "provider": "yahoo",
    "providerName": "Accelink Technologies Co,Ltd.",
    "currency": "CNY",
-   "priceLocal": 105.79000091552734,
-   "priceUsd": 15.7618,
+   "priceLocal": 106.9000015258789,
+   "priceUsd": 15.9432,
    "returns": {
-    "d1": -1.36,
-    "w1": -1.93,
-    "m1": 23.12,
-    "m3": -42.83,
-    "m6": -55.91,
-    "y1": 78.45
+    "d1": 0.89,
+    "w1": -0.74,
+    "m1": 26.74,
+    "m3": -44.13,
+    "m6": -59.5,
+    "y1": 63.53
    },
-   "marketCapUsd": 13.0463,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 13.1964,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 81.44,
+    "realisedVolPct": 80.88,
     "maxDrawdownPct": -71.7,
     "julyDrawdownPct": -38.69
    },
    "trend200": {
-    "ma200": 152.9343,
-    "distancePct": -30.83,
+    "ma200": 153.1074,
+    "distancePct": -30.18,
     "above": false,
     "observations": 485
    }
@@ -443,8 +443,8 @@
    "provider": "yahoo",
    "providerName": "Applied Optoelectronics, Inc.",
    "currency": "USD",
-   "priceLocal": 33.25,
-   "priceUsd": 33.25,
+   "priceLocal": 37.24,
+   "priceUsd": 37.24,
    "returns": {
     "d1": 4.82,
     "w1": -10.18,
@@ -453,8 +453,8 @@
     "m6": -80.13,
     "y1": 14.81
    },
-   "marketCapUsd": 3.0182,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3.3803,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 142.34,
@@ -465,7 +465,7 @@
     "ma200": 113.3066,
     "distancePct": -70.65,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "TSEM": {
@@ -473,8 +473,8 @@
    "provider": "yahoo",
    "providerName": "Tower Semiconductor Ltd.",
    "currency": "USD",
-   "priceLocal": 137.1,
-   "priceUsd": 137.1,
+   "priceLocal": 150.73,
+   "priceUsd": 150.73,
    "returns": {
     "d1": 11.3,
     "w1": 5.67,
@@ -483,8 +483,8 @@
     "m6": -48.68,
     "y1": 19.36
    },
-   "marketCapUsd": 15.5633,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 17.1105,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 89.61,
@@ -495,7 +495,7 @@
     "ma200": 206.0754,
     "distancePct": -33.47,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "POET": {
@@ -503,8 +503,8 @@
    "provider": "yahoo",
    "providerName": "POET Technologies Inc.",
    "currency": "USD",
-   "priceLocal": 3.84,
-   "priceUsd": 3.84,
+   "priceLocal": 4.22,
+   "priceUsd": 4.22,
    "returns": {
     "d1": 4.63,
     "w1": -5.19,
@@ -513,8 +513,8 @@
     "m6": -67.87,
     "y1": -36.74
    },
-   "marketCapUsd": 0.669,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.7352,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 141.26,
@@ -525,7 +525,7 @@
     "ma200": 7.9475,
     "distancePct": -51.68,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "MRVL": {
@@ -533,8 +533,8 @@
    "provider": "yahoo",
    "providerName": "Marvell Technology, Inc.",
    "currency": "USD",
-   "priceLocal": 159.15,
-   "priceUsd": 159.15,
+   "priceLocal": 176.685,
+   "priceUsd": 176.685,
    "returns": {
     "d1": 6.7,
     "w1": 3.42,
@@ -543,8 +543,8 @@
     "m6": -45.03,
     "y1": 89.31
    },
-   "marketCapUsd": 143.2315,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 159.0126,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 87.6,
@@ -555,7 +555,7 @@
     "ma200": 194.3674,
     "distancePct": -18.12,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "AVGO": {
@@ -563,8 +563,8 @@
    "provider": "yahoo",
    "providerName": "Broadcom Inc.",
    "currency": "USD",
-   "priceLocal": 360.68,
-   "priceUsd": 360.68,
+   "priceLocal": 389.05,
+   "priceUsd": 389.05,
    "returns": {
     "d1": 3.07,
     "w1": 14.01,
@@ -573,8 +573,8 @@
     "m6": -8.2,
     "y1": 5.68
    },
-   "marketCapUsd": 1721.7529,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1857.1807,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 49.71,
@@ -585,7 +585,7 @@
     "ma200": 367.5942,
     "distancePct": -1.88,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "CRDO": {
@@ -593,8 +593,8 @@
    "provider": "yahoo",
    "providerName": "Credo Technology Group Holding Ltd",
    "currency": "USD",
-   "priceLocal": 92.63,
-   "priceUsd": 92.63,
+   "priceLocal": 107.14,
+   "priceUsd": 107.14,
    "returns": {
     "d1": 9.87,
     "w1": -1.71,
@@ -603,8 +603,8 @@
     "m6": -62.85,
     "y1": -34
    },
-   "marketCapUsd": 17.5156,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 20.2593,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 102.72,
@@ -615,7 +615,7 @@
     "ma200": 179.4207,
     "distancePct": -48.37,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "ALAB": {
@@ -623,8 +623,8 @@
    "provider": "yahoo",
    "providerName": "Astera Labs, Inc.",
    "currency": "USD",
-   "priceLocal": 207.41,
-   "priceUsd": 207.41,
+   "priceLocal": 237.81,
+   "priceUsd": 237.81,
    "returns": {
     "d1": 10.44,
     "w1": 7.92,
@@ -633,8 +633,8 @@
     "m6": -44.64,
     "y1": 43.1
    },
-   "marketCapUsd": 36.2516,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 41.5649,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 105.15,
@@ -645,7 +645,7 @@
     "ma200": 264.2045,
     "distancePct": -21.5,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "SMTC": {
@@ -653,8 +653,8 @@
    "provider": "yahoo",
    "providerName": "Semtech Corporation",
    "currency": "USD",
-   "priceLocal": 115.51,
-   "priceUsd": 115.51,
+   "priceLocal": 123.62,
+   "priceUsd": 123.62,
    "returns": {
     "d1": 7.79,
     "w1": 11.01,
@@ -663,8 +663,8 @@
     "m6": -23.1,
     "y1": 62.39
    },
-   "marketCapUsd": 10.8315,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 11.5919,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 91.3,
@@ -675,7 +675,7 @@
     "ma200": 128.4007,
     "distancePct": -10.04,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "MXL": {
@@ -683,8 +683,8 @@
    "provider": "yahoo",
    "providerName": "MaxLinear, Inc.",
    "currency": "USD",
-   "priceLocal": 48.25,
-   "priceUsd": 48.25,
+   "priceLocal": 54.82,
+   "priceUsd": 54.82,
    "returns": {
     "d1": 12.03,
     "w1": 7.46,
@@ -693,8 +693,8 @@
     "m6": -41.78,
     "y1": 181.51
    },
-   "marketCapUsd": 4.3908,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 4.9886,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 126.37,
@@ -705,7 +705,7 @@
     "ma200": 64.8638,
     "distancePct": -25.61,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "MTSI": {
@@ -713,8 +713,8 @@
    "provider": "yahoo",
    "providerName": "MACOM Technology Solutions Holdings, Inc.",
    "currency": "USD",
-   "priceLocal": 247.8,
-   "priceUsd": 247.8,
+   "priceLocal": 271.1,
+   "priceUsd": 271.1,
    "returns": {
     "d1": 7.1,
     "w1": 8.06,
@@ -723,8 +723,8 @@
     "m6": -32.5,
     "y1": 41.04
    },
-   "marketCapUsd": 19.028,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 20.8171,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 76.25,
@@ -735,7 +735,7 @@
     "ma200": 282.1041,
     "distancePct": -12.16,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "FN": {
@@ -743,8 +743,8 @@
    "provider": "yahoo",
    "providerName": "Fabrinet",
    "currency": "USD",
-   "priceLocal": 361.38,
-   "priceUsd": 361.38,
+   "priceLocal": 393.01,
+   "priceUsd": 393.01,
    "returns": {
     "d1": 10.65,
     "w1": 7.37,
@@ -753,8 +753,8 @@
     "m6": -38.16,
     "y1": -19.9
    },
-   "marketCapUsd": 12.9076,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 14.0373,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 86.17,
@@ -765,7 +765,7 @@
     "ma200": 496.2751,
     "distancePct": -27.18,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "GLW": {
@@ -773,8 +773,8 @@
    "provider": "yahoo",
    "providerName": "Corning Incorporated",
    "currency": "USD",
-   "priceLocal": 105.59,
-   "priceUsd": 105.59,
+   "priceLocal": 111.99,
+   "priceUsd": 111.99,
    "returns": {
     "d1": 6.48,
     "w1": -2.69,
@@ -783,8 +783,8 @@
     "m6": -39.8,
     "y1": 22.37
    },
-   "marketCapUsd": 90.9553,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 96.4683,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 79.83,
@@ -795,7 +795,7 @@
     "ma200": 153.6874,
     "distancePct": -31.3,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "CIEN": {
@@ -803,8 +803,8 @@
    "provider": "yahoo",
    "providerName": "Ciena Corporation",
    "currency": "USD",
-   "priceLocal": 279.42,
-   "priceUsd": 279.42,
+   "priceLocal": 297.93,
+   "priceUsd": 297.93,
    "returns": {
     "d1": 13.68,
     "w1": 5.74,
@@ -813,8 +813,8 @@
     "m6": -36.02,
     "y1": 33.16
    },
-   "marketCapUsd": 39.6081,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 42.2319,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 85.25,
@@ -825,7 +825,7 @@
     "ma200": 401.8065,
     "distancePct": -30.46,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "ANET": {
@@ -833,8 +833,8 @@
    "provider": "yahoo",
    "providerName": "Arista Networks, Inc.",
    "currency": "USD",
-   "priceLocal": 204.11,
-   "priceUsd": 204.11,
+   "priceLocal": 219.67,
+   "priceUsd": 219.67,
    "returns": {
     "d1": 7.16,
     "w1": 4.67,
@@ -843,8 +843,8 @@
     "m6": 23.76,
     "y1": 61.83
    },
-   "marketCapUsd": 257.8731,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 277.5316,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 60.12,
@@ -855,7 +855,7 @@
     "ma200": 173.0865,
     "distancePct": 17.92,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "NVDA": {
@@ -863,8 +863,8 @@
    "provider": "yahoo",
    "providerName": "NVIDIA Corporation",
    "currency": "USD",
-   "priceLocal": 123.28,
-   "priceUsd": 123.28,
+   "priceLocal": 137.77,
+   "priceUsd": 137.77,
    "returns": {
     "d1": 3.41,
     "w1": -7.18,
@@ -873,8 +873,8 @@
     "m6": -39.76,
     "y1": -30.63
    },
-   "marketCapUsd": 2958.72,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3306.4802,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 51.86,
@@ -885,7 +885,7 @@
     "ma200": 199.3668,
     "distancePct": -38.16,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "000063": {
@@ -893,27 +893,27 @@
    "provider": "yahoo",
    "providerName": "ZTE Corporation",
    "currency": "CNY",
-   "priceLocal": 27.270000457763672,
-   "priceUsd": 4.063,
+   "priceLocal": 27.510000228881836,
+   "priceUsd": 4.1029,
    "returns": {
-    "d1": -0.19,
-    "w1": -0.68,
-    "m1": -1.41,
-    "m3": -15.68,
-    "m6": -26.94,
-    "y1": -19.82
+    "d1": 0.72,
+    "w1": -0.52,
+    "m1": -1.31,
+    "m3": -13.73,
+    "m6": -26.77,
+    "y1": -21.9
    },
-   "marketCapUsd": 19.4355,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 19.6262,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 41.17,
+    "realisedVolPct": 41.04,
     "maxDrawdownPct": -40.08,
     "julyDrawdownPct": -16.78
    },
    "trend200": {
-    "ma200": 33.5637,
-    "distancePct": -18.75,
+    "ma200": 33.5115,
+    "distancePct": -17.91,
     "above": false,
     "observations": 485
    }
@@ -923,8 +923,8 @@
    "provider": "yahoo",
    "providerName": "IPG Photonics Corporation",
    "currency": "USD",
-   "priceLocal": 69,
-   "priceUsd": 69,
+   "priceLocal": 69.04,
+   "priceUsd": 69.04,
    "returns": {
     "d1": 2.27,
     "w1": 1.34,
@@ -933,8 +933,8 @@
     "m6": -39.28,
     "y1": -10.41
    },
-   "marketCapUsd": 2.9331,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.9348,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 76.07,
@@ -945,7 +945,7 @@
     "ma200": 94.135,
     "distancePct": -26.7,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "LASR": {
@@ -953,8 +953,8 @@
    "provider": "yahoo",
    "providerName": "nLIGHT, Inc.",
    "currency": "USD",
-   "priceLocal": 41.5,
-   "priceUsd": 41.5,
+   "priceLocal": 43.46,
+   "priceUsd": 43.46,
    "returns": {
     "d1": 7.07,
     "w1": 4.3,
@@ -963,8 +963,8 @@
     "m6": -35.71,
     "y1": 17.13
    },
-   "marketCapUsd": 2.4167,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.5309,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 94.29,
@@ -975,7 +975,7 @@
     "ma200": 55.6278,
     "distancePct": -25.4,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "LPTH": {
@@ -983,8 +983,8 @@
    "provider": "yahoo",
    "providerName": "LightPath Technologies, Inc.",
    "currency": "USD",
-   "priceLocal": 6.25,
-   "priceUsd": 6.25,
+   "priceLocal": 6.92,
+   "priceUsd": 6.92,
    "returns": {
     "d1": 8.51,
     "w1": 1.13,
@@ -993,8 +993,8 @@
     "m6": -57.19,
     "y1": -14.73
    },
-   "marketCapUsd": 0.4381,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.485,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 112.43,
@@ -1005,7 +1005,7 @@
     "ma200": 11.1217,
     "distancePct": -43.8,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "RXRX": {
@@ -1013,8 +1013,8 @@
    "provider": "yahoo",
    "providerName": "Recursion Pharmaceuticals, Inc.",
    "currency": "USD",
-   "priceLocal": 2.69,
-   "priceUsd": 2.69,
+   "priceLocal": 3.03,
+   "priceUsd": 3.03,
    "returns": {
     "d1": 0,
     "w1": -13.78,
@@ -1023,8 +1023,8 @@
     "m6": -13.5,
     "y1": -35.95
    },
-   "marketCapUsd": 1.6769,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.8888,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 76.93,
@@ -1035,7 +1035,7 @@
     "ma200": 3.3863,
     "distancePct": -20.56,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "SDGR": {
@@ -1043,8 +1043,8 @@
    "provider": "yahoo",
    "providerName": "Schrödinger, Inc.",
    "currency": "USD",
-   "priceLocal": 23.59,
-   "priceUsd": 23.59,
+   "priceLocal": 25.8,
+   "priceUsd": 25.8,
    "returns": {
     "d1": 4.06,
     "w1": -0.3,
@@ -1053,8 +1053,8 @@
     "m6": 51.9,
     "y1": 31.49
    },
-   "marketCapUsd": 1.7711,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.937,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 69.66,
@@ -1065,7 +1065,7 @@
     "ma200": 18.8184,
     "distancePct": 25.36,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "TEM": {
@@ -1073,8 +1073,8 @@
    "provider": "yahoo",
    "providerName": "Tempus AI, Inc.",
    "currency": "USD",
-   "priceLocal": 58.37,
-   "priceUsd": 58.37,
+   "priceLocal": 65.79,
+   "priceUsd": 65.79,
    "returns": {
     "d1": 6.3,
     "w1": -6.23,
@@ -1083,8 +1083,8 @@
     "m6": 19.64,
     "y1": -14.3
    },
-   "marketCapUsd": 11.6717,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 13.1554,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 77.62,
@@ -1095,7 +1095,7 @@
     "ma200": 57.8999,
     "distancePct": 0.81,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "TXG": {
@@ -1103,8 +1103,8 @@
    "provider": "yahoo",
    "providerName": "10x Genomics, Inc.",
    "currency": "USD",
-   "priceLocal": 71.67,
-   "priceUsd": 71.67,
+   "priceLocal": 70.14,
+   "priceUsd": 70.14,
    "returns": {
     "d1": 17.47,
     "w1": 12.99,
@@ -1113,8 +1113,8 @@
     "m6": 123.06,
     "y1": 356.21
    },
-   "marketCapUsd": 9.4271,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 9.2258,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 78.26,
@@ -1125,7 +1125,7 @@
     "ma200": 46.9145,
     "distancePct": 52.77,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "TWST": {
@@ -1133,8 +1133,8 @@
    "provider": "yahoo",
    "providerName": "Twist Bioscience Corporation",
    "currency": "USD",
-   "priceLocal": 115.91,
-   "priceUsd": 115.91,
+   "priceLocal": 122.3,
+   "priceUsd": 122.3,
    "returns": {
     "d1": 14.38,
     "w1": 4.89,
@@ -1143,8 +1143,8 @@
     "m6": 39.87,
     "y1": 272.34
    },
-   "marketCapUsd": 7.9026,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 8.3383,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 85.18,
@@ -1155,7 +1155,7 @@
     "ma200": 99.9766,
     "distancePct": 15.94,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "ABCL": {
@@ -1163,8 +1163,8 @@
    "provider": "yahoo",
    "providerName": "AbCellera Biologics Inc.",
    "currency": "USD",
-   "priceLocal": 10.945,
-   "priceUsd": 10.945,
+   "priceLocal": 11.76,
+   "priceUsd": 11.76,
    "returns": {
     "d1": 3.74,
     "w1": -7.01,
@@ -1173,8 +1173,8 @@
     "m6": 101.19,
     "y1": 216.33
    },
-   "marketCapUsd": 3.5748,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3.841,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 84.4,
@@ -1185,7 +1185,7 @@
     "ma200": 8.098,
     "distancePct": 35.16,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "ABSI": {
@@ -1193,8 +1193,8 @@
    "provider": "yahoo",
    "providerName": "Absci Corporation",
    "currency": "USD",
-   "priceLocal": 7.87,
-   "priceUsd": 7.87,
+   "priceLocal": 8.88,
+   "priceUsd": 8.88,
    "returns": {
     "d1": 14.81,
     "w1": -25.96,
@@ -1203,8 +1203,8 @@
     "m6": 9.61,
     "y1": 121.69
    },
-   "marketCapUsd": 1.3595,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.534,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 110.36,
@@ -1215,7 +1215,7 @@
     "ma200": 7.555,
     "distancePct": 4.17,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "IOVA": {
@@ -1223,8 +1223,8 @@
    "provider": "yahoo",
    "providerName": "Iovance Biotherapeutics, Inc.",
    "currency": "USD",
-   "priceLocal": 6.1,
-   "priceUsd": 6.1,
+   "priceLocal": 6.25,
+   "priceUsd": 6.25,
    "returns": {
     "d1": 0.66,
     "w1": -10.29,
@@ -1233,8 +1233,8 @@
     "m6": 55.22,
     "y1": 171.11
    },
-   "marketCapUsd": 2.8222,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.8916,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 105.08,
@@ -1245,7 +1245,7 @@
     "ma200": 6.5525,
     "distancePct": -6.91,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "RLAY": {
@@ -1253,8 +1253,8 @@
    "provider": "yahoo",
    "providerName": "Relay Therapeutics, Inc.",
    "currency": "USD",
-   "priceLocal": 23.56,
-   "priceUsd": 23.56,
+   "priceLocal": 24.5,
+   "priceUsd": 24.5,
    "returns": {
     "d1": 3.29,
     "w1": 22.52,
@@ -1263,8 +1263,8 @@
     "m6": 51.41,
     "y1": 177.83
    },
-   "marketCapUsd": 5.2058,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 5.4135,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 64.4,
@@ -1275,7 +1275,7 @@
     "ma200": 16.6168,
     "distancePct": 41.78,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "ILMN": {
@@ -1283,8 +1283,8 @@
    "provider": "yahoo",
    "providerName": "Illumina, Inc.",
    "currency": "USD",
-   "priceLocal": 224.83,
-   "priceUsd": 224.83,
+   "priceLocal": 231.32,
+   "priceUsd": 231.32,
    "returns": {
     "d1": 6.72,
     "w1": 6.08,
@@ -1293,8 +1293,8 @@
     "m6": 41.32,
     "y1": 70.9
    },
-   "marketCapUsd": 33.9943,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 34.9756,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 51.2,
@@ -1305,7 +1305,7 @@
     "ma200": 188.5379,
     "distancePct": 19.25,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "DNA": {
@@ -1313,8 +1313,8 @@
    "provider": "yahoo",
    "providerName": "Ginkgo Bioworks Holdings, Inc.",
    "currency": "USD",
-   "priceLocal": 6.37,
-   "priceUsd": 6.37,
+   "priceLocal": 6.99,
+   "priceUsd": 6.99,
    "returns": {
     "d1": 2.74,
     "w1": -13.1,
@@ -1323,8 +1323,8 @@
     "m6": -25.5,
     "y1": -22.88
    },
-   "marketCapUsd": 0.4129,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.4531,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 106.49,
@@ -1335,7 +1335,7 @@
     "ma200": 8.4847,
     "distancePct": -24.92,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "GENB": {
@@ -1343,8 +1343,8 @@
    "provider": "yahoo",
    "providerName": "Generate Biomedicines, Inc.",
    "currency": "USD",
-   "priceLocal": 11.53,
-   "priceUsd": 11.53,
+   "priceLocal": 13.53,
+   "priceUsd": 13.53,
    "returns": {
     "d1": 3.04,
     "w1": -5.95,
@@ -1352,8 +1352,8 @@
     "m3": -26.47,
     "m6": -16.87
    },
-   "marketCapUsd": 1.4885,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.7467,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 89.25,
@@ -1372,8 +1372,8 @@
    "provider": "yahoo",
    "providerName": "Eikon Therapeutics, Inc.",
    "currency": "USD",
-   "priceLocal": 4.33,
-   "priceUsd": 4.33,
+   "priceLocal": 5.1,
+   "priceUsd": 5.1,
    "returns": {
     "d1": -0.69,
     "w1": -14.26,
@@ -1381,8 +1381,8 @@
     "m3": -49.12,
     "m6": -55.5
    },
-   "marketCapUsd": 0.2346,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.2763,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 95.49,
@@ -1401,28 +1401,28 @@
    "provider": "yahoo",
    "providerName": "Harmonic Drive Systems Inc.",
    "currency": "JPY",
-   "priceLocal": 5413,
-   "priceUsd": 33.4107,
+   "priceLocal": 5977,
+   "priceUsd": 37.0806,
    "returns": {
-    "d1": 14.83,
-    "w1": 16.3,
-    "m1": 20.51,
-    "m3": -12.57,
-    "m6": -31.55,
-    "y1": 40.74
+    "d1": 10.18,
+    "w1": 23.12,
+    "m1": 39.25,
+    "m3": -3.6,
+    "m6": -23.48,
+    "y1": 56.31
    },
-   "marketCapUsd": 3.1632,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3.5107,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 84.91,
+    "realisedVolPct": 85.48,
     "maxDrawdownPct": -58.8,
     "julyDrawdownPct": -38.81
    },
    "trend200": {
-    "ma200": 5677.68,
-    "distancePct": -4.66,
-    "above": false,
+    "ma200": 5685.69,
+    "distancePct": 5.12,
+    "above": true,
     "observations": 485
    }
   },
@@ -1431,27 +1431,27 @@
    "provider": "yahoo",
    "providerName": "Nabtesco Corporation",
    "currency": "JPY",
-   "priceLocal": 3980,
-   "priceUsd": 24.5657,
+   "priceLocal": 4034,
+   "priceUsd": 25.0265,
    "returns": {
-    "d1": 6.23,
-    "w1": 6.43,
-    "m1": 9.97,
-    "m3": -15.67,
-    "m6": -25.64,
-    "y1": 1.04
+    "d1": 1.14,
+    "w1": 6.51,
+    "m1": 15.51,
+    "m3": -15.21,
+    "m6": -25.19,
+    "y1": 2.3
    },
-   "marketCapUsd": 2.7982,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.872,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 56.25,
+    "realisedVolPct": 56.27,
     "maxDrawdownPct": -46.65,
     "julyDrawdownPct": -27.01
    },
    "trend200": {
-    "ma200": 4653.385,
-    "distancePct": -14.47,
+    "ma200": 4649.965,
+    "distancePct": -13.25,
     "above": false,
     "observations": 485
    }
@@ -1461,8 +1461,8 @@
    "provider": "yahoo",
    "providerName": "MP Materials Corp.",
    "currency": "USD",
-   "priceLocal": 32.52,
-   "priceUsd": 32.52,
+   "priceLocal": 33.2,
+   "priceUsd": 33.2,
    "returns": {
     "d1": -1.99,
     "w1": -16.03,
@@ -1471,8 +1471,8 @@
     "m6": -46.55,
     "y1": -39.12
    },
-   "marketCapUsd": 5.7973,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 5.9185,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 67.64,
@@ -1483,7 +1483,7 @@
     "ma200": 51.1951,
     "distancePct": -36.48,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "HSAI": {
@@ -1491,8 +1491,8 @@
    "provider": "yahoo",
    "providerName": "Hesai Group",
    "currency": "USD",
-   "priceLocal": 14.38,
-   "priceUsd": 14.38,
+   "priceLocal": 15.7,
+   "priceUsd": 15.7,
    "returns": {
     "d1": -2.57,
     "w1": 9.27,
@@ -1501,8 +1501,8 @@
     "m6": -15.81,
     "y1": -33.55
    },
-   "marketCapUsd": 2.244,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.4499,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 69.03,
@@ -1513,7 +1513,7 @@
     "ma200": 17.7445,
     "distancePct": -18.96,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "OUST": {
@@ -1521,8 +1521,8 @@
    "provider": "yahoo",
    "providerName": "Ouster, Inc.",
    "currency": "USD",
-   "priceLocal": 26.37,
-   "priceUsd": 26.37,
+   "priceLocal": 29,
+   "priceUsd": 29,
    "returns": {
     "d1": 3.41,
     "w1": -11.24,
@@ -1531,8 +1531,8 @@
     "m6": -35.24,
     "y1": 17.2
    },
-   "marketCapUsd": 1.9249,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.1169,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 106.4,
@@ -1543,7 +1543,7 @@
     "ma200": 33.9007,
     "distancePct": -22.21,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "CGNX": {
@@ -1551,8 +1551,8 @@
    "provider": "yahoo",
    "providerName": "Cognex Corporation",
    "currency": "USD",
-   "priceLocal": 47.37,
-   "priceUsd": 47.37,
+   "priceLocal": 49.19,
+   "priceUsd": 49.19,
    "returns": {
     "d1": 3.43,
     "w1": -2.91,
@@ -1561,8 +1561,8 @@
     "m6": -26.86,
     "y1": 28.62
    },
-   "marketCapUsd": 7.9761,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 8.2825,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 57.65,
@@ -1573,7 +1573,7 @@
     "ma200": 58.2573,
     "distancePct": -18.69,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "6861.T": {
@@ -1581,28 +1581,28 @@
    "provider": "yahoo",
    "providerName": "Keyence Corporation",
    "currency": "JPY",
-   "priceLocal": 14485,
-   "priceUsd": 89.4057,
+   "priceLocal": 15110,
+   "priceUsd": 93.7406,
    "returns": {
-    "d1": -1.35,
-    "w1": -5.64,
-    "m1": -2.62,
-    "m3": -7.99,
-    "m6": -4.91,
-    "y1": 24.58
+    "d1": 4.09,
+    "w1": -2.23,
+    "m1": 2.51,
+    "m3": -4.41,
+    "m6": -3.06,
+    "y1": 29.5
    },
-   "marketCapUsd": 108.7208,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 113.9922,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 40.89,
+    "realisedVolPct": 41.1,
     "maxDrawdownPct": -20.43,
     "julyDrawdownPct": -13.17
    },
    "trend200": {
-    "ma200": 14797.365,
-    "distancePct": -2.11,
-    "above": false,
+    "ma200": 14811.485,
+    "distancePct": 2.02,
+    "above": true,
     "observations": 485
    }
   },
@@ -1611,27 +1611,27 @@
    "provider": "yahoo",
    "providerName": "Fanuc Corporation",
    "currency": "JPY",
-   "priceLocal": 5575,
-   "priceUsd": 34.4106,
+   "priceLocal": 5712,
+   "priceUsd": 35.4366,
    "returns": {
-    "d1": 1.99,
-    "w1": -1.49,
-    "m1": 3.04,
-    "m3": -7.92,
-    "m6": -26.36,
-    "y1": -6.42
+    "d1": 2.24,
+    "w1": 0.84,
+    "m1": 7.41,
+    "m3": -5.07,
+    "m6": -25.2,
+    "y1": -6.43
    },
-   "marketCapUsd": 31.7345,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 32.6807,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 51.35,
+    "realisedVolPct": 51.37,
     "maxDrawdownPct": -40.12,
     "julyDrawdownPct": -19.94
    },
    "trend200": {
-    "ma200": 6383.61,
-    "distancePct": -12.67,
+    "ma200": 6380.065,
+    "distancePct": -10.47,
     "above": false,
     "observations": 485
    }
@@ -1641,27 +1641,27 @@
    "provider": "yahoo",
    "providerName": "YASKAWA Electric Corporation",
    "currency": "JPY",
-   "priceLocal": 3841,
-   "priceUsd": 23.7078,
+   "priceLocal": 4089,
+   "priceUsd": 25.3677,
    "returns": {
-    "d1": 3.4,
-    "w1": 1.22,
-    "m1": 6.52,
-    "m3": -15.05,
-    "m6": -45.89,
-    "y1": -19.42
+    "d1": 6.23,
+    "w1": 7.56,
+    "m1": 15.87,
+    "m3": -8.41,
+    "m6": -43.92,
+    "y1": -13.95
    },
-   "marketCapUsd": 6.1507,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 6.5814,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 60.14,
+    "realisedVolPct": 60.48,
     "maxDrawdownPct": -58.46,
     "julyDrawdownPct": -39.53
    },
    "trend200": {
-    "ma200": 5105.72,
-    "distancePct": -24.77,
+    "ma200": 5100.175,
+    "distancePct": -19.83,
     "above": false,
     "observations": 485
    }
@@ -1671,27 +1671,27 @@
    "provider": "yahoo",
    "providerName": "Ubtech Robotics Corp Ltd",
    "currency": "HKD",
-   "priceLocal": 70.80000305175781,
-   "priceUsd": 9.0372,
+   "priceLocal": 75.5,
+   "priceUsd": 9.6382,
    "returns": {
-    "d1": -1.89,
-    "w1": 13.78,
-    "m1": 0.71,
-    "m3": -8.41,
-    "m6": -34.56,
-    "y1": -35.12
+    "d1": 6.64,
+    "w1": 20.02,
+    "m1": 13.2,
+    "m3": -4.65,
+    "m6": -30.26,
+    "y1": -31.09
    },
-   "marketCapUsd": 4.6163,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 4.9233,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
-    "realisedVolPct": 68.95,
+    "realisedVolPct": 69.27,
     "maxDrawdownPct": -63.03,
     "julyDrawdownPct": -27.82
    },
    "trend200": {
-    "ma200": 88.612,
-    "distancePct": -20.1,
+    "ma200": 88.382,
+    "distancePct": -14.58,
     "above": false,
     "observations": 492
    }
@@ -1701,8 +1701,8 @@
    "provider": "yahoo",
    "providerName": "Serve Robotics Inc.",
    "currency": "USD",
-   "priceLocal": 1.77,
-   "priceUsd": 1.77,
+   "priceLocal": 2.16,
+   "priceUsd": 2.16,
    "returns": {
     "d1": -5.85,
     "w1": -18.24,
@@ -1711,8 +1711,8 @@
     "m6": -73.54,
     "y1": -83.25
    },
-   "marketCapUsd": 0.1556,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.1898,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 86.62,
@@ -1723,7 +1723,7 @@
     "ma200": 5.9119,
     "distancePct": -70.06,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "SYM": {
@@ -1731,8 +1731,8 @@
    "provider": "yahoo",
    "providerName": "Symbotic Inc.",
    "currency": "USD",
-   "priceLocal": 31.41,
-   "priceUsd": 31.41,
+   "priceLocal": 32.72,
+   "priceUsd": 32.72,
    "returns": {
     "d1": -1.66,
     "w1": -11.74,
@@ -1741,8 +1741,8 @@
     "m6": -21.81,
     "y1": -49.9
    },
-   "marketCapUsd": 19.0433,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 19.8376,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 61.3,
@@ -1753,7 +1753,7 @@
     "ma200": 44.6231,
     "distancePct": -29.61,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "TSLA": {
@@ -1761,8 +1761,8 @@
    "provider": "yahoo",
    "providerName": "Tesla, Inc.",
    "currency": "USD",
-   "priceLocal": 363.56,
-   "priceUsd": 363.56,
+   "priceLocal": 376.03,
+   "priceUsd": 376.03,
    "returns": {
     "d1": -0.72,
     "w1": 4.17,
@@ -1771,8 +1771,8 @@
     "m6": -8.28,
     "y1": -25.79
    },
-   "marketCapUsd": 1437.0648,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1486.3556,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 48.85,
@@ -1783,7 +1783,7 @@
     "ma200": 379.2844,
     "distancePct": -4.15,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "IONQ": {
@@ -1791,8 +1791,8 @@
    "provider": "yahoo",
    "providerName": "IonQ, Inc.",
    "currency": "USD",
-   "priceLocal": 29.97,
-   "priceUsd": 29.97,
+   "priceLocal": 33.05,
+   "priceUsd": 33.05,
    "returns": {
     "d1": 0.71,
     "w1": -6.84,
@@ -1801,8 +1801,8 @@
     "m6": -45.2,
     "y1": -39.66
    },
-   "marketCapUsd": 13.8726,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 15.2982,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 94.14,
@@ -1813,7 +1813,7 @@
     "ma200": 40.398,
     "distancePct": -25.81,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "RGTI": {
@@ -1821,8 +1821,8 @@
    "provider": "yahoo",
    "providerName": "Rigetti Computing, Inc.",
    "currency": "USD",
-   "priceLocal": 10.42,
-   "priceUsd": 10.42,
+   "priceLocal": 11.25,
+   "priceUsd": 11.25,
    "returns": {
     "d1": -2.53,
     "w1": -7.79,
@@ -1831,8 +1831,8 @@
     "m6": -48.53,
     "y1": -56.51
    },
-   "marketCapUsd": 3.5718,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3.8563,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 96.01,
@@ -1843,7 +1843,7 @@
     "ma200": 15.7569,
     "distancePct": -33.87,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "INFQ": {
@@ -1851,8 +1851,8 @@
    "provider": "yahoo",
    "providerName": "Infleqtion, Inc.",
    "currency": "USD",
-   "priceLocal": 8.74,
-   "priceUsd": 8.74,
+   "priceLocal": 9.95,
+   "priceUsd": 9.95,
    "returns": {
     "d1": -3.96,
     "w1": -3.64,
@@ -1860,8 +1860,8 @@
     "m3": -31.93,
     "m6": -34.48
    },
-   "marketCapUsd": 1.9774,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2.2512,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 107.12,
@@ -1880,8 +1880,8 @@
    "provider": "yahoo",
    "providerName": "Quantum Computing Inc.",
    "currency": "USD",
-   "priceLocal": 5.05,
-   "priceUsd": 5.05,
+   "priceLocal": 5.63,
+   "priceUsd": 5.63,
    "returns": {
     "d1": -2.88,
     "w1": -13.97,
@@ -1890,8 +1890,8 @@
     "m6": -48.31,
     "y1": -55.19
    },
-   "marketCapUsd": 1.146,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.2776,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 86.77,
@@ -1902,7 +1902,7 @@
     "ma200": 8.1001,
     "distancePct": -37.66,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "QNT": {
@@ -1910,8 +1910,8 @@
    "provider": "yahoo",
    "providerName": "Quantinuum Inc.",
    "currency": "USD",
-   "priceLocal": 54.01,
-   "priceUsd": 54.01,
+   "priceLocal": 58.24,
+   "priceUsd": 58.24,
    "returns": {
     "d1": -0.72,
     "w1": -1.75,
@@ -1919,8 +1919,8 @@
     "m3": 3.85,
     "m6": -13.93
    },
-   "marketCapUsd": 14.469,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 15.6022,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 107.2,
@@ -1933,8 +1933,8 @@
    "provider": "yahoo",
    "providerName": "D-Wave Quantum Inc.",
    "currency": "USD",
-   "priceLocal": 8.69,
-   "priceUsd": 8.69,
+   "priceLocal": 9.32,
+   "priceUsd": 9.32,
    "returns": {
     "d1": -0.91,
     "w1": -12.84,
@@ -1943,8 +1943,8 @@
     "m6": -62.09,
     "y1": -65.95
    },
-   "marketCapUsd": 3.3027,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3.5422,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 101.53,
@@ -1955,7 +1955,7 @@
     "ma200": 17.2912,
     "distancePct": -49.74,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "XNDU": {
@@ -1963,8 +1963,8 @@
    "provider": "yahoo",
    "providerName": "Xanadu Quantum Technologies Limited",
    "currency": "USD",
-   "priceLocal": 3.12,
-   "priceUsd": 3.12,
+   "priceLocal": 3.36,
+   "priceUsd": 3.36,
    "returns": {
     "d1": 1.3,
     "w1": 28.93,
@@ -1972,8 +1972,8 @@
     "m3": -58.4,
     "m6": -77.01
    },
-   "marketCapUsd": 0.984,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.0597,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 191.52,
@@ -1986,8 +1986,8 @@
    "provider": "yahoo",
    "providerName": "Arqit Quantum Inc.",
    "currency": "USD",
-   "priceLocal": 13.97,
-   "priceUsd": 13.97,
+   "priceLocal": 16.87,
+   "priceUsd": 16.87,
    "returns": {
     "d1": -11.3,
     "w1": -22.73,
@@ -1996,8 +1996,8 @@
     "m6": -38.19,
     "y1": -43.51
    },
-   "marketCapUsd": 0.2431,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.2936,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 125.04,
@@ -2008,7 +2008,7 @@
     "ma200": 17.5175,
     "distancePct": -20.25,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "HQ": {
@@ -2016,8 +2016,8 @@
    "provider": "yahoo",
    "providerName": "Horizon Quantum Holdings Ltd.",
    "currency": "USD",
-   "priceLocal": 9.1,
-   "priceUsd": 9.1,
+   "priceLocal": 9.93,
+   "priceUsd": 9.93,
    "returns": {
     "d1": -3.19,
     "w1": -7.14,
@@ -2025,8 +2025,8 @@
     "m3": -32.89,
     "m6": -61.46
    },
-   "marketCapUsd": 0.4965,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 0.5417,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 152.05,
@@ -2039,8 +2039,8 @@
    "provider": "yahoo",
    "providerName": "International Business Machines Corporation",
    "currency": "USD",
-   "priceLocal": 267.77,
-   "priceUsd": 267.77,
+   "priceLocal": 270.82,
+   "priceUsd": 270.82,
    "returns": {
     "d1": 0.8,
     "w1": -5.58,
@@ -2049,8 +2049,8 @@
     "m6": 2.07,
     "y1": -11.68
    },
-   "marketCapUsd": 253.075,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 255.9576,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 51.99,
@@ -2061,7 +2061,7 @@
     "ma200": 245.344,
     "distancePct": 9.14,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "GOOGL": {
@@ -2069,8 +2069,8 @@
    "provider": "yahoo",
    "providerName": "Alphabet Inc.",
    "currency": "USD",
-   "priceLocal": 266,
-   "priceUsd": 266,
+   "priceLocal": 279.92,
+   "priceUsd": 279.92,
    "returns": {
     "d1": 1.31,
     "w1": -5.85,
@@ -2079,8 +2079,8 @@
     "m6": -26.88,
     "y1": -13.23
    },
-   "marketCapUsd": 3270.2039,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3441.3365,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 34.81,
@@ -2091,7 +2091,7 @@
     "ma200": 334.3972,
     "distancePct": -20.45,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "MSFT": {
@@ -2099,8 +2099,8 @@
    "provider": "yahoo",
    "providerName": "Microsoft Corporation",
    "currency": "USD",
-   "priceLocal": 422.29,
-   "priceUsd": 422.29,
+   "priceLocal": 439.2,
+   "priceUsd": 439.2,
    "returns": {
     "d1": 0,
     "w1": -7.77,
@@ -2109,8 +2109,8 @@
     "m6": 11.45,
     "y1": -11.36
    },
-   "marketCapUsd": 3136.0077,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 3261.5846,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 34.54,
@@ -2121,7 +2121,7 @@
     "ma200": 449.0156,
     "distancePct": -5.95,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "AMZN": {
@@ -2129,8 +2129,8 @@
    "provider": "yahoo",
    "providerName": "Amazon.com, Inc.",
    "currency": "USD",
-   "priceLocal": 250.29,
-   "priceUsd": 250.29,
+   "priceLocal": 259.43,
+   "priceUsd": 259.43,
    "returns": {
     "d1": -0.23,
     "w1": -2.82,
@@ -2139,8 +2139,8 @@
     "m6": 5.39,
     "y1": 12.46
    },
-   "marketCapUsd": 2706.4203,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 2805.2522,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 34.37,
@@ -2151,7 +2151,7 @@
     "ma200": 249.267,
     "distancePct": 0.41,
     "above": true,
-    "observations": 501
+    "observations": 500
    }
   },
   "AMAT": {
@@ -2159,8 +2159,8 @@
    "provider": "yahoo",
    "providerName": "Applied Materials, Inc.",
    "currency": "USD",
-   "priceLocal": 304.9,
-   "priceUsd": 304.9,
+   "priceLocal": 326.57,
+   "priceUsd": 326.57,
    "returns": {
     "d1": 5.09,
     "w1": -6.47,
@@ -2169,8 +2169,8 @@
     "m6": -48.58,
     "y1": 17.79
    },
-   "marketCapUsd": 239.9952,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 257.0522,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 68.05,
@@ -2181,7 +2181,7 @@
     "ma200": 443.8239,
     "distancePct": -31.3,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "QTUM": {
@@ -2189,8 +2189,8 @@
    "provider": "yahoo",
    "providerName": "Defiance Quantum ETF",
    "currency": "USD",
-   "priceLocal": 124.76,
-   "priceUsd": 124.76,
+   "priceLocal": 131.44,
+   "priceUsd": 131.44,
    "returns": {
     "d1": 2.77,
     "w1": -2.36,
@@ -2199,7 +2199,7 @@
     "m6": -23.2,
     "y1": 13.47
    },
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 37.86,
@@ -2210,7 +2210,7 @@
     "ma200": 139.1098,
     "distancePct": -10.32,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "NU": {
@@ -2218,8 +2218,8 @@
    "provider": "yahoo",
    "providerName": "Nu Holdings Ltd.",
    "currency": "USD",
-   "priceLocal": 12.32,
-   "priceUsd": 12.32,
+   "priceLocal": 12.64,
+   "priceUsd": 12.64,
    "returns": {
     "d1": -1.75,
     "w1": -5.45,
@@ -2228,8 +2228,8 @@
     "m6": -4.42,
     "y1": -23.95
    },
-   "marketCapUsd": 59.6107,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 61.1591,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 49.55,
@@ -2240,7 +2240,7 @@
     "ma200": 13.6801,
     "distancePct": -9.94,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "SOFI": {
@@ -2248,8 +2248,8 @@
    "provider": "yahoo",
    "providerName": "SoFi Technologies, Inc.",
    "currency": "USD",
-   "priceLocal": 11.98,
-   "priceUsd": 11.98,
+   "priceLocal": 12.61,
+   "priceUsd": 12.61,
    "returns": {
     "d1": -0.5,
     "w1": -10.13,
@@ -2258,8 +2258,8 @@
     "m6": -31.23,
     "y1": -54.93
    },
-   "marketCapUsd": 15.5481,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 16.3658,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 53.94,
@@ -2270,7 +2270,7 @@
     "ma200": 16.5887,
     "distancePct": -27.78,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   },
   "CRWV": {
@@ -2278,8 +2278,8 @@
    "provider": "yahoo",
    "providerName": "CoreWeave, Inc.",
    "currency": "USD",
-   "priceLocal": 47.16,
-   "priceUsd": 47.16,
+   "priceLocal": 51.61,
+   "priceUsd": 51.61,
    "returns": {
     "d1": 14.35,
     "w1": 0.47,
@@ -2288,8 +2288,8 @@
     "m6": -59.07,
     "y1": -32.14
    },
-   "marketCapUsd": 26.557,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 29.0629,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 103.7,
@@ -2308,8 +2308,8 @@
    "provider": "yahoo",
    "providerName": "Marqeta, Inc.",
    "currency": "USD",
-   "priceLocal": 15.64,
-   "priceUsd": 15.64,
+   "priceLocal": 15.89,
+   "priceUsd": 15.89,
    "returns": {
     "d1": 0.68,
     "w1": -7.73,
@@ -2318,8 +2318,8 @@
     "m6": 1.03,
     "y1": -20.53
    },
-   "marketCapUsd": 1.6236,
-   "asOf": "2026-12-16",
+   "marketCapUsd": 1.6496,
+   "asOf": "2026-12-17",
    "stats": {
     "windowDays": 365,
     "realisedVolPct": 40.62,
@@ -2330,7 +2330,7 @@
     "ma200": 16.6915,
     "distancePct": -6.3,
     "above": false,
-    "observations": 501
+    "observations": 500
    }
   }
  },
@@ -2338,11 +2338,6 @@
   "3081": {
    "currency": "TWD",
    "points": [
-    [
-     "2025-12-03",
-     492.7273,
-     340.2568
-    ],
     [
      "2025-12-04",
      492.7273,
@@ -3597,17 +3592,17 @@
      "2026-12-16",
      1420,
      2165.0477
+    ],
+    [
+     "2026-12-17",
+     1560,
+     2167.1659
     ]
    ]
   },
   "4979": {
    "currency": "TWD",
    "points": [
-    [
-     "2025-12-03",
-     239,
-     186.8575
-    ],
     [
      "2025-12-04",
      235.5,
@@ -4862,17 +4857,17 @@
      "2026-12-16",
      240.5,
      482.9825
+    ],
+    [
+     "2026-12-17",
+     264.5,
+     482.1975
     ]
    ]
   },
   "5801": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     1009,
-     746.7985
-    ],
     [
      "2025-12-04",
      981.3,
@@ -6127,17 +6122,17 @@
      "2026-12-16",
      1975,
      3635.7525
+    ],
+    [
+     "2026-12-17",
+     2113,
+     3634.65
     ]
    ]
   },
   "5802": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     1709.75,
-     893.8819
-    ],
     [
      "2025-12-04",
      1680,
@@ -7392,17 +7387,17 @@
      "2026-12-16",
      1440,
      2321.4413
+    ],
+    [
+     "2026-12-17",
+     1526.5,
+     2316.8888
     ]
    ]
   },
   "5803": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     2838.3333,
-     1688.5408
-    ],
     [
      "2025-12-04",
      2825,
@@ -8657,17 +8652,17 @@
      "2026-12-16",
      2273,
      4652.76
+    ],
+    [
+     "2026-12-17",
+     2403.5,
+     4645.6942
     ]
    ]
   },
   "6965": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     1557.5,
-     1588.2025
-    ],
     [
      "2025-12-04",
      1642.5,
@@ -9922,17 +9917,17 @@
      "2026-12-16",
      2183,
      2270.24
+    ],
+    [
+     "2026-12-17",
+     2252.5,
+     2272.1825
     ]
    ]
   },
   "300308": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-12-03",
-     523.73,
-     232.4853
-    ],
     [
      "2025-12-04",
      535.5,
@@ -11187,17 +11182,17 @@
      "2026-12-16",
      445,
      817.0134
+    ],
+    [
+     "2026-12-17",
+     457.99,
+     816.473
     ]
    ]
   },
   "300394": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-12-03",
-     123.8929,
-     74.429
-    ],
     [
      "2025-12-04",
      133.6571,
@@ -12452,17 +12447,17 @@
      "2026-12-16",
      152.85,
      231.6791
+    ],
+    [
+     "2026-12-17",
+     154.2,
+     231.2304
     ]
    ]
   },
   "300502": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-12-03",
-     266.5214,
-     134.2837
-    ],
     [
      "2025-12-04",
      267.3214,
@@ -13717,17 +13712,17 @@
      "2026-12-16",
      199.15,
      375.3218
+    ],
+    [
+     "2026-12-17",
+     202.05,
+     374.9678
     ]
    ]
   },
   "688498": {
    "currency": "CNY",
    "points": [
-    [
-     "2025-12-03",
-     380.0552,
-     176.5763
-    ],
     [
      "2025-12-04",
      399.1586,
@@ -14982,6 +14977,11 @@
      "2026-12-16",
      816,
      1141.7376
+    ],
+    [
+     "2026-12-17",
+     808.99,
+     1143.0729
     ]
    ]
   },
@@ -18784,11 +18784,6 @@
    "currency": "CNY",
    "points": [
     [
-     "2025-12-03",
-     60.47,
-     52.731
-    ],
-    [
      "2025-12-04",
      60.73,
      52.7683
@@ -20042,6 +20037,11 @@
      "2026-12-16",
      105.79,
      152.9343
+    ],
+    [
+     "2026-12-17",
+     106.9,
+     153.1074
     ]
    ]
   },
@@ -39024,11 +39024,6 @@
    "currency": "CNY",
    "points": [
     [
-     "2025-12-03",
-     43.3,
-     37.7601
-    ],
-    [
      "2025-12-04",
      42.92,
      37.765
@@ -40282,6 +40277,11 @@
      "2026-12-16",
      27.27,
      33.5637
+    ],
+    [
+     "2026-12-17",
+     27.51,
+     33.5115
     ]
    ]
   },
@@ -60114,11 +60114,6 @@
    "currency": "JPY",
    "points": [
     [
-     "2025-12-03",
-     3200,
-     3109.9
-    ],
-    [
      "2025-12-04",
      3645,
      3103.8
@@ -61372,17 +61367,17 @@
      "2026-12-16",
      5413,
      5677.68
+    ],
+    [
+     "2026-12-17",
+     5977,
+     5685.69
     ]
    ]
   },
   "6268.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     3431,
-     2814.9375
-    ],
     [
      "2025-12-04",
      3818,
@@ -62637,6 +62632,11 @@
      "2026-12-16",
      3980,
      4653.385
+    ],
+    [
+     "2026-12-17",
+     4034,
+     4649.965
     ]
    ]
   },
@@ -67704,11 +67704,6 @@
    "currency": "JPY",
    "points": [
     [
-     "2025-12-03",
-     10464,
-     11644.03
-    ],
-    [
      "2025-12-04",
      11148,
      11637.37
@@ -68962,17 +68957,17 @@
      "2026-12-16",
      14485,
      14797.365
+    ],
+    [
+     "2026-12-17",
+     15110,
+     14811.485
     ]
    ]
   },
   "6954.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     5269,
-     4214.895
-    ],
     [
      "2025-12-04",
      5953,
@@ -70227,17 +70222,17 @@
      "2026-12-16",
      5575,
      6383.61
+    ],
+    [
+     "2026-12-17",
+     5712,
+     6380.065
     ]
    ]
   },
   "6506.T": {
    "currency": "JPY",
    "points": [
-    [
-     "2025-12-03",
-     4282,
-     3476.7925
-    ],
     [
      "2025-12-04",
      4769,
@@ -71492,17 +71487,17 @@
      "2026-12-16",
      3841,
      5105.72
+    ],
+    [
+     "2026-12-17",
+     4089,
+     5100.175
     ]
    ]
   },
   "9880.HK": {
    "currency": "HKD",
    "points": [
-    [
-     "2025-12-09",
-     112.2,
-     100.5803
-    ],
     [
      "2025-12-10",
      114.7,
@@ -72757,6 +72752,11 @@
      "2026-12-16",
      70.8,
      88.612
+    ],
+    [
+     "2026-12-17",
+     75.5,
+     88.382
     ]
    ]
   },
@@ -99163,71 +99163,71 @@
  },
  "correlations": {
   "000063|002281": {
-   "value": 0.555816,
+   "value": 0.557585,
    "observations": 252
   },
   "000063|300308": {
-   "value": 0.428745,
+   "value": 0.427368,
    "observations": 252
   },
   "000063|300394": {
-   "value": 0.444814,
+   "value": 0.456864,
    "observations": 252
   },
   "000063|300502": {
-   "value": 0.422954,
+   "value": 0.429076,
    "observations": 252
   },
   "000063|3081": {
-   "value": 0.232833,
+   "value": 0.234332,
    "observations": 252
   },
   "000063|4979": {
-   "value": 0.217119,
+   "value": 0.218437,
    "observations": 252
   },
   "000063|5801": {
-   "value": 0.361503,
+   "value": 0.363534,
    "observations": 252
   },
   "000063|5802": {
-   "value": 0.358753,
+   "value": 0.361608,
    "observations": 252
   },
   "000063|5803": {
-   "value": 0.320543,
+   "value": 0.325318,
    "observations": 252
   },
   "000063|6268.T": {
-   "value": 0.338904,
+   "value": 0.344667,
    "observations": 252
   },
   "000063|6324.T": {
-   "value": 0.310246,
+   "value": 0.311092,
    "observations": 252
   },
   "000063|6506.T": {
-   "value": 0.372078,
+   "value": 0.376456,
    "observations": 252
   },
   "000063|6861.T": {
-   "value": 0.276073,
+   "value": 0.27974,
    "observations": 252
   },
   "000063|688498": {
-   "value": 0.388025,
+   "value": 0.396141,
    "observations": 252
   },
   "000063|6954.T": {
-   "value": 0.360629,
+   "value": 0.362627,
    "observations": 252
   },
   "000063|6965": {
-   "value": 0.333385,
+   "value": 0.334712,
    "observations": 252
   },
   "000063|9880.HK": {
-   "value": 0.321655,
+   "value": 0.324095,
    "observations": 252
   },
   "000063|AAOI": {
@@ -99471,67 +99471,67 @@
    "observations": 176
   },
   "002281|300308": {
-   "value": 0.625049,
+   "value": 0.624869,
    "observations": 252
   },
   "002281|300394": {
-   "value": 0.628133,
+   "value": 0.631012,
    "observations": 252
   },
   "002281|300502": {
-   "value": 0.582635,
+   "value": 0.583417,
    "observations": 252
   },
   "002281|3081": {
-   "value": 0.347877,
+   "value": 0.348686,
    "observations": 252
   },
   "002281|4979": {
-   "value": 0.265819,
+   "value": 0.266299,
    "observations": 252
   },
   "002281|5801": {
-   "value": 0.403961,
+   "value": 0.404083,
    "observations": 252
   },
   "002281|5802": {
-   "value": 0.388443,
+   "value": 0.388747,
    "observations": 252
   },
   "002281|5803": {
-   "value": 0.346038,
+   "value": 0.347726,
    "observations": 252
   },
   "002281|6268.T": {
-   "value": 0.365677,
+   "value": 0.368429,
    "observations": 252
   },
   "002281|6324.T": {
-   "value": 0.324189,
+   "value": 0.323071,
    "observations": 252
   },
   "002281|6506.T": {
-   "value": 0.392851,
+   "value": 0.393585,
    "observations": 252
   },
   "002281|6861.T": {
-   "value": 0.276185,
+   "value": 0.276853,
    "observations": 252
   },
   "002281|688498": {
-   "value": 0.632549,
+   "value": 0.634034,
    "observations": 252
   },
   "002281|6954.T": {
-   "value": 0.347279,
+   "value": 0.347768,
    "observations": 252
   },
   "002281|6965": {
-   "value": 0.31457,
+   "value": 0.31471,
    "observations": 252
   },
   "002281|9880.HK": {
-   "value": 0.338164,
+   "value": 0.340426,
    "observations": 252
   },
   "002281|AAOI": {
@@ -99775,63 +99775,63 @@
    "observations": 176
   },
   "300308|300394": {
-   "value": 0.718116,
+   "value": 0.723447,
    "observations": 252
   },
   "300308|300502": {
-   "value": 0.867799,
+   "value": 0.870022,
    "observations": 252
   },
   "300308|3081": {
-   "value": 0.340952,
+   "value": 0.342727,
    "observations": 252
   },
   "300308|4979": {
-   "value": 0.264032,
+   "value": 0.265976,
    "observations": 252
   },
   "300308|5801": {
-   "value": 0.432534,
+   "value": 0.433755,
    "observations": 252
   },
   "300308|5802": {
-   "value": 0.410706,
+   "value": 0.4113,
    "observations": 252
   },
   "300308|5803": {
-   "value": 0.356123,
+   "value": 0.355445,
    "observations": 252
   },
   "300308|6268.T": {
-   "value": 0.387057,
+   "value": 0.384976,
    "observations": 252
   },
   "300308|6324.T": {
-   "value": 0.344717,
+   "value": 0.346971,
    "observations": 252
   },
   "300308|6506.T": {
-   "value": 0.364013,
+   "value": 0.363569,
    "observations": 252
   },
   "300308|6861.T": {
-   "value": 0.244737,
+   "value": 0.24519,
    "observations": 252
   },
   "300308|688498": {
-   "value": 0.712199,
+   "value": 0.714849,
    "observations": 252
   },
   "300308|6954.T": {
-   "value": 0.339178,
+   "value": 0.340078,
    "observations": 252
   },
   "300308|6965": {
-   "value": 0.405062,
+   "value": 0.406735,
    "observations": 252
   },
   "300308|9880.HK": {
-   "value": 0.328431,
+   "value": 0.329574,
    "observations": 252
   },
   "300308|AAOI": {
@@ -100075,59 +100075,59 @@
    "observations": 176
   },
   "300394|300502": {
-   "value": 0.742126,
+   "value": 0.742334,
    "observations": 252
   },
   "300394|3081": {
-   "value": 0.342589,
+   "value": 0.33967,
    "observations": 252
   },
   "300394|4979": {
-   "value": 0.262559,
+   "value": 0.259838,
    "observations": 252
   },
   "300394|5801": {
-   "value": 0.479473,
+   "value": 0.479039,
    "observations": 252
   },
   "300394|5802": {
-   "value": 0.471848,
+   "value": 0.471291,
    "observations": 252
   },
   "300394|5803": {
-   "value": 0.379249,
+   "value": 0.379917,
    "observations": 252
   },
   "300394|6268.T": {
-   "value": 0.394286,
+   "value": 0.395889,
    "observations": 252
   },
   "300394|6324.T": {
-   "value": 0.35188,
+   "value": 0.350382,
    "observations": 252
   },
   "300394|6506.T": {
-   "value": 0.378832,
+   "value": 0.378588,
    "observations": 252
   },
   "300394|6861.T": {
-   "value": 0.317542,
+   "value": 0.317245,
    "observations": 252
   },
   "300394|688498": {
-   "value": 0.681033,
+   "value": 0.679901,
    "observations": 252
   },
   "300394|6954.T": {
-   "value": 0.354,
+   "value": 0.354129,
    "observations": 252
   },
   "300394|6965": {
-   "value": 0.391306,
+   "value": 0.391175,
    "observations": 252
   },
   "300394|9880.HK": {
-   "value": 0.314368,
+   "value": 0.312506,
    "observations": 252
   },
   "300394|AAOI": {
@@ -100371,55 +100371,55 @@
    "observations": 176
   },
   "300502|3081": {
-   "value": 0.315077,
+   "value": 0.314526,
    "observations": 252
   },
   "300502|4979": {
-   "value": 0.222471,
+   "value": 0.222071,
    "observations": 252
   },
   "300502|5801": {
-   "value": 0.440683,
+   "value": 0.440629,
    "observations": 252
   },
   "300502|5802": {
-   "value": 0.410567,
+   "value": 0.410325,
    "observations": 252
   },
   "300502|5803": {
-   "value": 0.360672,
+   "value": 0.360782,
    "observations": 252
   },
   "300502|6268.T": {
-   "value": 0.318482,
+   "value": 0.318614,
    "observations": 252
   },
   "300502|6324.T": {
-   "value": 0.348064,
+   "value": 0.34764,
    "observations": 252
   },
   "300502|6506.T": {
-   "value": 0.316204,
+   "value": 0.315993,
    "observations": 252
   },
   "300502|6861.T": {
-   "value": 0.223385,
+   "value": 0.223558,
    "observations": 252
   },
   "300502|688498": {
-   "value": 0.710949,
+   "value": 0.710345,
    "observations": 252
   },
   "300502|6954.T": {
-   "value": 0.302426,
+   "value": 0.302683,
    "observations": 252
   },
   "300502|6965": {
-   "value": 0.370116,
+   "value": 0.3704,
    "observations": 252
   },
   "300502|9880.HK": {
-   "value": 0.352422,
+   "value": 0.351505,
    "observations": 252
   },
   "300502|AAOI": {
@@ -100663,51 +100663,51 @@
    "observations": 176
   },
   "3081|4979": {
-   "value": 0.723466,
+   "value": 0.726041,
    "observations": 252
   },
   "3081|5801": {
-   "value": 0.582749,
+   "value": 0.584664,
    "observations": 252
   },
   "3081|5802": {
-   "value": 0.509785,
+   "value": 0.512393,
    "observations": 252
   },
   "3081|5803": {
-   "value": 0.467309,
+   "value": 0.46916,
    "observations": 252
   },
   "3081|6268.T": {
-   "value": 0.396098,
+   "value": 0.399838,
    "observations": 252
   },
   "3081|6324.T": {
-   "value": 0.384386,
+   "value": 0.391215,
    "observations": 252
   },
   "3081|6506.T": {
-   "value": 0.405719,
+   "value": 0.41102,
    "observations": 252
   },
   "3081|6861.T": {
-   "value": 0.187477,
+   "value": 0.196391,
    "observations": 252
   },
   "3081|688498": {
-   "value": 0.337914,
+   "value": 0.333394,
    "observations": 252
   },
   "3081|6954.T": {
-   "value": 0.287299,
+   "value": 0.288358,
    "observations": 252
   },
   "3081|6965": {
-   "value": 0.395095,
+   "value": 0.397646,
    "observations": 252
   },
   "3081|9880.HK": {
-   "value": 0.241639,
+   "value": 0.249897,
    "observations": 252
   },
   "3081|AAOI": {
@@ -100951,47 +100951,47 @@
    "observations": 179
   },
   "4979|5801": {
-   "value": 0.529017,
+   "value": 0.531762,
    "observations": 252
   },
   "4979|5802": {
-   "value": 0.485647,
+   "value": 0.490112,
    "observations": 252
   },
   "4979|5803": {
-   "value": 0.45755,
+   "value": 0.461986,
    "observations": 252
   },
   "4979|6268.T": {
-   "value": 0.381065,
+   "value": 0.382678,
    "observations": 252
   },
   "4979|6324.T": {
-   "value": 0.38395,
+   "value": 0.391124,
    "observations": 252
   },
   "4979|6506.T": {
-   "value": 0.409971,
+   "value": 0.415851,
    "observations": 252
   },
   "4979|6861.T": {
-   "value": 0.228617,
+   "value": 0.236932,
    "observations": 252
   },
   "4979|688498": {
-   "value": 0.300669,
+   "value": 0.295988,
    "observations": 252
   },
   "4979|6954.T": {
-   "value": 0.254418,
+   "value": 0.256906,
    "observations": 252
   },
   "4979|6965": {
-   "value": 0.34919,
+   "value": 0.351927,
    "observations": 252
   },
   "4979|9880.HK": {
-   "value": 0.206367,
+   "value": 0.214385,
    "observations": 252
   },
   "4979|AAOI": {
@@ -101235,43 +101235,43 @@
    "observations": 179
   },
   "5801|5802": {
-   "value": 0.806813,
+   "value": 0.807465,
    "observations": 252
   },
   "5801|5803": {
-   "value": 0.767787,
+   "value": 0.768503,
    "observations": 252
   },
   "5801|6268.T": {
-   "value": 0.566536,
+   "value": 0.568633,
    "observations": 252
   },
   "5801|6324.T": {
-   "value": 0.576709,
+   "value": 0.579717,
    "observations": 252
   },
   "5801|6506.T": {
-   "value": 0.557089,
+   "value": 0.559245,
    "observations": 252
   },
   "5801|6861.T": {
-   "value": 0.399126,
+   "value": 0.40307,
    "observations": 252
   },
   "5801|688498": {
-   "value": 0.412787,
+   "value": 0.411587,
    "observations": 252
   },
   "5801|6954.T": {
-   "value": 0.478948,
+   "value": 0.482356,
    "observations": 252
   },
   "5801|6965": {
-   "value": 0.576219,
+   "value": 0.57741,
    "observations": 252
   },
   "5801|9880.HK": {
-   "value": 0.364725,
+   "value": 0.36933,
    "observations": 252
   },
   "5801|AAOI": {
@@ -101515,39 +101515,39 @@
    "observations": 174
   },
   "5802|5803": {
-   "value": 0.744833,
+   "value": 0.745868,
    "observations": 252
   },
   "5802|6268.T": {
-   "value": 0.612107,
+   "value": 0.615023,
    "observations": 252
   },
   "5802|6324.T": {
-   "value": 0.553927,
+   "value": 0.558802,
    "observations": 252
   },
   "5802|6506.T": {
-   "value": 0.59685,
+   "value": 0.599708,
    "observations": 252
   },
   "5802|6861.T": {
-   "value": 0.490682,
+   "value": 0.49554,
    "observations": 252
   },
   "5802|688498": {
-   "value": 0.392999,
+   "value": 0.391776,
    "observations": 252
   },
   "5802|6954.T": {
-   "value": 0.539477,
+   "value": 0.544057,
    "observations": 252
   },
   "5802|6965": {
-   "value": 0.589801,
+   "value": 0.591318,
    "observations": 252
   },
   "5802|9880.HK": {
-   "value": 0.322783,
+   "value": 0.329111,
    "observations": 252
   },
   "5802|AAOI": {
@@ -101791,35 +101791,35 @@
    "observations": 174
   },
   "5803|6268.T": {
-   "value": 0.549451,
+   "value": 0.551105,
    "observations": 252
   },
   "5803|6324.T": {
-   "value": 0.561924,
+   "value": 0.56459,
    "observations": 252
   },
   "5803|6506.T": {
-   "value": 0.593401,
+   "value": 0.59519,
    "observations": 252
   },
   "5803|6861.T": {
-   "value": 0.386154,
+   "value": 0.389791,
    "observations": 252
   },
   "5803|688498": {
-   "value": 0.41066,
+   "value": 0.411405,
    "observations": 252
   },
   "5803|6954.T": {
-   "value": 0.493405,
+   "value": 0.49625,
    "observations": 252
   },
   "5803|6965": {
-   "value": 0.484505,
+   "value": 0.485836,
    "observations": 252
   },
   "5803|9880.HK": {
-   "value": 0.301503,
+   "value": 0.308095,
    "observations": 252
   },
   "5803|AAOI": {
@@ -102063,31 +102063,31 @@
    "observations": 174
   },
   "6268.T|6324.T": {
-   "value": 0.772332,
+   "value": 0.769927,
    "observations": 252
   },
   "6268.T|6506.T": {
-   "value": 0.811219,
+   "value": 0.810663,
    "observations": 252
   },
   "6268.T|6861.T": {
-   "value": 0.586605,
+   "value": 0.585948,
    "observations": 252
   },
   "6268.T|688498": {
-   "value": 0.303925,
+   "value": 0.306742,
    "observations": 252
   },
   "6268.T|6954.T": {
-   "value": 0.760093,
+   "value": 0.759754,
    "observations": 252
   },
   "6268.T|6965": {
-   "value": 0.633175,
+   "value": 0.634196,
    "observations": 252
   },
   "6268.T|9880.HK": {
-   "value": 0.384213,
+   "value": 0.387707,
    "observations": 252
   },
   "6268.T|AAOI": {
@@ -102331,27 +102331,27 @@
    "observations": 174
   },
   "6324.T|6506.T": {
-   "value": 0.758301,
+   "value": 0.761277,
    "observations": 252
   },
   "6324.T|6861.T": {
-   "value": 0.547054,
+   "value": 0.551667,
    "observations": 252
   },
   "6324.T|688498": {
-   "value": 0.321994,
+   "value": 0.3184,
    "observations": 252
   },
   "6324.T|6954.T": {
-   "value": 0.671513,
+   "value": 0.671776,
    "observations": 252
   },
   "6324.T|6965": {
-   "value": 0.654758,
+   "value": 0.655355,
    "observations": 252
   },
   "6324.T|9880.HK": {
-   "value": 0.411192,
+   "value": 0.417669,
    "observations": 252
   },
   "6324.T|AAOI": {
@@ -102595,23 +102595,23 @@
    "observations": 174
   },
   "6506.T|6861.T": {
-   "value": 0.606648,
+   "value": 0.610621,
    "observations": 252
   },
   "6506.T|688498": {
-   "value": 0.32762,
+   "value": 0.326817,
    "observations": 252
   },
   "6506.T|6954.T": {
-   "value": 0.781188,
+   "value": 0.78257,
    "observations": 252
   },
   "6506.T|6965": {
-   "value": 0.627294,
+   "value": 0.628119,
    "observations": 252
   },
   "6506.T|9880.HK": {
-   "value": 0.409428,
+   "value": 0.417675,
    "observations": 252
   },
   "6506.T|AAOI": {
@@ -102855,19 +102855,19 @@
    "observations": 174
   },
   "6861.T|688498": {
-   "value": 0.218743,
+   "value": 0.217755,
    "observations": 252
   },
   "6861.T|6954.T": {
-   "value": 0.638602,
+   "value": 0.639469,
    "observations": 252
   },
   "6861.T|6965": {
-   "value": 0.530911,
+   "value": 0.532522,
    "observations": 252
   },
   "6861.T|9880.HK": {
-   "value": 0.294476,
+   "value": 0.302742,
    "observations": 252
   },
   "6861.T|AAOI": {
@@ -103111,15 +103111,15 @@
    "observations": 174
   },
   "688498|6954.T": {
-   "value": 0.252137,
+   "value": 0.251877,
    "observations": 252
   },
   "688498|6965": {
-   "value": 0.322762,
+   "value": 0.321859,
    "observations": 252
   },
   "688498|9880.HK": {
-   "value": 0.319105,
+   "value": 0.315089,
    "observations": 252
   },
   "688498|AAOI": {
@@ -103363,11 +103363,11 @@
    "observations": 176
   },
   "6954.T|6965": {
-   "value": 0.602904,
+   "value": 0.604653,
    "observations": 252
   },
   "6954.T|9880.HK": {
-   "value": 0.336352,
+   "value": 0.339224,
    "observations": 252
   },
   "6954.T|AAOI": {
@@ -103611,7 +103611,7 @@
    "observations": 174
   },
   "6965|9880.HK": {
-   "value": 0.321485,
+   "value": 0.324539,
    "observations": 252
   },
   "6965|AAOI": {
